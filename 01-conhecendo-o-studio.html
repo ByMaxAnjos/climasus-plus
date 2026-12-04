@@ -271,7 +271,6 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#a-barra-superior-executar-arquivar-e-pedir-ajuda" id="toc-a-barra-superior-executar-arquivar-e-pedir-ajuda" class="nav-link" data-scroll-target="#a-barra-superior-executar-arquivar-e-pedir-ajuda">A barra superior: executar, arquivar e pedir ajuda</a></li>
   <li><a href="#resultado-e-artefato-o-que-sai-de-um-passo" id="toc-resultado-e-artefato-o-que-sai-de-um-passo" class="nav-link" data-scroll-target="#resultado-e-artefato-o-que-sai-de-um-passo">Resultado e Artefato: o que sai de um Passo</a></li>
   <li><a href="#modelo-e-tutorial-dois-jeitos-de-começar" id="toc-modelo-e-tutorial-dois-jeitos-de-começar" class="nav-link" data-scroll-target="#modelo-e-tutorial-dois-jeitos-de-começar">Modelo e Tutorial: dois jeitos de começar</a></li>
-  <li><a href="#modo-de-uso-vigilância-e-gestão-ou-pesquisa-avançada" id="toc-modo-de-uso-vigilância-e-gestão-ou-pesquisa-avançada" class="nav-link" data-scroll-target="#modo-de-uso-vigilância-e-gestão-ou-pesquisa-avançada">Modo de uso: Vigilância e gestão ou Pesquisa avançada</a></li>
   <li><a href="#o-motor-por-baixo-e-por-que-você-não-precisa-saber" id="toc-o-motor-por-baixo-e-por-que-você-não-precisa-saber" class="nav-link" data-scroll-target="#o-motor-por-baixo-e-por-que-você-não-precisa-saber">O Motor por baixo (e por que você não precisa saber)</a></li>
   </ul>
 <div class="toc-actions"><ul><li><a href="https://github.com/ByMaxAnjos/climasus-plus/issues/new" class="toc-action"><i class="bi bi-github"></i>Criar uma issue</a></li></ul></div></nav>
@@ -424,8 +423,8 @@ Reprodutibilidade desde o primeiro Passo
 </thead>
 <tbody>
 <tr class="odd">
-<td><strong>Executar</strong></td>
-<td>Roda o Pipeline inteiro, do primeiro ao último Passo.</td>
+<td><strong>Executar tudo</strong></td>
+<td>Roda o Pipeline inteiro, do primeiro ao último Passo. Ao passar o mouse sobre o botão, todos os Nós que vão rodar ficam destacados.</td>
 </tr>
 <tr class="even">
 <td><strong>Parar</strong></td>
@@ -449,15 +448,23 @@ Reprodutibilidade desde o primeiro Passo
 </tr>
 <tr class="odd">
 <td><strong>Arquivo</strong></td>
-<td>Reúne <strong>Salvar projeto</strong>, <strong>Abrir projeto</strong> e <strong>Importar dados</strong> (um arquivo seu, em vez de dados do DATASUS).</td>
+<td>Reúne <strong>Salvar projeto</strong>, <strong>Abrir projeto</strong>, <strong>Importar dados</strong> (um arquivo seu, em vez de dados do DATASUS) e <strong>Importar pasta de dados</strong> (todos os arquivos de uma pasta, por exemplo vários <code>.dbf</code> baixados do DATASUS, juntados em uma tabela; o tipo dos arquivos é detectado automaticamente).</td>
 </tr>
 <tr class="even">
-<td><strong>Pesquisa avançada</strong> (ou <strong>Vigilância e gestão</strong>)</td>
-<td>Mostra o Modo de uso atual e permite trocá-lo.</td>
+<td><strong>PT / EN / ES</strong></td>
+<td>Troca o idioma da interface.</td>
+</tr>
+<tr class="odd">
+<td><strong>☀ / ☾</strong></td>
+<td>Alterna entre o tema claro e o escuro.</td>
+</tr>
+<tr class="even">
+<td><strong>ⓘ</strong></td>
+<td>Abre a janela <strong>Sobre</strong>, com a equipe e as instituições do projeto.</td>
 </tr>
 </tbody>
 </table>
-<p>Cada Nó tem ainda o seu próprio botão <strong>Executar até aqui</strong>, que aparece ao selecionar o cartão. Ele roda <strong>aquele Passo</strong> e apenas os Passos anteriores que ainda não têm Resultado; os Passos seguintes não rodam. Se os anteriores já foram executados, só o Passo escolhido roda de novo. Use <strong>Executar</strong> na barra superior para rodar tudo e <strong>Executar até aqui</strong> para testar um Passo isolado, sem esperar o resto do Pipeline.</p>
+<p>Cada Nó tem ainda o seu próprio botão <strong>Executar até aqui</strong>, que aparece ao selecionar o cartão. Ele roda <strong>aquele Passo</strong> e apenas os Passos anteriores que ainda não têm Resultado; os Passos seguintes não rodam. Se os anteriores já foram executados, só o Passo escolhido roda de novo. Use <strong>Executar tudo</strong> na barra superior para rodar o Pipeline inteiro e <strong>Executar até aqui</strong> para testar um Passo isolado, sem esperar o resto do Pipeline. Na dúvida, passe o mouse sobre o botão antes de clicar: os Nós que vão rodar ficam destacados e os demais ficam apagados.</p>
 </section>
 <section id="resultado-e-artefato-o-que-sai-de-um-passo" class="level2">
 <h2 class="anchored" data-anchor-id="resultado-e-artefato-o-que-sai-de-um-passo">Resultado e Artefato: o que sai de um Passo</h2>
@@ -499,71 +506,6 @@ Uma experiência guiada, com explicações na tela durante a montagem de um Pipe
 <p>Se você já sabe o que quer analisar e quer economizar tempo de montagem, carregue um Modelo. Se está aprendendo a lógica do Studio, siga um Tutorial. No menu <strong>Modelos</strong>, o Tutorial guiado <strong>Mortalidade Respiratória — SP 2014–2019</strong> traz o selo <strong>Guiado</strong>: é o melhor ponto de partida para quem abre o Studio pela primeira vez, porque usa dados que já vêm com o aplicativo e funciona sem internet.</p>
 <p>Os Modelos ficam no <strong>Centro de Pipelines</strong>; o Tutorial guiado é iniciado pelo menu <strong>Modelos</strong>. Um Modelo da Etapa Preparação, por exemplo, pode baixar dados do DATASUS para um estado e um período e deixar o Pipeline pronto para as próximas Funções de limpeza. Quando chegar a hora de montar uma análise, o ponto inicial pode estar ali.</p>
 </section>
-<section id="modo-de-uso-vigilância-e-gestão-ou-pesquisa-avançada" class="level2">
-<h2 class="anchored" data-anchor-id="modo-de-uso-vigilância-e-gestão-ou-pesquisa-avançada">Modo de uso: Vigilância e gestão ou Pesquisa avançada</h2>
-<p>Antes de montar o primeiro Pipeline de um projeto, o Studio pergunta: “qual é o seu objetivo neste projeto?” e oferece dois Modos de uso. Os dois modos compartilham os mesmos dados, projetos e Resultados — só muda o nível de liberdade, a linguagem e a exigência metodológica em primeiro plano. Você pode trocar de modo a qualquer momento, sem perder nada do que já montou.</p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th></th>
-<th>Vigilância e gestão</th>
-<th>Pesquisa avançada</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><strong>Objetivo</strong></td>
-<td>Monitorar riscos e apoiar resposta</td>
-<td>Estimar, testar e produzir evidência científica</td>
-</tr>
-<tr class="even">
-<td><strong>Usuário principal</strong></td>
-<td>Vigilância, APS, gestão municipal/estadual</td>
-<td>Epidemiologia, estatística, pesquisa</td>
-</tr>
-<tr class="odd">
-<td><strong>Linguagem</strong></td>
-<td>“O que aumentou? Onde? Quem priorizar?”</td>
-<td>“Qual método? Qual suposição? Qual incerteza?”</td>
-</tr>
-<tr class="even">
-<td><strong>Decisão</strong></td>
-<td>Apoia ação e priorização</td>
-<td>Apoia publicação, avaliação e síntese</td>
-</tr>
-</tbody>
-</table>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/screenshots/studio-modo-uso.png" class="lightbox" data-gallery="quarto-lightbox-gallery-7" title="Seletor de Modo de uso: os dois cartões, Vigilância e gestão e Pesquisa avançada, com objetivo, usuário principal, linguagem e decisão de cada modo."><img src="images/screenshots/studio-modo-uso.png" class="img-fluid figure-img" alt="Captura do seletor de Modo de uso do climasus+ Studio mostrando os cartões Vigilância e gestão e Pesquisa avançada."></a></p>
-<figcaption>Seletor de Modo de uso: os dois cartões, Vigilância e gestão e Pesquisa avançada, com objetivo, usuário principal, linguagem e decisão de cada modo.</figcaption>
-</figure>
-</div>
-<p>Na prática, o Modo de uso muda três coisas na interface, nunca o que você pode fazer:</p>
-<ul>
-<li><strong>Linguagem das Funções</strong>: em Vigilância e gestão, os nomes e descrições das Funções usadas pelos Modelos prontos (a seguir) aparecem em linguagem direta, sem jargão estatístico; em Pesquisa avançada, aparece o texto técnico completo.</li>
-<li><strong>Parâmetros avançados</strong>: no Inspetor, a seção de Parâmetros avançados vem recolhida por padrão em Vigilância e gestão e aberta por padrão em Pesquisa avançada — quem pesquisa quer ver tudo de imediato; quem faz vigilância prefere começar pelo essencial e abrir o avançado só quando precisar.</li>
-<li><strong>Modelos prontos em destaque</strong>: os quatro Modelos de estudo de caso deste guia (Capítulos 7 a 10) e o Tutorial guiado de mortalidade respiratória aparecem destacados nos dois modos — nenhum Modelo fica bloqueado por Modo de uso, a diferença é só de apresentação.</li>
-</ul>
-<div class="callout callout-style-default callout-tip callout-titled" title="Dica">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Dica
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>Se você não sabe qual modo escolher: comece por <strong>Vigilância e gestão</strong> se sua pergunta é “isso está piorando, onde, e o que fazer a respeito”; escolha <strong>Pesquisa avançada</strong> se sua pergunta exige método explícito, teste de hipótese e publicação. Nenhuma escolha é definitiva — o botão de Modo de uso fica sempre acessível na barra superior.</p>
-</div>
-</div>
-</section>
 <section id="o-motor-por-baixo-e-por-que-você-não-precisa-saber" class="level2">
 <h2 class="anchored" data-anchor-id="o-motor-por-baixo-e-por-que-você-não-precisa-saber">O Motor por baixo (e por que você não precisa saber)</h2>
 <p>Toda essa montagem visual — arrastar Funções, preencher Parâmetros, ver Resultados — precisa ser efetivamente executada por alguma coisa. No Studio, esse componente chama-se <strong>Motor</strong>.</p>
@@ -583,7 +525,7 @@ Nota
 </div>
 <p>O Motor executa os Passos configurados no Pipeline. Para o uso cotidiano, basta conhecer as entradas, os Parâmetros e os Resultados. Quem precisar auditar ou executar a análise em outro ambiente pode consultar o código exportado e a documentação técnica. A interface simplifica a operação, mas a interpretação continua exigindo critérios metodológicos.</p>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -592,7 +534,7 @@ Verifique se ficou
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>1. É preciso programar para executar um Pipeline no Studio?</strong></p>
 <p>Não. A montagem e a execução podem ser feitas pela interface. Para revisar métodos, reproduzir a análise em outro ambiente ou investigar problemas, o código exportado e a documentação técnica oferecem informações adicionais.</p>
