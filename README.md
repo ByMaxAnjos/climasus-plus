@@ -45,6 +45,8 @@ Esse tutorial usa uma base leve incluída no aplicativo, então serve para testa
 | **Linux** (x64, deb) | [climasus+.Studio_1.1.0-beta.5_amd64.deb](https://github.com/ByMaxAnjos/climasus-plus/releases/download/v1.1.0-beta.5/climasus%2B.Studio_1.1.0-beta.5_amd64.deb) |
 | **Linux** (x64, AppImage) | [climasus+.Studio_1.1.0-beta.5_amd64.AppImage](https://github.com/ByMaxAnjos/climasus-plus/releases/download/v1.1.0-beta.5/climasus%2B.Studio_1.1.0-beta.5_amd64.AppImage) |
 
+Instaladores da beta.5 atualizados em 25/12/2026. Se você baixou a beta.5 antes dessa data, baixe de novo: o número da versão é o mesmo.
+
 Todas as versões em [Releases](https://github.com/ByMaxAnjos/climasus-plus/releases).
 
 ### Primeira abertura
