@@ -4,19 +4,18 @@
 
 Estúdio visual para montar e executar análises de saúde, clima e ambiente do DATASUS — encadeando as funções do pacote [climasus4r](https://github.com/ByMaxAnjos/climasus4r) como um pipeline, **sem precisar saber R**. O motor de análise já vem embutido no aplicativo.
 
-## Guia prático
+## Guia do usuário
 
-<a href="https://bymaxanjos.github.io/climasus-plus/"><img src="book/images/brand/capa-guia.jpg" alt="Capa do guia prático do climasus+ Studio: Do dado à decisão em saúde — um guia visual para montar análises de saúde, clima e território sem precisar programar." width="230" align="left"></a>
+<a href="https://bymaxanjos.github.io/climasus-plus/"><img src="book/images/brand/capa-guia.jpg" alt="Capa do guia do usuário do climasus+ Studio." width="230" align="left"></a>
 
-### Do dado à decisão em saúde
+### Guia do usuário
 
-O **guia completo** do climasus+ Studio, para gestores públicos, pesquisadores e comunidade, com ênfase na Amazônia:
+O **guia do usuário** do climasus+ Studio, para conhecer a ferramenta sem precisar programar:
 
-- **Fundamentos** — clima e saúde, e como o Studio está organizado
-- **O pipeline** — preparação dos dados do DATASUS e integração com clima e ambiente
-- **Para gestores** — modelos de vigilância e como ir da evidência à ação
-- **Para pesquisadores** — análise e modelagem (DLNM, fração atribuível e outros)
-- **Estudos de caso** — respiratório pediátrico, dengue, cardiovascular e calor, hospitalizações e frio
+- **Conhecendo o Studio** — interface, Função, Passo, Nó, Pipeline e o primeiro Pipeline
+- **As Etapas do Pipeline** — as 87 Funções da Biblioteca em Preparação (20), Integração (35) e Análise & Modelagem (32)
+- **Modelos prontos** — o Centro de Pipelines e os 23 Modelos disponíveis
+- **Referência** — glossário, Parâmetros e fontes
 
 **[Ler o guia online →](https://bymaxanjos.github.io/climasus-plus/)**
 
@@ -40,12 +39,12 @@ Esse tutorial usa uma base leve incluída no aplicativo, então serve para testa
 
 | Sistema | Download |
 |---|---|
-| **macOS** (Apple Silicon) | [climasus+.Studio_1.1.0-beta.5_aarch64.dmg](https://github.com/ByMaxAnjos/climasus-plus/releases/download/v1.1.0-beta.5/climasus%2B.Studio_1.1.0-beta.5_aarch64.dmg) |
-| **Windows** (x64) | [climasus+.Studio_1.1.0-beta.5_x64-setup.exe](https://github.com/ByMaxAnjos/climasus-plus/releases/download/v1.1.0-beta.5/climasus%2B.Studio_1.1.0-beta.5_x64-setup.exe) |
-| **Linux** (x64, deb) | [climasus+.Studio_1.1.0-beta.5_amd64.deb](https://github.com/ByMaxAnjos/climasus-plus/releases/download/v1.1.0-beta.5/climasus%2B.Studio_1.1.0-beta.5_amd64.deb) |
-| **Linux** (x64, AppImage) | [climasus+.Studio_1.1.0-beta.5_amd64.AppImage](https://github.com/ByMaxAnjos/climasus-plus/releases/download/v1.1.0-beta.5/climasus%2B.Studio_1.1.0-beta.5_amd64.AppImage) |
+| **macOS** (Apple Silicon) | [climasus+.Studio_1.1.0-beta.6_aarch64.dmg](https://github.com/ByMaxAnjos/climasus-plus/releases/download/v1.1.0-beta.6/climasus%2B.Studio_1.1.0-beta.6_aarch64.dmg) |
+| **Windows** (x64) | [climasus+.Studio_1.1.0-beta.6_x64-setup.exe](https://github.com/ByMaxAnjos/climasus-plus/releases/download/v1.1.0-beta.6/climasus%2B.Studio_1.1.0-beta.6_x64-setup.exe) |
+| **Linux** (x64, deb) | [climasus+.Studio_1.1.0-beta.6_amd64.deb](https://github.com/ByMaxAnjos/climasus-plus/releases/download/v1.1.0-beta.6/climasus%2B.Studio_1.1.0-beta.6_amd64.deb) |
+| **Linux** (x64, AppImage) | [climasus+.Studio_1.1.0-beta.6_amd64.AppImage](https://github.com/ByMaxAnjos/climasus-plus/releases/download/v1.1.0-beta.6/climasus%2B.Studio_1.1.0-beta.6_amd64.AppImage) |
 
-Instaladores da beta.5 atualizados em 25/12/2026. Se você baixou a beta.5 antes dessa data, baixe de novo: o número da versão é o mesmo.
+**Novo na beta.6:** dados do BR-DWGD até 2025, resumo por semana, mês, trimestre ou estação nas Funções de clima e ambiente, e municípios tirados dos próprios dados de saúde. Alguns resultados podem mudar em relação à beta.5: veja as [notas da versão](https://github.com/ByMaxAnjos/climasus-plus/releases/tag/v1.1.0-beta.6).
 
 Todas as versões em [Releases](https://github.com/ByMaxAnjos/climasus-plus/releases).
 
@@ -82,7 +81,7 @@ O climasus+ Studio é parte do ecossistema climaSUS e do Centro de Clima de Saú
 
 Se usar o climasus+ Studio em pesquisa, ensino, relatórios técnicos ou materiais institucionais, cite o software. Os metadados completos estão em [`CITATION.cff`](CITATION.cff).
 
-> Anjos, M. (2026). *climasus+ Studio* (v1.1.0-beta.5) [Software]. GitHub. https://github.com/ByMaxAnjos/climasus-plus
+> Anjos, M. (2026). *climasus+ Studio* (v1.1.0-beta.6) [Software]. GitHub. https://github.com/ByMaxAnjos/climasus-plus
 
 BibTeX:
 
@@ -90,8 +89,8 @@ BibTeX:
 @software{anjos_2026_climasus_studio,
   author = {Anjos, Max},
   title = {climasus+ Studio},
-  version = {1.1.0-beta.5},
-  date = {2026-09-20},
+  version = {1.1.0-beta.6},
+  date = {2026-12-29},
   url = {https://github.com/ByMaxAnjos/climasus-plus},
   license = {MIT}
 }
