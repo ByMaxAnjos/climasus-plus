@@ -52,7 +52,7 @@ Todas as versões em [Releases](https://github.com/ByMaxAnjos/climasus-plus/rele
 
 Esta é uma **beta ainda não assinada**, então o sistema pode avisar na primeira execução:
 
-- **macOS**: botão direito no app → **Abrir** → confirmar em **Abrir**.
+- **macOS**: abra o app e, se o sistema bloquear, vá em **Ajustes do Sistema → Privacidade e Segurança** e clique em **Abrir Assim Mesmo**. Em versões antigas do macOS, basta botão direito no app → **Abrir**.
 - **Windows**: na tela do SmartScreen, **Mais informações** → **Executar assim mesmo**.
 - **Linux**: no AppImage, dar permissão de execução (`chmod +x`) antes de rodar.
 
