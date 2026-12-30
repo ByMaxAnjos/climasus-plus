@@ -6,9 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Guia prático do climasus+ Studio para gestores públicos, acadêmicos e comunidade: do dado à decisão em clima e saúde, com ênfase na Amazônia.">
+<meta name="description" content="Guia do usuário do climasus+ Studio: interface, Funções, Etapas do Pipeline, Modelos prontos e referência de Parâmetros.">
 
-<title>Etapa Preparação: dados de saúde prontos antes de tudo – climasus+ Studio</title>
+<title>Etapa Preparação: dados de saúde prontos – climasus+ Studio</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -74,16 +74,16 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
-<meta name="description" content="Guia prático do climasus+ Studio para gestores públicos, acadêmicos e comunidade: do dado à decisão em clima e saúde, com ênfase na Amazônia.">
+<meta name="description" content="Guia do usuário do climasus+ Studio: interface, Funções, Etapas do Pipeline, Modelos prontos e referência de Parâmetros.">
 <meta name="author" content="Max Anjos · ecossistema climaSUS">
-<meta name="keywords" content="climasus, clima, saúde, Amazônia, DATASUS, SUS, Fiocruz, INCT-CONEXAO, análise espacial, epidemiologia">
-<meta property="og:title" content="Etapa Preparação: dados de saúde prontos antes de tudo – climasus+ Studio">
-<meta property="og:description" content="Guia prático do climasus+ Studio para gestores públicos, acadêmicos e comunidade: do dado à decisão em clima e saúde, com ênfase na Amazônia.">
+<meta name="keywords" content="climasus, Studio, saúde, clima, ambiente, território, DATASUS, SUS, Fiocruz, INCT-CONEXAO, Pipeline, Funções">
+<meta property="og:title" content="Etapa Preparação: dados de saúde prontos – climasus+ Studio">
+<meta property="og:description" content="Guia do usuário do climasus+ Studio: interface, Funções, Etapas do Pipeline, Modelos prontos e referência de Parâmetros.">
 <meta property="og:type" content="book">
 <meta property="og:image" content="images/brand/capa-guia.jpg">
 <meta property="og:image:width" content="1600">
 <meta property="og:image:height" content="2400">
-<meta property="og:image:alt" content="Capa do guia prático do climasus+ Studio, com o título Do dado à decisão em saúde e fotografia de crianças tembés na Amazônia.">
+<meta property="og:image:alt" content="Capa do guia do usuário do climasus+ Studio, com fotografia de crianças tembés na Amazônia.">
 <meta name="theme-color" content="#0B2420">
 
 <link rel="preload" href="theme/fonts/petrona-var.woff2" as="font" type="font/woff2" crossorigin="">
@@ -105,7 +105,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./02-etapa-preparacao.html"><span class="chapter-title">Etapa Preparação: dados de saúde prontos antes de tudo</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./02-etapa-preparacao.html"><span class="chapter-title">Etapa Preparação: dados de saúde prontos</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Procurar" onclick="window.quartoOpenSearch();">
@@ -165,92 +165,62 @@ ul.task-list li input[type="checkbox"] {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./part-1-fundamentos.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte I · Fundamentos</span></a>
+  <a href="./part-1-fundamentos.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte I · Conhecendo o Studio</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./01-conhecendo-o-studio.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Conhecendo o climasus+ Studio: como a análise se organiza</span></a>
+  <a href="./01-conhecendo-o-studio.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Conhecendo o climasus+ Studio</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./part-2-pipeline.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte II · Etapas do Pipeline</span></a>
+  <a href="./part-2-pipeline.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte II · As Etapas do Pipeline</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./02-etapa-preparacao.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Etapa Preparação: dados de saúde prontos antes de tudo</span></a>
+  <a href="./02-etapa-preparacao.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Etapa Preparação: dados de saúde prontos</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./03-etapa-integracao.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Etapa Integração: clima, saúde e território na mesma análise</span></a>
+  <a href="./03-etapa-integracao.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Etapa Integração: saúde, clima e território</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./part-3-gestor.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte III · Vigilância e gestão</span></a>
+  <a href="./04-etapa-analise-modelagem.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Etapa Análise &amp; Modelagem</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./04-modelos-vigilancia.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Vigilância e gestão: monte um Pipeline com os Modelos prontos</span></a>
+  <a href="./part-3-modelos.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte III · Modelos prontos</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./05-da-evidencia-a-acao.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Da evidência à ação: usar resultados com responsabilidade</span></a>
+  <a href="./05-modelos-prontos.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Centro de Pipelines: Modelos prontos</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./part-4-pesquisador.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte IV · Pesquisa avançada</span></a>
+  <a href="./06-modelos-estudo-de-caso.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Modelos de estudo de caso</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./06-etapa-analise-modelagem.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Etapa Análise &amp; Modelagem: do padrão observado à evidência estatística</span></a>
+  <a href="./07-glossario.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Glossário do climasus+ Studio</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./part-5-casos.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte V · Estudos de caso</span></a>
+  <a href="./08-parametros.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Referência de Parâmetros</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./07-caso-respiratorio-pediatrico.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Estudo de caso: mortalidade respiratória pediátrica e temperatura</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./08-caso-dengue-clima.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Estudo de caso: dengue e graus-dia</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./09-caso-cardio-idosos-calor.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Estudo de caso: mortalidade cardiovascular em idosos e ondas de calor</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./10-caso-hospitalizacoes-frio.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Estudo de caso: hospitalizações respiratórias e frio</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./11-glossario.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Glossário do climasus+ Studio</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./12-parametros-avancados.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Referência rápida de Parâmetros</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./13-referencias.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Referências</span></a>
+  <a href="./09-referencias.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Referências</span></a>
   </div>
 </li>
     </ul>
@@ -265,14 +235,18 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Índice</h2>
    
   <ul>
-  <li><a href="#por-que-a-preparação-vem-primeiro" id="toc-por-que-a-preparação-vem-primeiro" class="nav-link active" data-scroll-target="#por-que-a-preparação-vem-primeiro">Por que a Preparação vem primeiro</a></li>
-  <li><a href="#as-15-funções-da-preparação-em-4-grupos" id="toc-as-15-funções-da-preparação-em-4-grupos" class="nav-link" data-scroll-target="#as-15-funções-da-preparação-em-4-grupos">As 15 Funções da Preparação, em 4 grupos</a></li>
-  <li><a href="#exercício-guiado-da-importação-ao-relatório-de-qualidade" id="toc-exercício-guiado-da-importação-ao-relatório-de-qualidade" class="nav-link" data-scroll-target="#exercício-guiado-da-importação-ao-relatório-de-qualidade">Exercício guiado: da importação ao relatório de qualidade</a>
+  <li><a href="#as-20-funções-da-preparação" id="toc-as-20-funções-da-preparação" class="nav-link active" data-scroll-target="#as-20-funções-da-preparação">As 20 Funções da Preparação</a>
+  <ul class="collapse">
+  <li><a href="#importar-ler-exportar-e-gerenciar-arquivos" id="toc-importar-ler-exportar-e-gerenciar-arquivos" class="nav-link" data-scroll-target="#importar-ler-exportar-e-gerenciar-arquivos">Importar, ler, exportar e gerenciar arquivos</a></li>
+  <li><a href="#limpar-padronizar-e-conferir" id="toc-limpar-padronizar-e-conferir" class="nav-link" data-scroll-target="#limpar-padronizar-e-conferir">Limpar, padronizar e conferir</a></li>
+  <li><a href="#filtrar-e-explorar" id="toc-filtrar-e-explorar" class="nav-link" data-scroll-target="#filtrar-e-explorar">Filtrar e explorar</a></li>
+  <li><a href="#transformar-agregar-e-visualizar" id="toc-transformar-agregar-e-visualizar" class="nav-link" data-scroll-target="#transformar-agregar-e-visualizar">Transformar, agregar e visualizar</a></li>
+  </ul></li>
+  <li><a href="#como-montar-a-preparação" id="toc-como-montar-a-preparação" class="nav-link" data-scroll-target="#como-montar-a-preparação">Como montar a Preparação</a>
   <ul class="collapse">
   <li><a href="#passo-a-passo" id="toc-passo-a-passo" class="nav-link" data-scroll-target="#passo-a-passo">Passo a passo</a></li>
   </ul></li>
   <li><a href="#como-ler-o-relatório-de-qualidade" id="toc-como-ler-o-relatório-de-qualidade" class="nav-link" data-scroll-target="#como-ler-o-relatório-de-qualidade">Como ler o relatório de qualidade</a></li>
-  <li><a href="#registro-de-saúde-não-é-igual-a-ocorrência-na-população" id="toc-registro-de-saúde-não-é-igual-a-ocorrência-na-população" class="nav-link" data-scroll-target="#registro-de-saúde-não-é-igual-a-ocorrência-na-população">Registro de saúde não é igual a ocorrência na população</a></li>
   </ul>
 <div class="toc-actions"><ul><li><a href="https://github.com/ByMaxAnjos/climasus-plus/issues/new" class="toc-action"><i class="bi bi-github"></i>Criar uma issue</a></li></ul></div></nav>
     </div>
@@ -282,7 +256,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-title">Etapa Preparação: dados de saúde prontos antes de tudo</span></h1>
+<h1 class="title"><span class="chapter-title">Etapa Preparação: dados de saúde prontos</span></h1>
 <p class="subtitle lead">Capítulo 02 · Etapas do Pipeline</p>
 </div>
 
@@ -300,79 +274,86 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>A partir deste capítulo, o guia assume que você quer <em>fazer</em>, não só entender. Se seu interesse é só acompanhar o panorama sem montar nada, pode ler a introdução de cada seção e pular direto para o resumo “Verifique se ficou” no final — a lógica geral continua acessível sem executar um único Passo. Mas se você é gestor técnico ou acadêmico com um Pipeline para montar, este capítulo mostra como começar a sequência de trabalho.</p>
-<section id="por-que-a-preparação-vem-primeiro" class="level2">
-<h2 class="anchored" data-anchor-id="por-que-a-preparação-vem-primeiro">Por que a Preparação vem primeiro</h2>
-<p>Dados dos sistemas de saúde precisam ser avaliados antes da análise. Conforme a fonte e o período, podem existir diferenças de nomes de colunas, codificação de caracteres, campos incompletos e critérios de registro. Também é necessário selecionar o desfecho, a população e as datas compatíveis com a pergunta.</p>
-<p>A Etapa <strong>Preparação</strong> organiza essas decisões. Ela costuma iniciar os Pipelines que partem de registros brutos; análises que começam com uma base já preparada devem conferir sua documentação e qualidade antes de prosseguir.</p>
-<div class="callout callout-style-default callout-tip callout-titled">
+<p>A Etapa <strong>Preparação</strong> reúne as Funções que transformam registros brutos do DATASUS em uma série de saúde limpa, recortada e agregada. É a primeira Etapa da maioria dos Pipelines e está disponível na aba <strong>Preparação</strong> da Biblioteca, com 20 Funções.</p>
+<section id="as-20-funções-da-preparação" class="level2">
+<h2 class="anchored" data-anchor-id="as-20-funções-da-preparação">As 20 Funções da Preparação</h2>
+<p>As Funções podem ser consultadas em quatro grupos de uso.</p>
+<section id="importar-ler-exportar-e-gerenciar-arquivos" class="level3">
+<h3 class="anchored" data-anchor-id="importar-ler-exportar-e-gerenciar-arquivos">Importar, ler, exportar e gerenciar arquivos</h3>
+<ul>
+<li><strong>Importar dados do DATASUS</strong> (<code>sus_data_import</code>) — baixa e prepara dados do SIM, SINAN, SIH, SIA, CNES e SINASC para o território e o período escolhidos, com cache local. Para SIH, CNES e SIA, o Parâmetro <code>month</code> também é obrigatório.</li>
+<li><strong>Ler dados exportados</strong> (<code>sus_data_read</code>) — lê um ou mais arquivos já processados, com detecção automática do formato e leitura em lote ou paralela.</li>
+<li><strong>Exportar dados processados</strong> (<code>sus_data_export</code>) — grava a tabela com os metadados do processamento.</li>
+<li><strong>Verificar ou assinar dados</strong> (<code>sus_meta</code>) — sem preencher nada, mostra sistema, etapa e histórico de processamento guardados na assinatura do climasus+; com <code>system</code>, <code>stage</code> e <code>type</code> preenchidos, assina uma tabela salva sem assinatura.</li>
+<li><strong>Ver o cache de downloads</strong> (<code>sus_cache_info</code>) — mostra o tamanho, a quantidade de arquivos e as datas do cache local usado pelos downloads.</li>
+<li><strong>Limpar o cache de downloads</strong> (<code>sus_cache_clear</code>) — apaga os arquivos baixados com mais dias do que <code>older_than_days</code> (0 apaga todos os arquivos alcançados). Arquivos exportados por você não são apagados; coloque este Passo antes dos Passos que carregam dados.</li>
+</ul>
+</section>
+<section id="limpar-padronizar-e-conferir" class="level3">
+<h3 class="anchored" data-anchor-id="limpar-padronizar-e-conferir">Limpar, padronizar e conferir</h3>
+<ul>
+<li><strong>Corrigir acentuação e caracteres</strong> (<code>sus_data_clean_encoding</code>) — corrige problemas de codificação em colunas de texto.</li>
+<li><strong>Padronizar nomes e valores</strong> (<code>sus_data_standardize</code>) — padroniza nomes de coluna e valores categóricos entre anos e versões dos sistemas.</li>
+<li><strong>Verificar erros nos registros</strong> (<code>sus_data_check</code>) — procura problemas que distorcem contagens: internações longas cobradas mais de uma vez, datas fora do período, datas ou idades impossíveis e municípios inválidos. Não altera os dados; devolve uma tabela com o que encontrou e com o que a agregação corrige.</li>
+<li><strong>Verificar qualidade da série temporal</strong> (<code>sus_data_ts_quality</code>) — avalia séries diárias por município: completude, quebras estruturais, lacunas temporais e meses com valores atípicos.</li>
+<li><strong>Gerar relatório de qualidade dos dados</strong> (<code>sus_data_quality_report</code>) — lê o histórico de Passos do Pipeline e produz um relatório de completude, distribuição demográfica, datas, códigos CID e cobertura geográfica.</li>
+</ul>
+</section>
+<section id="filtrar-e-explorar" class="level3">
+<h3 class="anchored" data-anchor-id="filtrar-e-explorar">Filtrar e explorar</h3>
+<ul>
+<li><strong>Filtrar por CID-10 ou grupo de doença</strong> (<code>sus_data_filter_cid</code>) — seleciona códigos CID-10, faixas, capítulos ou um dos grupos de doença predefinidos. Exige <code>disease_group</code> <strong>ou</strong> <code>icd_codes</code>.</li>
+<li><strong>Filtrar por características demográficas</strong> (<code>sus_data_filter_demographics</code>) — recorta por sexo, raça/cor, faixa etária, escolaridade, região ou município.</li>
+<li><strong>Filtrar por classificação final (SINAN)</strong> (<code>sus_data_filter_classification</code>) — remove casos descartados (e, se escolhido, inconclusivos) das notificações do SINAN, reconhecendo os códigos anteriores e posteriores a 2007.</li>
+<li><strong>Explorar grupos de doenças (CID-10)</strong> (<code>sus_data_cid_select</code>) — abre uma tela interativa para consultar os grupos disponíveis e os códigos CID-10 correspondentes antes de configurar o filtro.</li>
+</ul>
+</section>
+<section id="transformar-agregar-e-visualizar" class="level3">
+<h3 class="anchored" data-anchor-id="transformar-agregar-e-visualizar">Transformar, agregar e visualizar</h3>
+<ul>
+<li><strong>Criar variáveis derivadas</strong> (<code>sus_data_create_variables</code>) — cria faixas etárias e variáveis de calendário (ano, mês, semana, estação).</li>
+<li><strong>Agregar dados em série temporal</strong> (<code>sus_data_aggregate</code>) — transforma registros individuais em contagens por unidade de tempo e agrupamento. É o Passo que define o nível da série usada na Integração e na Modelagem.</li>
+<li><strong>Gerar gráfico de série temporal</strong> (<code>sus_data_plot_aggregate_ts</code>) — gráficos de curva epidêmica, sazonalidade e tendência a partir da tabela agregada.</li>
+<li><strong>Mapear dados agregados por município</strong> (<code>sus_data_plot_aggregate_map</code>) — mapa municipal colorido pelos valores agregados.</li>
+<li><strong>Visualizar perfil demográfico</strong> (<code>sus_data_plot_demographics</code>) — tabelas e gráficos do perfil demográfico e de risco climático da base.</li>
+</ul>
+<div class="callout callout-style-default callout-note callout-titled" title="Filtrar por CID e filtrar por demografia são Passos separados">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Por que isso importa para quem gerencia, não só para quem programa
+Filtrar por CID e filtrar por demografia são Passos separados
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Um gestor público não precisa montar o Pipeline pessoalmente, mas precisa saber <em>que essa etapa existe</em> — porque é aqui que decisões como “que grupo de doença estamos olhando” e “que recorte de idade” ficam explícitas e documentadas, em vez de escondidas numa planilha que só uma pessoa sabe explicar.</p>
+<p>O filtro por CID define <strong>o quê</strong> está sendo contado; o filtro demográfico define <strong>quem</strong> está sendo contado. Separar os dois permite mudar a idade, o sexo ou o município sem refazer o filtro de doença.</p>
 </div>
 </div>
 </section>
-<section id="as-15-funções-da-preparação-em-4-grupos" class="level2">
-<h2 class="anchored" data-anchor-id="as-15-funções-da-preparação-em-4-grupos">As 15 Funções da Preparação, em 4 grupos</h2>
-<p>A Etapa Preparação reúne 15 Funções na Biblioteca. Elas se agrupam em quatro famílias lógicas, cada uma respondendo a uma pergunta diferente:</p>
-<p><strong>(a) Importar e ler</strong> — como os dados entram no Pipeline.</p>
-<ul>
-<li><strong>Importar dados do DATASUS</strong> (<code>sus_data_import</code>) — baixa e lê dados direto dos sistemas do DATASUS (SIM, SINAN, SIH, SIA, CNES, SINASC), com cache local para não repetir downloads.</li>
-<li><strong>Ler dados exportados</strong> (<code>sus_data_read</code>) — lê de volta arquivos já processados e exportados anteriormente (produzidos por <strong>Exportar dados processados</strong> (<code>sus_data_export</code>)), com suporte a leitura em lote e paralela.</li>
-</ul>
-<p><strong>(b) Limpar e padronizar</strong> — corrigir o que vem torto antes de qualquer recorte.</p>
-<ul>
-<li><strong>Corrigir acentuação e caracteres</strong> (<code>sus_data_clean_encoding</code>) — varre colunas de texto e corrige problemas de codificação de caracteres (por exemplo, “São Paulo” que chega com caracteres corrompidos).</li>
-<li><strong>Padronizar nomes e valores</strong> (<code>sus_data_standardize</code>) — padroniza nomes de coluna e valores categóricos, para favorecer consistência entre diferentes anos e versões dos sistemas de origem.</li>
-<li><strong>Verificar qualidade da série temporal</strong> (<code>sus_data_ts_quality</code>) — avalia a qualidade de séries diárias de eventos de saúde por município e sinaliza completude e problemas estruturais.</li>
-</ul>
-<p><strong>(c) Filtrar</strong> — recortar só o que interessa para a pergunta em mãos.</p>
-<ul>
-<li><strong>Filtrar por CID-10 ou grupo de doença</strong> (<code>sus_data_filter_cid</code>) — filtra por código da CID-10 ou por grupos de doença predefinidos (respiratório, cardiovascular, dengue etc.), com suporte multilíngue.</li>
-<li><strong>Filtrar por características demográficas</strong> (<code>sus_data_filter_demographics</code>) — filtra por características demográficas: sexo, raça, faixa etária, escolaridade, região, município.</li>
-<li><strong>Explorar grupos de doenças (CID-10)</strong> (<code>sus_data_cid_select</code>) — abre uma interface interativa para explorar grupos de doença e fatores climáticos associados, de apoio ao uso de <strong>Filtrar por CID-10 ou grupo de doença</strong> (<code>sus_data_filter_cid</code>). Para ver a lista completa de grupos disponíveis, adicione este Passo ao Pipeline e execute-o antes de configurar <code>disease_group</code> em <strong>Filtrar por CID-10 ou grupo de doença</strong> — o Resultado abre a tela interativa com todos os grupos e códigos CID-10 correspondentes.</li>
-</ul>
-<p><strong>(d) Transformar, agregar, exportar e visualizar</strong> — preparar a forma final dos dados.</p>
-<ul>
-<li><strong>Criar variáveis derivadas</strong> (<code>sus_data_create_variables</code>) — cria variáveis derivadas comuns em análise epidemiológica (faixas etárias, variáveis de calendário) a partir dos dados de saúde.</li>
-<li><strong>Agregar dados em série temporal</strong> (<code>sus_data_aggregate</code>) — agrega dados individuais em contagens de série temporal, por unidade de tempo e variáveis de agrupamento — essencial para modelagem posterior. A partir deste Passo, a análise deixa de descrever o paciente individual e passa a descrever o comportamento de uma população — quantos casos por município, por semana ou por mês — que é o nível em que a Etapa Integração (Capítulo 3) e a modelagem seguinte trabalham.</li>
-<li><strong>Exportar dados processados</strong> (<code>sus_data_export</code>) — exporta os dados processados com documentação de metadados, para reprodutibilidade.</li>
-<li>Visualizações prontas a partir dos dados já agregados: <strong>Gerar gráfico de série temporal</strong> (<code>sus_data_plot_aggregate_ts</code>), <strong>Mapear dados agregados por município</strong> (<code>sus_data_plot_aggregate_map</code>) e <strong>Visualizar perfil demográfico</strong> (<code>sus_data_plot_demographics</code>).</li>
-<li><strong>Gerar relatório de qualidade dos dados</strong> (<code>sus_data_quality_report</code>) — lê o histórico de Passos aplicados e produz um relatório seccionado de qualidade dos dados.</li>
-</ul>
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Por que “filtrar por CID” e “filtrar por demografia” são Funções separadas
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>São dois eixos de recorte independentes: um define <strong>o quê</strong> você está contando (que doença, que causa), o outro define <strong>quem</strong> está sendo contado (que idade, que sexo, que território). Separar os dois em Passos distintos permite recombinar cada eixo sem recriar o Pipeline do zero — trocar o recorte de idade não exige refazer o filtro de doença, e vice-versa.</p>
-</div>
-</div>
 </section>
-<section id="exercício-guiado-da-importação-ao-relatório-de-qualidade" class="level2">
-<h2 class="anchored" data-anchor-id="exercício-guiado-da-importação-ao-relatório-de-qualidade">Exercício guiado: da importação ao relatório de qualidade</h2>
-<p>Vamos retomar o tema do <strong>respiratório pediátrico</strong>, ligado à fumaça e à qualidade do ar: óbitos por causas respiratórias em crianças, um dos temas mais sensíveis a queimadas e má qualidade do ar. O exemplo usa uma UF do Sudeste para manter continuidade com o caso ec-01; o mesmo Pipeline se aplica a qualquer UF — inclusive Amazonas, Pará, Rondônia ou Acre —, mudando <code>uf</code> e, quando necessário, a fonte climática. O Modelo de catálogo <code>pipeline-preparacao-basica</code> já traz o esqueleto dessa sequência — você pode carregá-lo no Centro de Pipelines para conferir, embora aqui a gente monte a versão completa, com o recorte demográfico que o Modelo básico não inclui.</p>
-<p><a href="images/pipeline-flow.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="images/pipeline-flow.svg" class="img-fluid" alt="Diagrama da Etapa Preparação em sete Passos: importar dados do DATASUS, corrigir encoding, padronizar nomes e tipos, filtrar por CID-10, criar variáveis, filtrar perfil demográfico e agregar em série semanal. Abaixo, o contraste entre registros individuais e a série semanal, as decisões que mudam a pergunta e a verificação de qualidade."></a></p>
-<p>O projeto deste Pipeline está em <a href="pipeline/pipeline-preparacao-basica.climasus.json"><code>pipeline/pipeline-preparacao-basica.climasus.json</code></a>, com o código em <a href="pipeline/R/00-preparacao.R"><code>pipeline/R/00-preparacao.R</code></a>.</p>
+<section id="como-montar-a-preparação" class="level2">
+<h2 class="anchored" data-anchor-id="como-montar-a-preparação">Como montar a Preparação</h2>
+<p>Com o Pipeline vazio, o botão <strong>＋ Adicionar estas 7 etapas</strong> monta a preparação padrão do DATASUS. O Modelo <strong>Etapas 2-4: limpar, filtrar e agregar</strong>, no Centro de Pipelines, traz essa mesma sequência de sete Passos: importar, corrigir acentuação, padronizar, filtrar CID, criar variáveis, agregar e gerar relatório de qualidade.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="images/screenshots/studio-preparacao-pipeline.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Pipeline de Preparação no Studio: a sequência começa importando dados do DATASUS, passa por correção, padronização e filtro por CID, e termina com agregação semanal e relatório de qualidade."><img src="images/screenshots/studio-preparacao-pipeline.png" class="img-fluid figure-img" alt="Captura do canvas do climasus+ Studio mostrando um Pipeline de Preparação com importação, correção de caracteres, padronização, filtro por CID, criação de variáveis, agregação e relatório de qualidade."></a></p>
-<figcaption>Pipeline de Preparação no Studio: a sequência começa importando dados do DATASUS, passa por correção, padronização e filtro por CID, e termina com agregação semanal e relatório de qualidade.</figcaption>
+<p><a href="images/screenshots/studio-preparacao-pipeline.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Pipeline de Preparação no Studio: importação do DATASUS, correção de caracteres, padronização, filtro por CID, criação de variáveis, agregação semanal e relatório de qualidade."><img src="images/screenshots/studio-preparacao-pipeline.png" class="img-fluid figure-img" alt="Captura do canvas do climasus+ Studio com os sete Passos do Modelo de preparação: Importar dados do DATASUS, Corrigir acentuação e caracteres, Padronizar nomes e valores, Filtrar por CID-10 ou grupo de doença, Criar variáveis derivadas, Agregar dados em série temporal e Gerar relatório de qualidade dos dados."></a></p>
+<figcaption>Pipeline de Preparação no Studio: importação do DATASUS, correção de caracteres, padronização, filtro por CID, criação de variáveis, agregação semanal e relatório de qualidade.</figcaption>
 </figure>
 </div>
-<div class="callout callout-style-default callout-tip callout-titled">
+<section id="passo-a-passo" class="level3">
+<h3 class="anchored" data-anchor-id="passo-a-passo">Passo a passo</h3>
+<ol type="1">
+<li><p><strong>Importar os dados</strong> — Função <strong>Importar dados do DATASUS</strong> (<code>sus_data_import</code>). Escolha <code>system</code>, <code>uf</code> (ou <code>region</code>) e <code>year</code>. Exemplos de <code>year</code>: <code>2022</code>, <code>2019:2025</code> ou <code>c(2022, 2025)</code>. Para SIH, CNES e SIA, preencha também <code>month</code> (<code>1</code>, <code>1:12</code> ou <code>c(1, 4, 6)</code>).</p></li>
+<li><p><strong>Corrigir e padronizar</strong> — Funções <strong>Corrigir acentuação e caracteres</strong> (<code>sus_data_clean_encoding</code>) e <strong>Padronizar nomes e valores</strong> (<code>sus_data_standardize</code>). Confira no Resultado os nomes das colunas, os tipos e as categorias.</p></li>
+<li><p><strong>Filtrar o desfecho</strong> — Função <strong>Filtrar por CID-10 ou grupo de doença</strong> (<code>sus_data_filter_cid</code>). Use <code>disease_group</code>, <code>icd_codes</code> ou os dois combinados com <code>match_type</code>. O filtro não se aplica a dados do SINAN; para SINAN, use <strong>Filtrar por classificação final (SINAN)</strong> (<code>sus_data_filter_classification</code>) quando precisar remover casos descartados.</p></li>
+<li><p><strong>Criar variáveis e filtrar a população</strong> — Função <strong>Criar variáveis derivadas</strong> (<code>sus_data_create_variables</code>) e, em seguida, <strong>Filtrar por características demográficas</strong> (<code>sus_data_filter_demographics</code>). O filtro de idade usa <code>age_range</code>; confira na tabela se os limites estão inclusivos conforme o seu critério.</p></li>
+<li><p><strong>Conferir os registros (opcional)</strong> — Função <strong>Verificar erros nos registros</strong> (<code>sus_data_check</code>). O Resultado é um diagnóstico em tabela: ele não altera os dados, mas mostra o que a agregação corrige ou ignora.</p></li>
+<li><p><strong>Agregar</strong> — Função <strong>Agregar dados em série temporal</strong> (<code>sus_data_aggregate</code>). Escolha <code>time_unit</code> (<code>day</code>, <code>week</code>, <code>epiweek</code>, <code>month</code> etc.), <code>group_by</code> (por exemplo, <code>codigo_municipio_residencia</code>), <code>date_col</code> (data do óbito, da internação ou dos primeiros sintomas) e <code>complete_dates</code>. A agregação semanal é a escolha mais comum para desfechos agudos.</p></li>
+<li><p><strong>Gerar o relatório de qualidade</strong> — Função <strong>Gerar relatório de qualidade dos dados</strong> (<code>sus_data_quality_report</code>). O relatório reúne o histórico dos Passos anteriores e aponta completude, distribuição demográfica, datas, CID e cobertura geográfica.</p></li>
+<li><p><strong>Visualizar e exportar</strong> — Use <strong>Gerar gráfico de série temporal</strong> (<code>sus_data_plot_aggregate_ts</code>), <strong>Mapear dados agregados por município</strong> (<code>sus_data_plot_aggregate_map</code>) ou <strong>Visualizar perfil demográfico</strong> (<code>sus_data_plot_demographics</code>) para conferir a série. Para guardar a tabela processada, use <strong>Exportar dados processados</strong> (<code>sus_data_export</code>).</p></li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled" title="Parâmetros que merecem atenção">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -382,66 +363,15 @@ Parâmetros que merecem atenção
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Neste exercício, os Parâmetros que mudam a pergunta analítica são poucos: <code>system</code>, <code>uf</code> e <code>year</code> definem a fonte, o território e o período; <code>disease_group</code> define o desfecho de saúde; <code>age_range</code> define a população; e <code>time_unit</code> define a escala temporal da série. Os demais Parâmetros podem ficar no padrão enquanto você estiver aprendendo o fluxo.</p>
+<p><code>system</code>, <code>uf</code> e <code>year</code> definem a fonte, o território e o período. <code>disease_group</code> ou <code>icd_codes</code> define o desfecho. <code>age_range</code> define a população. <code>time_unit</code>, <code>group_by</code> e <code>date_col</code> definem a série que seguirá para a Integração. Os demais Parâmetros podem ficar no padrão enquanto você conhece o fluxo.</p>
 </div>
 </div>
-<section id="passo-a-passo" class="level3">
-<h3 class="anchored" data-anchor-id="passo-a-passo">Passo a passo</h3>
-<ol type="1">
-<li><p><strong>Importar</strong> — Função <strong>Importar dados do DATASUS</strong> (<code>sus_data_import</code>). Parâmetro-chave: <code>system = "SIM-DO"</code> (óbitos), <code>uf</code> com os estados de interesse (ex. <code>"SP"</code>) e <code>year</code> com o(s) ano(s) de interesse — um ano (<code>2022</code>), um intervalo (<code>2019:2025</code>) ou uma lista (<code>c(2022, 2025)</code>) — os três são obrigatórios. Para sistemas mensais (SIH, CNES e SIA), <code>month</code> também é obrigatório: use um mês (<code>1</code>), o ano inteiro (<code>1:12</code>) ou uma seleção como <code>c(1, 4, 6)</code>. O Resultado é uma tabela bruta de óbitos, ainda sem qualquer recorte.</p></li>
-<li><p><strong>Padronizar / corrigir encoding</strong> — Funções <strong>Corrigir acentuação e caracteres</strong> (<code>sus_data_clean_encoding</code>) e depois <strong>Padronizar nomes e valores</strong> (<code>sus_data_standardize</code>). Não há parâmetro que o leitor precise decidir aqui — é transformação automatizada — mas é necessário conferir nomes, tipos e categorias no Resultado. A execução sem erro não garante que todos os problemas da base tenham sido corrigidos.</p></li>
-<li><p><strong>Filtrar por CID</strong> — Função <strong>Filtrar por CID-10 ou grupo de doença</strong> (<code>sus_data_filter_cid</code>). Parâmetro-chave: <code>disease_group = "respiratory"</code> (grupo de causas respiratórias, códigos que começam com a letra J na CID-10). O Resultado passa de “todos os óbitos” para “só os óbitos respiratórios”. Este Passo exige <code>disease_group</code> <strong>ou</strong> <code>icd_codes</code>: se os dois ficarem vazios, o Studio avisa antes de executar.</p></li>
-<li><p><strong>Criar variáveis e filtrar por demografia</strong> — execute <strong>Criar variáveis derivadas</strong> (<code>sus_data_create_variables</code>) antes de <strong>Filtrar por características demográficas</strong> (<code>sus_data_filter_demographics</code>), para disponibilizar a idade em anos. O exemplo histórico usa <code>age_range = c(0, 5)</code>. Na implementação consultada, ambos os limites são inclusivos: esse filtro não equivale à idade estritamente menor que 5 anos. Para esse último recorte, confira a variável de idade e aplique explicitamente <code>idade &lt; 5</code> na preparação; não altere apenas o rótulo dos resultados.</p></li>
-<li><p><strong>Agregar</strong> — use <strong>Agregar dados em série temporal</strong> (<code>sus_data_aggregate</code>) com <code>time_unit = "week"</code>, agrupamento municipal e <code>complete_dates = TRUE</code>. Confira se os períodos acrescentados representam zeros de ocorrência, e não falhas de cobertura. A agregação semanal é uma escolha deste exercício. Séries diárias preservam variações agudas; séries semanais ou mensais respondem a outras escalas e exigem defasagens compatíveis.</p></li>
-<li><p><strong>Relatório de qualidade</strong> — Função <strong>Gerar relatório de qualidade dos dados</strong> (<code>sus_data_quality_report</code>). Não recorta nem transforma nada; produz um Resultado de texto em seções, com base no histórico de Passos já aplicados no Pipeline.</p></li>
-</ol>
-<p>Ao final, o exercício reúne seis grupos de operações e oito Funções, com cada Passo como um Nó no grafo — trocar a ordem entre filtro e agregação, por exemplo, mudaria o resultado: agregar antes de filtrar contaria óbitos que você não quer incluir.</p>
 </section>
 </section>
 <section id="como-ler-o-relatório-de-qualidade" class="level2">
 <h2 class="anchored" data-anchor-id="como-ler-o-relatório-de-qualidade">Como ler o relatório de qualidade</h2>
-<p><strong>Gerar relatório de qualidade dos dados</strong> (<code>sus_data_quality_report</code>) não é um veredito de aprovação ou reprovação — é um diagnóstico. Ele lê o que já foi feito nos Passos anteriores e organiza, em seções, o que vale conferir: completude dos dados (faltam meses? faltam municípios?), consistência da distribuição demográfica com o esperado, e sinais de problema estrutural na série temporal.</p>
-<div class="callout callout-style-default callout-important callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Um alerta no relatório não bloqueia o Pipeline
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>Se a seção de completude apontar meses com poucos registros, isso não impede você de seguir para a Integração — é uma informação para <em>decidir com conhecimento de causa</em>. Talvez o recorte de doença escolhido seja raro naquele território (esperado), talvez haja um problema real de sub-registro (vale investigar antes de seguir). O relatório não decide por você; ele só evita que você siga sem saber.</p>
-</div>
-</div>
-<p>Para o gestor público, essa seção costuma ser a mais operacional do capítulo: é o ponto em que o Studio mostra, em linguagem direta, se a base de dados escolhida sustenta a pergunta em análise — antes de qualquer número aparecer num relatório para tomada de decisão.</p>
-</section>
-<section id="registro-de-saúde-não-é-igual-a-ocorrência-na-população" class="level2">
-<h2 class="anchored" data-anchor-id="registro-de-saúde-não-é-igual-a-ocorrência-na-população">Registro de saúde não é igual a ocorrência na população</h2>
-<p>Óbito, internação, atendimento e notificação são desfechos diferentes. Cada um depende de acesso ao serviço, definição de caso, cobertura do sistema e qualidade do preenchimento. Uma contagem maior pode refletir mais ocorrência, maior procura, melhor registro ou uma combinação desses fatores. Quando a pergunta exige comparar municípios, considere a população sob risco e avalie se os denominadores e períodos são compatíveis.</p>
-<p>Não use este capítulo para identificar uma pessoa ou inferir o diagnóstico individual a partir de uma tabela agregada. O Pipeline apoia vigilância e planejamento populacional; decisões clínicas dependem de avaliação profissional e dos protocolos do serviço.</p>
-<p>Com uma série de saúde limpa, recortada, agregada e com seu relatório de qualidade em mãos, o Pipeline está pronto para a próxima Etapa: cruzar essa série com dados climáticos e de território. É esse o assunto do Capítulo 3.</p>
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Verifique se ficou
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-5" class="callout-5-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p><strong>1. Por que filtrar por CID e filtrar por demografia são dois Passos separados, e não um só?</strong></p>
-<p>São dois eixos de recorte independentes: CID define <em>o quê</em> está sendo contado (a doença), demografia define <em>quem</em> está sendo contado (idade, sexo, território). Separar os dois permite recombinar cada recorte sem refazer o outro.</p>
-<p><strong>2. O relatório de qualidade aponta um problema no recorte que você escolheu. Isso significa que o Pipeline não pode continuar?</strong></p>
-<p>Não. <strong>Gerar relatório de qualidade dos dados</strong> (<code>sus_data_quality_report</code>) é diagnóstico, não bloqueio — ele mostra o que vale conferir, mas quem decide se segue, ajusta o recorte ou investiga a causa é quem está montando o Pipeline.</p>
-<p><strong>3. Qual Etapa vem depois da Preparação, e por que os dados precisam estar “prontos” antes dela?</strong></p>
-<p>Vem a Etapa Integração (Capítulo 3), que cruza a série de saúde já preparada com dados climáticos e socioeconômicos. Se a série de saúde ainda tiver encoding quebrado, datas fora de padrão ou registros que não deveriam estar no recorte, o cruzamento com clima pode ficar incorreto. A qualidade precisa ser conferida também após as junções.</p>
-</div>
-</div>
-</div>
+<p><strong>Gerar relatório de qualidade dos dados</strong> (<code>sus_data_quality_report</code>) é um diagnóstico, não um bloqueio. Ele mostra o que vale conferir antes de seguir: meses ou municípios sem registro, categorias fora do padrão, datas inválidas ou cobertura geográfica incompleta. Um alerta no relatório indica um ponto para investigar ou documentar; quem decide se ajusta o recorte ou segue para a Integração é você.</p>
+<p>Com a série de saúde preparada, agregada e conferida, o próximo Passo é a Etapa <strong>Integração</strong>, no Capítulo 3.</p>
 
 
 </section>
@@ -873,13 +803,13 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="./part-2-pipeline.html" class="pagination-link" aria-label="Parte II · Etapas do Pipeline">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Parte II · Etapas do Pipeline</span></span>
+      <a href="./part-2-pipeline.html" class="pagination-link" aria-label="Parte II · As Etapas do Pipeline">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Parte II · As Etapas do Pipeline</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./03-etapa-integracao.html" class="pagination-link" aria-label="Etapa Integração: clima, saúde e território na mesma análise">
-        <span class="nav-page-text"><span class="chapter-title">Etapa Integração: clima, saúde e território na mesma análise</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./03-etapa-integracao.html" class="pagination-link" aria-label="Etapa Integração: saúde, clima e território">
+        <span class="nav-page-text"><span class="chapter-title">Etapa Integração: saúde, clima e território</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
@@ -887,7 +817,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>climasus+ Studio · Guia prático · 1ª edição, 2026</p>
+<p>climasus+ Studio · Guia do usuário · 1ª edição, 2026</p>
 </div>   
     <div class="nav-footer-center">
 <p>Apoio: INCT-CONEXAO</p>

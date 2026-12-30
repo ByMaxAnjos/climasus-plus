@@ -6,9 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Guia prático do climasus+ Studio para gestores públicos, acadêmicos e comunidade: do dado à decisão em clima e saúde, com ênfase na Amazônia.">
+<meta name="description" content="Guia do usuário do climasus+ Studio: interface, Funções, Etapas do Pipeline, Modelos prontos e referência de Parâmetros.">
 
-<title>Vigilância e gestão: monte um Pipeline com os Modelos prontos – climasus+ Studio</title>
+<title>Centro de Pipelines: Modelos prontos – climasus+ Studio</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -31,8 +31,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./05-da-evidencia-a-acao.html" rel="next">
-<link href="./part-3-gestor.html" rel="prev">
+<link href="./06-modelos-estudo-de-caso.html" rel="next">
+<link href="./part-3-modelos.html" rel="prev">
 <link href="./images/brand/favicon.png" rel="icon" type="image/png">
 <script src="site_libs/quarto-html/quarto.js"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
@@ -74,16 +74,16 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
-<meta name="description" content="Guia prático do climasus+ Studio para gestores públicos, acadêmicos e comunidade: do dado à decisão em clima e saúde, com ênfase na Amazônia.">
+<meta name="description" content="Guia do usuário do climasus+ Studio: interface, Funções, Etapas do Pipeline, Modelos prontos e referência de Parâmetros.">
 <meta name="author" content="Max Anjos · ecossistema climaSUS">
-<meta name="keywords" content="climasus, clima, saúde, Amazônia, DATASUS, SUS, Fiocruz, INCT-CONEXAO, análise espacial, epidemiologia">
-<meta property="og:title" content="Vigilância e gestão: monte um Pipeline com os Modelos prontos – climasus+ Studio">
-<meta property="og:description" content="Guia prático do climasus+ Studio para gestores públicos, acadêmicos e comunidade: do dado à decisão em clima e saúde, com ênfase na Amazônia.">
+<meta name="keywords" content="climasus, Studio, saúde, clima, ambiente, território, DATASUS, SUS, Fiocruz, INCT-CONEXAO, Pipeline, Funções">
+<meta property="og:title" content="Centro de Pipelines: Modelos prontos – climasus+ Studio">
+<meta property="og:description" content="Guia do usuário do climasus+ Studio: interface, Funções, Etapas do Pipeline, Modelos prontos e referência de Parâmetros.">
 <meta property="og:type" content="book">
 <meta property="og:image" content="images/brand/capa-guia.jpg">
 <meta property="og:image:width" content="1600">
 <meta property="og:image:height" content="2400">
-<meta property="og:image:alt" content="Capa do guia prático do climasus+ Studio, com o título Do dado à decisão em saúde e fotografia de crianças tembés na Amazônia.">
+<meta property="og:image:alt" content="Capa do guia do usuário do climasus+ Studio, com fotografia de crianças tembés na Amazônia.">
 <meta name="theme-color" content="#0B2420">
 
 <link rel="preload" href="theme/fonts/petrona-var.woff2" as="font" type="font/woff2" crossorigin="">
@@ -105,7 +105,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./04-modelos-vigilancia.html"><span class="chapter-title">Vigilância e gestão: monte um Pipeline com os Modelos prontos</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./05-modelos-prontos.html"><span class="chapter-title">Centro de Pipelines: Modelos prontos</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Procurar" onclick="window.quartoOpenSearch();">
@@ -165,92 +165,62 @@ ul.task-list li input[type="checkbox"] {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./part-1-fundamentos.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte I · Fundamentos</span></a>
+  <a href="./part-1-fundamentos.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte I · Conhecendo o Studio</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./01-conhecendo-o-studio.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Conhecendo o climasus+ Studio: como a análise se organiza</span></a>
+  <a href="./01-conhecendo-o-studio.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Conhecendo o climasus+ Studio</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./part-2-pipeline.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte II · Etapas do Pipeline</span></a>
+  <a href="./part-2-pipeline.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte II · As Etapas do Pipeline</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./02-etapa-preparacao.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Etapa Preparação: dados de saúde prontos antes de tudo</span></a>
+  <a href="./02-etapa-preparacao.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Etapa Preparação: dados de saúde prontos</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./03-etapa-integracao.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Etapa Integração: clima, saúde e território na mesma análise</span></a>
+  <a href="./03-etapa-integracao.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Etapa Integração: saúde, clima e território</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./part-3-gestor.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte III · Vigilância e gestão</span></a>
+  <a href="./04-etapa-analise-modelagem.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Etapa Análise &amp; Modelagem</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./04-modelos-vigilancia.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Vigilância e gestão: monte um Pipeline com os Modelos prontos</span></a>
+  <a href="./part-3-modelos.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte III · Modelos prontos</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./05-da-evidencia-a-acao.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Da evidência à ação: usar resultados com responsabilidade</span></a>
+  <a href="./05-modelos-prontos.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Centro de Pipelines: Modelos prontos</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./part-4-pesquisador.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte IV · Pesquisa avançada</span></a>
+  <a href="./06-modelos-estudo-de-caso.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Modelos de estudo de caso</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./06-etapa-analise-modelagem.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Etapa Análise &amp; Modelagem: do padrão observado à evidência estatística</span></a>
+  <a href="./07-glossario.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Glossário do climasus+ Studio</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./part-5-casos.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte V · Estudos de caso</span></a>
+  <a href="./08-parametros.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Referência de Parâmetros</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./07-caso-respiratorio-pediatrico.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Estudo de caso: mortalidade respiratória pediátrica e temperatura</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./08-caso-dengue-clima.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Estudo de caso: dengue e graus-dia</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./09-caso-cardio-idosos-calor.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Estudo de caso: mortalidade cardiovascular em idosos e ondas de calor</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./10-caso-hospitalizacoes-frio.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Estudo de caso: hospitalizações respiratórias e frio</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./11-glossario.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Glossário do climasus+ Studio</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./12-parametros-avancados.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Referência rápida de Parâmetros</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./13-referencias.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Referências</span></a>
+  <a href="./09-referencias.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Referências</span></a>
   </div>
 </li>
     </ul>
@@ -265,11 +235,17 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Índice</h2>
    
   <ul>
-  <li><a href="#mortalidade-respiratória-pediátrica-e-temperatura" id="toc-mortalidade-respiratória-pediátrica-e-temperatura" class="nav-link active" data-scroll-target="#mortalidade-respiratória-pediátrica-e-temperatura">Mortalidade respiratória pediátrica e temperatura</a></li>
-  <li><a href="#dengue-e-graus-dia" id="toc-dengue-e-graus-dia" class="nav-link" data-scroll-target="#dengue-e-graus-dia">Dengue e graus-dia</a></li>
-  <li><a href="#mortalidade-cardiovascular-em-idosos-e-ondas-de-calor" id="toc-mortalidade-cardiovascular-em-idosos-e-ondas-de-calor" class="nav-link" data-scroll-target="#mortalidade-cardiovascular-em-idosos-e-ondas-de-calor">Mortalidade cardiovascular em idosos e ondas de calor</a></li>
-  <li><a href="#hospitalizações-respiratórias-e-frio" id="toc-hospitalizações-respiratórias-e-frio" class="nav-link" data-scroll-target="#hospitalizações-respiratórias-e-frio">Hospitalizações respiratórias e frio</a></li>
-  <li><a href="#depois-de-carregar-um-modelo" id="toc-depois-de-carregar-um-modelo" class="nav-link" data-scroll-target="#depois-de-carregar-um-modelo">Depois de carregar um Modelo</a></li>
+  <li><a href="#como-usar-o-centro-de-pipelines" id="toc-como-usar-o-centro-de-pipelines" class="nav-link active" data-scroll-target="#como-usar-o-centro-de-pipelines">Como usar o Centro de Pipelines</a></li>
+  <li><a href="#os-23-modelos-disponíveis" id="toc-os-23-modelos-disponíveis" class="nav-link" data-scroll-target="#os-23-modelos-disponíveis">Os 23 Modelos disponíveis</a>
+  <ul class="collapse">
+  <li><a href="#trilha-do-pipeline-3-modelos" id="toc-trilha-do-pipeline-3-modelos" class="nav-link" data-scroll-target="#trilha-do-pipeline-3-modelos">Trilha do pipeline — 3 Modelos</a></li>
+  <li><a href="#clima-ambiente-9-modelos" id="toc-clima-ambiente-9-modelos" class="nav-link" data-scroll-target="#clima-ambiente-9-modelos">Clima &amp; ambiente — 9 Modelos</a></li>
+  <li><a href="#tutoriais-temáticos-3-modelos" id="toc-tutoriais-temáticos-3-modelos" class="nav-link" data-scroll-target="#tutoriais-temáticos-3-modelos">Tutoriais temáticos — 3 Modelos</a></li>
+  <li><a href="#estudos-de-caso-4-modelos" id="toc-estudos-de-caso-4-modelos" class="nav-link" data-scroll-target="#estudos-de-caso-4-modelos">Estudos de caso — 4 Modelos</a></li>
+  <li><a href="#modelagem-4-modelos" id="toc-modelagem-4-modelos" class="nav-link" data-scroll-target="#modelagem-4-modelos">Modelagem — 4 Modelos</a></li>
+  </ul></li>
+  <li><a href="#personalizar-um-modelo-carregado" id="toc-personalizar-um-modelo-carregado" class="nav-link" data-scroll-target="#personalizar-um-modelo-carregado">Personalizar um Modelo carregado</a></li>
+  <li><a href="#biblioteca-de-pipelines-do-guia" id="toc-biblioteca-de-pipelines-do-guia" class="nav-link" data-scroll-target="#biblioteca-de-pipelines-do-guia">Biblioteca de Pipelines do guia</a></li>
   </ul>
 <div class="toc-actions"><ul><li><a href="https://github.com/ByMaxAnjos/climasus-plus/issues/new" class="toc-action"><i class="bi bi-github"></i>Criar uma issue</a></li></ul></div></nav>
     </div>
@@ -279,8 +255,8 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-title">Vigilância e gestão: monte um Pipeline com os Modelos prontos</span></h1>
-<p class="subtitle lead">Capítulo 04 · Vigilância e gestão</p>
+<h1 class="title"><span class="chapter-title">Centro de Pipelines: Modelos prontos</span></h1>
+<p class="subtitle lead">Capítulo 05 · Modelos prontos</p>
 </div>
 
 
@@ -297,232 +273,273 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Este capítulo é voltado a quem trabalha na vigilância e na gestão: mostra os quatro Modelos de estudo de caso do guia, prontos para carregar em um clique no <strong>Centro de Pipelines</strong>, com cada Passo já preenchido.</p>
-<p>Os quatro Modelos abaixo são os mesmos arcos analisados em profundidade estatística nos Capítulos 7 a 10 — aqui o objetivo é outro: mostrar a montagem completa do Pipeline, passo a passo, para quem quer carregar um Modelo, ajustar o território e o período, e obter um primeiro Resultado sem escrever uma única linha de código.</p>
+<p>O <strong>Centro de Pipelines</strong> reúne os <strong>Modelos</strong> do Studio: Pipelines já montados, com Passos, ordem e Parâmetros preenchidos, que você carrega como ponto de partida editável. O botão <strong>Pipelines</strong> da barra superior abre o Centro; o botão <strong>Modelos</strong> inicia o Tutorial guiado.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/screenshots/studio-centro-pipelines.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Centro de Pipelines: busca, abas por categoria e cartões com número de Passos, selos de origem dos dados e botão Carregar no Pipeline."><img src="images/screenshots/studio-centro-pipelines.png" class="img-fluid figure-img" alt="Captura do Centro de Pipelines com as abas Recomendados, Trilha do pipeline, Clima &amp; ambiente, Tutoriais temáticos, Estudos de caso e Modelagem e os cartões de Modelos disponíveis."></a></p>
+<figcaption>Centro de Pipelines: busca, abas por categoria e cartões com número de Passos, selos de origem dos dados e botão Carregar no Pipeline.</figcaption>
+</figure>
+</div>
+<section id="como-usar-o-centro-de-pipelines" class="level2">
+<h2 class="anchored" data-anchor-id="como-usar-o-centro-de-pipelines">Como usar o Centro de Pipelines</h2>
+<ol type="1">
+<li><strong>Abra o Centro</strong> — clique em <strong>Pipelines</strong> na barra superior.</li>
+<li><strong>Encontre um Modelo</strong> — use a busca (nome, tema ou Função técnica) ou navegue pelas abas:
+<ul>
+<li><strong>Recomendados</strong> — três Modelos de entrada: importar dados, limpar/filtrar/agregar e o caso respiratório pediátrico.</li>
+<li><strong>Trilha do pipeline</strong> — os três Modelos básicos de preparação e visualização.</li>
+<li><strong>Clima &amp; ambiente</strong> — obtenção de clima por estação ou grade, poluição, queimadas, arborização e integração de exposição.</li>
+<li><strong>Tutoriais temáticos</strong> — índices bioclimáticos, ondas de calor e ondas de frio.</li>
+<li><strong>Estudos de caso</strong> — os quatro Pipelines completos de estudo de caso.</li>
+<li><strong>Modelagem</strong> — DLNM, Bayes espacial, case-crossover/ITS e aprendizado de máquina.</li>
+</ul></li>
+<li><strong>Leia o cartão</strong> — cada cartão mostra o número de Passos, os selos <strong>baixa dados</strong> (o Modelo acessa fontes externas) e <strong>requer dados</strong> (precisa de uma tabela já preparada em <strong>Ler dados exportados</strong>), a descrição e o link <strong>Ver funções técnicas</strong> com os identificadores <code>sus_*</code>.</li>
+<li><strong>Carregue no Pipeline</strong> — clique em <strong>Carregar no Pipeline</strong>. Os Passos entram no grafo já conectados na ordem do Modelo.</li>
+<li><strong>Ajuste antes de executar</strong> — revise o território (<code>uf</code>, <code>municipalities</code>), o período (<code>year</code>/<code>years</code>), o desfecho (<code>disease_group</code>, <code>icd_codes</code>) e as colunas de entrada (<code>outcome_col</code>, <code>path</code>). Um Modelo é um ponto de partida, não um Pipeline fechado.</li>
+<li><strong>Execute</strong> — use <strong>▶ Executar tudo</strong> ou <strong>Executar este passo</strong> para testar um Passo por vez.</li>
+</ol>
+</section>
+<section id="os-23-modelos-disponíveis" class="level2">
+<h2 class="anchored" data-anchor-id="os-23-modelos-disponíveis">Os 23 Modelos disponíveis</h2>
+<section id="trilha-do-pipeline-3-modelos" class="level3">
+<h3 class="anchored" data-anchor-id="trilha-do-pipeline-3-modelos">Trilha do pipeline — 3 Modelos</h3>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
+<col style="width: 30%">
+<col style="width: 40%">
+<col style="width: 30%">
 </colgroup>
 <thead>
 <tr class="header">
 <th>Modelo</th>
-<th>Pergunta de vigilância</th>
-<th>Território e período</th>
-<th>Passos</th>
+<th style="text-align: right;">Passos</th>
+<th>O que faz</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Mortalidade respiratória pediátrica e temperatura</td>
-<td>Crianças menores de 5 anos têm mais óbitos respiratórios em dias de temperatura extrema?</td>
-<td>Sudeste (SP, RJ, MG, ES), 2015–2019</td>
-<td>14</td>
+<td><strong>Etapa 1: importar dados de saúde</strong></td>
+<td style="text-align: right;">2</td>
+<td>Importa dados do DATASUS (SIM-DO, SP, 2015–2019) e gera o relatório de qualidade.</td>
 </tr>
 <tr class="even">
-<td>Dengue e graus-dia</td>
-<td>O acúmulo de calor favorável ao vetor antecipa alta de casos de dengue?</td>
-<td>CE, PE, BA e MA, 2015–2019</td>
-<td>12</td>
+<td><strong>Etapas 2-4: limpar, filtrar e agregar</strong></td>
+<td style="text-align: right;">7</td>
+<td>Importa, corrige acentuação, padroniza, filtra CID respiratório, cria variáveis, agrega semanalmente por município e gera relatório de qualidade.</td>
 </tr>
 <tr class="odd">
-<td>Mortalidade cardiovascular em idosos e ondas de calor</td>
-<td>Ondas de calor aumentam óbitos cardiovasculares em idosos?</td>
-<td>SP (estado no snapshot; capital na replicação), 2010–2019</td>
-<td>16</td>
-</tr>
-<tr class="even">
-<td>Hospitalizações respiratórias e frio</td>
-<td>Um evento de frio muda o nível de internações respiratórias?</td>
-<td>Porto Alegre (RS), 2010–2019</td>
-<td>13</td>
+<td><strong>Qualidade e visualização da série agregada</strong></td>
+<td style="text-align: right;">5</td>
+<td>Lê uma tabela agregada, gera relatório de qualidade, checagem da série temporal, gráfico temporal e mapa municipal.</td>
 </tr>
 </tbody>
 </table>
-<p>Os territórios da tabela são exemplos nacionais, não um limite do método. Para aplicar à Amazônia, ajuste UF ou região, período e fonte climática; em municípios com pouca cobertura de estação, a grade (CHIRPS, ERA5) costuma ser mais adequada.</p>
-<p>Os Capítulos 7 a 10 mostram os <strong>resultados reais</strong> de uma execução congelada em 26/10/2026, com fonte, N, figuras e scripts. Eles descrevem aquele snapshot; não são previsões nem achados generalizáveis para outros territórios.</p>
+</section>
+<section id="clima-ambiente-9-modelos" class="level3">
+<h3 class="anchored" data-anchor-id="clima-ambiente-9-modelos">Clima &amp; ambiente — 9 Modelos</h3>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
+<col style="width: 30%">
+<col style="width: 40%">
+<col style="width: 30%">
 </colgroup>
 <thead>
 <tr class="header">
 <th>Modelo</th>
-<th>Resultado principal no snapshot</th>
-<th>Leitura</th>
+<th style="text-align: right;">Passos</th>
+<th>O que faz</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Respiratório pediátrico</td>
-<td>RR 0,97 (0,78–1,21); AF total −29,1%</td>
-<td>Sem associação estável; AF negativa não interpretável como carga</td>
+<td><strong>Clima de estações (INMET)</strong></td>
+<td style="text-align: right;">2</td>
+<td>Importa temperatura, umidade e chuva das estações INMET e preenche falhas com XGBoost.</td>
 </tr>
 <tr class="even">
-<td>Dengue/GDD</td>
-<td>RR 0,71 (0,53–0,96); dispersão 95,6; lag no limite</td>
-<td>Modelo instável; não concluir proteção nem pico em 84 dias</td>
+<td><strong>Normais climatológicas (1991–2020)</strong></td>
+<td style="text-align: right;">1</td>
+<td>Baixa as normais climatológicas do INMET para uso como linha de base.</td>
 </tr>
 <tr class="odd">
-<td>Cardiovascular/calor</td>
-<td>AF calor 2,12%; frio 2,25%; total 4,36%</td>
-<td>Carga modesta, dominada pelo frio; cautela com MMT/poluição</td>
+<td><strong>Precipitação em grade (CHIRPS)</strong></td>
+<td style="text-align: right;">1</td>
+<td>Extrai chuva CHIRPS agregada por município.</td>
 </tr>
 <tr class="even">
-<td>Hospitalizações/frio</td>
-<td>RR de nível 0,62 (0,58–0,66)</td>
-<td>Queda, não aumento; não concluir que frio protege</td>
+<td><strong>Temperatura e precipitação em grade (ERA5)</strong></td>
+<td style="text-align: right;">1</td>
+<td>Obtém temperatura e chuva da reanálise ERA5-Land por município.</td>
+</tr>
+<tr class="odd">
+<td><strong>Clima diário por município (BR-DWGD)</strong></td>
+<td style="text-align: right;">1</td>
+<td>Importa temperatura máxima, mínima e chuva por dia e município do BR-DWGD (MG, 2018–2022).</td>
+</tr>
+<tr class="even">
+<td><strong>Poluição do ar PM2.5 (GHAP)</strong></td>
+<td style="text-align: right;">1</td>
+<td>Baixa PM2,5 e O3 do GHAP (~1 km) agregados por município.</td>
+</tr>
+<tr class="odd">
+<td><strong>Arborização (dossel) × saúde por município</strong></td>
+<td style="text-align: right;">8</td>
+<td>Prepara a saúde por município e ano, calcula altura/cobertura do dossel (Meta/WRI) e junta as tabelas.</td>
+</tr>
+<tr class="even">
+<td><strong>Focos de queimadas (INPE/FIRMS)</strong></td>
+<td style="text-align: right;">1</td>
+<td>Obtém a contagem de focos de queimada por município.</td>
+</tr>
+<tr class="odd">
+<td><strong>Exposição aguda saúde × clima (lag distribuído)</strong></td>
+<td style="text-align: right;">6</td>
+<td>Lê a saúde preparada, vincula limites geográficos, importa INMET, preenche falhas, cruza com defasagem distribuída de 0–21 dias e visualiza.</td>
 </tr>
 </tbody>
 </table>
-<p>Esses resultados são um exercício de <strong>leitura crítica</strong>: nem toda execução real produz a associação esperada, e o guia mostra o que fazer quando isso acontece.</p>
-<div class="callout callout-style-default callout-tip callout-titled">
+</section>
+<section id="tutoriais-temáticos-3-modelos" class="level3">
+<h3 class="anchored" data-anchor-id="tutoriais-temáticos-3-modelos">Tutoriais temáticos — 3 Modelos</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 40%">
+<col style="width: 30%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Modelo</th>
+<th style="text-align: right;">Passos</th>
+<th>O que faz</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Índices bioclimáticos para saúde pública</strong></td>
+<td style="text-align: right;">3</td>
+<td>Importa INMET, preenche falhas e calcula indicadores como UTCI, WBGT e índice de calor.</td>
+</tr>
+<tr class="even">
+<td><strong>Ondas de calor: detectar e visualizar</strong></td>
+<td style="text-align: right;">5</td>
+<td>Importa INMET, preenche falhas, calcula indicadores, detecta ondas de calor (WHO) e visualiza os eventos.</td>
+</tr>
+<tr class="odd">
+<td><strong>Ondas de frio: detectar e visualizar</strong></td>
+<td style="text-align: right;">5</td>
+<td>Importa INMET, preenche falhas, calcula indicadores, detecta ondas de frio (WHO) e visualiza os eventos.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="estudos-de-caso-4-modelos" class="level3">
+<h3 class="anchored" data-anchor-id="estudos-de-caso-4-modelos">Estudos de caso — 4 Modelos</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 40%">
+<col style="width: 30%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Modelo</th>
+<th style="text-align: right;">Passos</th>
+<th>O que faz</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Mortalidade respiratória pediátrica e temperatura (Sudeste)</strong></td>
+<td style="text-align: right;">14</td>
+<td>Óbitos respiratórios em menores de 5 anos no Sudeste, INMET, DLNM e fração atribuível.</td>
+</tr>
+<tr class="even">
+<td><strong>Dengue e graus-dia (Nordeste)</strong></td>
+<td style="text-align: right;">12</td>
+<td>Casos de dengue no Nordeste, GDD base 11 °C, defasagens de 0–84 dias e DLNM.</td>
+</tr>
+<tr class="odd">
+<td><strong>Mortalidade cardiovascular em idosos e ondas de calor (SP)</strong></td>
+<td style="text-align: right;">16</td>
+<td>Óbitos cardiovasculares em idosos (60+), detecção de ondas de calor, DLNM e carga atribuível.</td>
+</tr>
+<tr class="even">
+<td><strong>Hospitalizações respiratórias e ondas de frio (Sul)</strong></td>
+<td style="text-align: right;">13</td>
+<td>Internações respiratórias em Porto Alegre, ondas de frio e série temporal interrompida.</td>
+</tr>
+</tbody>
+</table>
+<p>O Capítulo 6 descreve cada um desses quatro Modelos passo a passo.</p>
+</section>
+<section id="modelagem-4-modelos" class="level3">
+<h3 class="anchored" data-anchor-id="modelagem-4-modelos">Modelagem — 4 Modelos</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 40%">
+<col style="width: 30%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Modelo</th>
+<th style="text-align: right;">Passos</th>
+<th>O que faz</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Modelagem DLNM a partir de dados preparados</strong></td>
+<td style="text-align: right;">5</td>
+<td>Lê uma tabela com colunas <code>_lagN</code>, ajusta DLNM, visualiza a curva, calcula a fração atribuível e visualiza a fração.</td>
+</tr>
+<tr class="even">
+<td><strong>Modelo Bayesiano espacial (por município)</strong></td>
+<td style="text-align: right;">4</td>
+<td>Monta a matriz de vizinhança, lê uma tabela com uma linha por município, ajusta um modelo BYM com offset e gera o mapa de risco.</td>
+</tr>
+<tr class="odd">
+<td><strong>Case-crossover e série temporal interrompida</strong></td>
+<td style="text-align: right;">4</td>
+<td>Lê uma série de município único, filtra a cidade, ajusta case-crossover e ITS.</td>
+</tr>
+<tr class="even">
+<td><strong>Machine learning para predição</strong></td>
+<td style="text-align: right;">3</td>
+<td>Lê dados preparados, treina XGBoost agrupado por município e gera gráficos de desempenho e importância.</td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="personalizar-um-modelo-carregado" class="level2">
+<h2 class="anchored" data-anchor-id="personalizar-um-modelo-carregado">Personalizar um Modelo carregado</h2>
+<p>Depois de carregar um Modelo, o Pipeline é seu: você pode editar Parâmetros no Inspetor, renomear notas, duplicar um Passo, remover ou adicionar Funções e salvar o resultado com <strong>Arquivo → Salvar projeto</strong>.</p>
+<ul>
+<li><strong>Território e período</strong> — normalmente ficam nos primeiros Passos (<code>uf</code>, <code>region</code>, <code>year</code>, <code>years</code>, <code>municipalities</code>).</li>
+<li><strong>Desfecho</strong> — fica em <strong>Filtrar por CID-10 ou grupo de doença</strong> (<code>disease_group</code>, <code>icd_codes</code>) ou em Funções de filtro demográfico.</li>
+<li><strong>Exposição</strong> — fica em <code>climate_var</code>, <code>vars</code> ou no Passo de indicadores (<code>indicators</code>, <code>custom_thresholds</code>).</li>
+<li><strong>Modelo</strong> — fica em <code>outcome_col</code>, <code>lag_max</code>, <code>covariates</code>, <code>ref_value</code>, <code>family</code> e nos Parâmetros da fração atribuível.</li>
+<li><strong>Arquivos de entrada</strong> — Modelos com selo <strong>requer dados</strong> começam em <strong>Ler dados exportados</strong> (<code>sus_data_read</code>); clique no botão de pasta ao lado de <code>path</code> para escolher o arquivo.</li>
+</ul>
+<div class="callout callout-style-default callout-tip callout-titled" title="Dois cuidados com dados externos">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Como carregar um Modelo
+Dois cuidados com dados externos
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>No botão <strong>Pipelines</strong> da barra superior, busque pelo nome do Modelo (por exemplo, “dengue”) e clique em <strong>Carregar no Pipeline</strong>. Todos os Passos entram de uma vez no Pipeline, já ligados na ordem correta — você não precisa montar nó por nó.</p>
+<p>Modelos com selo <strong>baixa dados</strong> acessam DATASUS, INMET, CHIRPS, ERA5, BR-DWGD e outras fontes: é preciso internet e o tempo de execução varia conforme o período. Modelos com selo <strong>requer dados</strong> não baixam nada; use uma tabela já preparada ou exportada em <code>Parquet</code>, <code>CSV</code> ou <code>XLSX</code>.</p>
 </div>
 </div>
-<section id="mortalidade-respiratória-pediátrica-e-temperatura" class="level2">
-<h2 class="anchored" data-anchor-id="mortalidade-respiratória-pediátrica-e-temperatura">Mortalidade respiratória pediátrica e temperatura</h2>
-<ol type="1">
-<li><strong>Trazer os dados do sistema de saúde</strong> — óbitos (SIM-DO) em SP, RJ, MG e ES, 2015 a 2019.</li>
-<li><strong>Corrigir letras erradas nos textos</strong> — acentos e caracteres quebrados do DATASUS.</li>
-<li><strong>Padronizar nomes e categorias</strong> — nomes de coluna num formato único.</li>
-<li><strong>Selecionar a doença de interesse</strong> — causas respiratórias (CID-10 capítulo J).</li>
-<li><strong>Criar faixas de idade e data</strong> — faixas etárias e variáveis de calendário.</li>
-<li><strong>Recortar o grupo populacional</strong> — crianças menores de 5 anos.</li>
-<li><strong>Somar os casos ao longo do tempo</strong> — agregado por <strong>semana</strong> e por município, com semanas completas.</li>
-<li><strong>Juntar dados a limites geográficos</strong> — liga a série aos municípios.</li>
-<li><strong>Trazer dados de temperatura e umidade das estações</strong> — INMET, mesmos estados e anos.</li>
-<li><strong>Completar os buracos nos dados das estações</strong> — estima as falhas de temperatura e umidade, uma estação por vez.</li>
-<li><strong>Juntar saúde e clima na mesma tabela</strong> — cria defasagens de 0–21 dias para temperatura e umidade.</li>
-<li><strong>Estimar o risco ligado ao clima</strong> — DLNM com ajuste para umidade (<code>rh_mean_porc_lag0</code>) e tendência de 2 graus de liberdade por ano.</li>
-<li><strong>Ver a curva de risco</strong> — gráfico exposição-defasagem-risco.</li>
-<li><strong>Calcular quantos casos são atribuíveis ao clima</strong> — fração e número atribuível.</li>
-</ol>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/screenshots/studio-modelo-respiratorio.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Modelo “Mortalidade respiratória pediátrica e temperatura” carregado no Pipeline."><img src="images/screenshots/studio-modelo-respiratorio.png" class="img-fluid figure-img" alt="Captura do Pipeline do climasus+ Studio com os 14 passos do modelo de mortalidade respiratória pediátrica, em linguagem simples."></a></p>
-<figcaption>Modelo “Mortalidade respiratória pediátrica e temperatura” carregado no Pipeline.</figcaption>
-</figure>
-</div>
-<p>Para gestão, o Resultado que mais importa é o último: que fração dos óbitos respiratórios em crianças pequenas está associada a dias fora da faixa segura de temperatura. O Capítulo 7 retoma este mesmo arco com a leitura estatística completa.</p>
 </section>
-<section id="dengue-e-graus-dia" class="level2">
-<h2 class="anchored" data-anchor-id="dengue-e-graus-dia">Dengue e graus-dia</h2>
-<ol type="1">
-<li><strong>Trazer os dados do sistema de saúde</strong> — casos notificados de dengue (SINAN), UFs CE, PE, BA e MA, 2015 a 2019.</li>
-<li><strong>Corrigir letras erradas nos textos</strong></li>
-<li><strong>Padronizar nomes e categorias</strong></li>
-<li><strong>Criar faixas de idade e data</strong> — inclui a semana epidemiológica.</li>
-<li><strong>Somar os casos ao longo do tempo</strong> — agregado por <strong>semana epidemiológica</strong>, usando a data de primeiros sintomas e semanas completas.</li>
-<li><strong>Juntar dados a limites geográficos</strong> — liga a série aos municípios.</li>
-<li><strong>Trazer dados de temperatura das estações</strong> — INMET, mesmos estados e anos.</li>
-<li><strong>Completar os buracos nos dados das estações</strong> — estima as falhas de temperatura.</li>
-<li><strong>Calcular índices de conforto térmico</strong> — calcula GDD com base 11 °C e teto 35 °C.</li>
-<li><strong>Juntar saúde e clima</strong> — cria defasagens de 0–84 dias (12 semanas) do GDD.</li>
-<li><strong>Estimar o risco ligado ao clima</strong> — DLNM sobre a contagem semanal de casos, com tendência de 2 graus de liberdade por ano.</li>
-<li><strong>Ver a curva de risco</strong></li>
-</ol>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/screenshots/studio-modelo-dengue.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Modelo “Dengue e graus-dia” carregado no Pipeline."><img src="images/screenshots/studio-modelo-dengue.png" class="img-fluid figure-img" alt="Captura do Pipeline do climasus+ Studio com os 12 passos do modelo de dengue e graus-dia, em linguagem simples."></a></p>
-<figcaption>Modelo “Dengue e graus-dia” carregado no Pipeline.</figcaption>
-</figure>
-</div>
-<p>Para vigilância de arboviroses, o sinal prático é a curva de defasagem: em que janela de semanas o acúmulo de GDD antecipa o aumento de casos. O Modelo usa 0–84 dias como ponto de partida biológico; teste 28/56/84 dias e a base térmica (11 °C versus base regional) como sensibilidade. Chuva acumulada e umidade são extensões importantes: use CHIRPS <strong>diário</strong> ou estação diária, nunca CHIRPS mensal para defasagens semanais. O Capítulo 8 aprofunda a interpretação e a gestão de vetores.</p>
-</section>
-<section id="mortalidade-cardiovascular-em-idosos-e-ondas-de-calor" class="level2">
-<h2 class="anchored" data-anchor-id="mortalidade-cardiovascular-em-idosos-e-ondas-de-calor">Mortalidade cardiovascular em idosos e ondas de calor</h2>
-<ol type="1">
-<li><strong>Trazer os dados do sistema de saúde</strong> — óbitos (SIM-DO) em SP, 2010 a 2019 (janela mais longa: ondas de calor extremas não acontecem todo ano).</li>
-<li><strong>Corrigir letras erradas nos textos</strong></li>
-<li><strong>Padronizar nomes e categorias</strong></li>
-<li><strong>Selecionar a doença de interesse</strong> — capítulo I do CID-10 (cardiovasculares).</li>
-<li><strong>Criar faixas de idade e data</strong> — separa idosos (60+) do restante.</li>
-<li><strong>Recortar o grupo populacional</strong> — população idosa.</li>
-<li><strong>Somar os casos ao longo do tempo</strong> — agregado por dia, com dias completos.</li>
-<li><strong>Juntar dados a limites geográficos</strong></li>
-<li><strong>Trazer dados de temperatura das estações</strong> — INMET, SP.</li>
-<li><strong>Completar os buracos nos dados das estações</strong> — estima as falhas de temperatura média, máxima e mínima.</li>
-<li><strong>Detectar dias de onda de calor</strong> — método WHO, percentil 90, com referência fixa 2010–2015; há sete metodologias disponíveis, e a escolha deve ser declarada e testada.</li>
-<li><strong>Visualizar ondas de calor</strong> — ramo descritivo, não um regressor do modelo.</li>
-<li><strong>Juntar saúde e clima</strong> — defasagens de 0–21 dias da temperatura.</li>
-<li><strong>Estimar o risco ligado ao clima</strong> — DLNM sobre a série diária; a referência padrão é a mediana e deve ser substituída por MMT para carga atribuível.</li>
-<li><strong>Calcular quantos casos são atribuíveis ao clima</strong></li>
-<li><strong>Ver o gráfico de casos atribuíveis</strong> — pronto para apresentar.</li>
-</ol>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/screenshots/studio-modelo-cardio-calor.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Modelo “Mortalidade cardiovascular em idosos e ondas de calor” carregado no Pipeline."><img src="images/screenshots/studio-modelo-cardio-calor.png" class="img-fluid figure-img" alt="Captura do Pipeline do climasus+ Studio com os 16 passos do modelo de mortalidade cardiovascular e ondas de calor, em linguagem simples."></a></p>
-<figcaption>Modelo “Mortalidade cardiovascular em idosos e ondas de calor” carregado no Pipeline.</figcaption>
-</figure>
-</div>
-<p>Este é o Modelo mais direto para justificar um <strong>alerta de calor</strong>: a detecção de onda de calor já entra como Passo próprio, antes mesmo do modelo estatístico. O Capítulo 9 detalha a metodologia escolhida e recomenda testar mais de uma definição.</p>
-</section>
-<section id="hospitalizações-respiratórias-e-frio" class="level2">
-<h2 class="anchored" data-anchor-id="hospitalizações-respiratórias-e-frio">Hospitalizações respiratórias e frio</h2>
-<ol type="1">
-<li><strong>Trazer os dados do sistema de saúde</strong> — internações (SIH-RD), região Sul, 2010 a 2019, todos os meses (a detecção de onda de frio por percentil precisa da distribuição do ano inteiro).</li>
-<li><strong>Corrigir letras erradas nos textos</strong></li>
-<li><strong>Padronizar nomes e categorias</strong></li>
-<li><strong>Selecionar a doença de interesse</strong> — faixa J09-J18 (pneumonias e influenza).</li>
-<li><strong>Criar faixas de idade e data</strong></li>
-<li><strong>Somar os casos ao longo do tempo</strong> — agregado por dia e por município, com dias completos.</li>
-<li><strong>Juntar dados a limites geográficos</strong></li>
-<li><strong>Trazer dados de temperatura das estações</strong> — INMET, região Sul.</li>
-<li><strong>Completar os buracos nos dados das estações</strong> — estima as falhas de temperatura média, máxima e mínima.</li>
-<li><strong>Detectar dias de onda de frio</strong> — método WHO, percentil 10, com referência fixa 2010–2015; há sete metodologias disponíveis.</li>
-<li><strong>Visualizar ondas de frio</strong> — ramo descritivo.</li>
-<li><strong>Filtrar um município</strong> — restringe a série a Porto Alegre, porque a ITS é um desenho de série única.</li>
-<li><strong>Avaliar o efeito de um evento específico</strong> — série temporal interrompida: internações mudaram de nível depois do evento de frio? A data é um exemplo e deve ser substituída por um evento real.</li>
-</ol>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/screenshots/studio-modelo-hospitalizacao-frio.png" class="lightbox" data-gallery="quarto-lightbox-gallery-4" title="Modelo “Hospitalizações respiratórias e ondas de frio” carregado no Pipeline."><img src="images/screenshots/studio-modelo-hospitalizacao-frio.png" class="img-fluid figure-img" alt="Captura do Pipeline do climasus+ Studio com os 13 passos do modelo de hospitalizações respiratórias e frio, em linguagem simples."></a></p>
-<figcaption>Modelo “Hospitalizações respiratórias e ondas de frio” carregado no Pipeline.</figcaption>
-</figure>
-</div>
-<p>Este é o único dos quatro Modelos que não usa DLNM: a pergunta é sobre um <strong>evento de frio delimitado</strong>, não sobre uma curva de exposição-resposta contínua — por isso o Passo final é uma série temporal interrompida em uma série de um único município. O Capítulo 10 explica quando escolher esse desenho em vez do DLNM e por que a data de interrupção precisa ser real.</p>
-</section>
-<section id="depois-de-carregar-um-modelo" class="level2">
-<h2 class="anchored" data-anchor-id="depois-de-carregar-um-modelo">Depois de carregar um Modelo</h2>
-<p>Um Modelo carregado é só o ponto de partida. Antes de usar um Resultado para justificar uma decisão:</p>
-<ul>
-<li><strong>Ajuste o território e o período</strong> nos Passos de importação — os valores do Modelo (estados, anos) são um exemplo, não a sua área de responsabilidade.</li>
-<li><strong>Revise os Parâmetros avançados</strong> quando precisar — eles ficam na seção <strong>Avançado</strong> do Inspetor, logo abaixo dos Parâmetros principais.</li>
-<li><strong>Leve o Resultado ao capítulo “Da evidência à ação”</strong> — é o roteiro para transformar o que este Pipeline produziu numa decisão verificável, com qualidade, equidade e incerteza documentadas.</li>
-</ul>
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Verifique se ficou
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-2" class="callout-2-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p><strong>1. Qual dos quatro Modelos não usa DLNM, e por quê?</strong></p>
-<p>Hospitalizações respiratórias e frio. A pergunta é sobre o efeito de um evento específico (uma onda de frio) sobre o nível das internações, não sobre uma curva contínua de exposição-resposta — por isso o desenho é a série temporal interrompida.</p>
-<p><strong>2. Depois de carregar um Modelo com os estados e anos de outro estudo, o que precisa ser revisado antes de confiar no Resultado?</strong></p>
-<p>O território e o período de importação (Passo 1), no mínimo — eles definem a população e o recorte de tempo do estudo, e raramente coincidem exatamente com a sua pergunta de gestão.</p>
-</div>
-</div>
-</div>
+<section id="biblioteca-de-pipelines-do-guia" class="level2">
+<h2 class="anchored" data-anchor-id="biblioteca-de-pipelines-do-guia">Biblioteca de Pipelines do guia</h2>
+<p>Os projetos <code>.climasus.json</code> e os espelhos em código dos Pipelines deste guia estão na pasta <a href="pipeline/README.md"><code>pipeline/</code></a>. Use <strong>Arquivo → Abrir projeto</strong> para carregar um <code>.climasus.json</code> e conferir na <a href="pipeline/README.md"><code>pipeline/README.md</code></a> a lista completa de projetos disponíveis.</p>
 
 
 </section>
@@ -954,13 +971,13 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="./part-3-gestor.html" class="pagination-link" aria-label="Parte III · Vigilância e gestão">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Parte III · Vigilância e gestão</span></span>
+      <a href="./part-3-modelos.html" class="pagination-link" aria-label="Parte III · Modelos prontos">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Parte III · Modelos prontos</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./05-da-evidencia-a-acao.html" class="pagination-link" aria-label="Da evidência à ação: usar resultados com responsabilidade">
-        <span class="nav-page-text"><span class="chapter-title">Da evidência à ação: usar resultados com responsabilidade</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./06-modelos-estudo-de-caso.html" class="pagination-link" aria-label="Modelos de estudo de caso">
+        <span class="nav-page-text"><span class="chapter-title">Modelos de estudo de caso</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
@@ -968,7 +985,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>climasus+ Studio · Guia prático · 1ª edição, 2026</p>
+<p>climasus+ Studio · Guia do usuário · 1ª edição, 2026</p>
 </div>   
     <div class="nav-footer-center">
 <p>Apoio: INCT-CONEXAO</p>

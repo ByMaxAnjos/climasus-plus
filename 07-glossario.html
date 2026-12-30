@@ -6,9 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Guia prático do climasus+ Studio para gestores públicos, acadêmicos e comunidade: do dado à decisão em clima e saúde, com ênfase na Amazônia.">
+<meta name="description" content="Guia do usuário do climasus+ Studio: interface, Funções, Etapas do Pipeline, Modelos prontos e referência de Parâmetros.">
 
-<title>Parte V · Estudos de caso – climasus+ Studio</title>
+<title>Glossário do climasus+ Studio – climasus+ Studio</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -31,8 +31,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./07-caso-respiratorio-pediatrico.html" rel="next">
-<link href="./06-etapa-analise-modelagem.html" rel="prev">
+<link href="./08-parametros.html" rel="next">
+<link href="./06-modelos-estudo-de-caso.html" rel="prev">
 <link href="./images/brand/favicon.png" rel="icon" type="image/png">
 <script src="site_libs/quarto-html/quarto.js"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
@@ -43,9 +43,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="site_libs/bootstrap/bootstrap-f839f82759fd3875dd9bc5f608ae64ec.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
-<script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
-<link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
-<link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -74,16 +71,16 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
-<meta name="description" content="Guia prático do climasus+ Studio para gestores públicos, acadêmicos e comunidade: do dado à decisão em clima e saúde, com ênfase na Amazônia.">
+<meta name="description" content="Guia do usuário do climasus+ Studio: interface, Funções, Etapas do Pipeline, Modelos prontos e referência de Parâmetros.">
 <meta name="author" content="Max Anjos · ecossistema climaSUS">
-<meta name="keywords" content="climasus, clima, saúde, Amazônia, DATASUS, SUS, Fiocruz, INCT-CONEXAO, análise espacial, epidemiologia">
-<meta property="og:title" content="Parte V · Estudos de caso – climasus+ Studio">
-<meta property="og:description" content="Guia prático do climasus+ Studio para gestores públicos, acadêmicos e comunidade: do dado à decisão em clima e saúde, com ênfase na Amazônia.">
+<meta name="keywords" content="climasus, Studio, saúde, clima, ambiente, território, DATASUS, SUS, Fiocruz, INCT-CONEXAO, Pipeline, Funções">
+<meta property="og:title" content="Glossário do climasus+ Studio – climasus+ Studio">
+<meta property="og:description" content="Guia do usuário do climasus+ Studio: interface, Funções, Etapas do Pipeline, Modelos prontos e referência de Parâmetros.">
 <meta property="og:type" content="book">
 <meta property="og:image" content="images/brand/capa-guia.jpg">
 <meta property="og:image:width" content="1600">
 <meta property="og:image:height" content="2400">
-<meta property="og:image:alt" content="Capa do guia prático do climasus+ Studio, com o título Do dado à decisão em saúde e fotografia de crianças tembés na Amazônia.">
+<meta property="og:image:alt" content="Capa do guia do usuário do climasus+ Studio, com fotografia de crianças tembés na Amazônia.">
 <meta name="theme-color" content="#0B2420">
 
 <link rel="preload" href="theme/fonts/petrona-var.woff2" as="font" type="font/woff2" crossorigin="">
@@ -96,7 +93,7 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="theme/guide.css">
 </head>
 
-<body class="nav-sidebar docked fullcontent">
+<body class="nav-sidebar docked">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -105,7 +102,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./part-5-casos.html"><span class="chapter-title">Parte V · Estudos de caso</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./07-glossario.html"><span class="chapter-title">Glossário do climasus+ Studio</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Procurar" onclick="window.quartoOpenSearch();">
@@ -165,92 +162,62 @@ ul.task-list li input[type="checkbox"] {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./part-1-fundamentos.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte I · Fundamentos</span></a>
+  <a href="./part-1-fundamentos.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte I · Conhecendo o Studio</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./01-conhecendo-o-studio.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Conhecendo o climasus+ Studio: como a análise se organiza</span></a>
+  <a href="./01-conhecendo-o-studio.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Conhecendo o climasus+ Studio</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./part-2-pipeline.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte II · Etapas do Pipeline</span></a>
+  <a href="./part-2-pipeline.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte II · As Etapas do Pipeline</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./02-etapa-preparacao.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Etapa Preparação: dados de saúde prontos antes de tudo</span></a>
+  <a href="./02-etapa-preparacao.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Etapa Preparação: dados de saúde prontos</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./03-etapa-integracao.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Etapa Integração: clima, saúde e território na mesma análise</span></a>
+  <a href="./03-etapa-integracao.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Etapa Integração: saúde, clima e território</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./part-3-gestor.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte III · Vigilância e gestão</span></a>
+  <a href="./04-etapa-analise-modelagem.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Etapa Análise &amp; Modelagem</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./04-modelos-vigilancia.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Vigilância e gestão: monte um Pipeline com os Modelos prontos</span></a>
+  <a href="./part-3-modelos.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte III · Modelos prontos</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./05-da-evidencia-a-acao.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Da evidência à ação: usar resultados com responsabilidade</span></a>
+  <a href="./05-modelos-prontos.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Centro de Pipelines: Modelos prontos</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./part-4-pesquisador.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte IV · Pesquisa avançada</span></a>
+  <a href="./06-modelos-estudo-de-caso.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Modelos de estudo de caso</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./06-etapa-analise-modelagem.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Etapa Análise &amp; Modelagem: do padrão observado à evidência estatística</span></a>
+  <a href="./07-glossario.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Glossário do climasus+ Studio</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./part-5-casos.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Parte V · Estudos de caso</span></a>
+  <a href="./08-parametros.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Referência de Parâmetros</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./07-caso-respiratorio-pediatrico.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Estudo de caso: mortalidade respiratória pediátrica e temperatura</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./08-caso-dengue-clima.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Estudo de caso: dengue e graus-dia</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./09-caso-cardio-idosos-calor.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Estudo de caso: mortalidade cardiovascular em idosos e ondas de calor</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./10-caso-hospitalizacoes-frio.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Estudo de caso: hospitalizações respiratórias e frio</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./11-glossario.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Glossário do climasus+ Studio</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./12-parametros-avancados.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Referência rápida de Parâmetros</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./13-referencias.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Referências</span></a>
+  <a href="./09-referencias.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Referências</span></a>
   </div>
 </li>
     </ul>
@@ -260,14 +227,28 @@ ul.task-list li input[type="checkbox"] {
 </div></div></nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Índice</h2>
+   
+  <ul>
+  <li><a href="#o-pipeline-e-suas-partes" id="toc-o-pipeline-e-suas-partes" class="nav-link active" data-scroll-target="#o-pipeline-e-suas-partes">O Pipeline e suas partes</a></li>
+  <li><a href="#execução" id="toc-execução" class="nav-link" data-scroll-target="#execução">Execução</a></li>
+  <li><a href="#organização" id="toc-organização" class="nav-link" data-scroll-target="#organização">Organização</a></li>
+  <li><a href="#edição" id="toc-edição" class="nav-link" data-scroll-target="#edição">Edição</a></li>
+  <li><a href="#dados-clima-e-território" id="toc-dados-clima-e-território" class="nav-link" data-scroll-target="#dados-clima-e-território">Dados, clima e território</a></li>
+  <li><a href="#análise-e-resultados" id="toc-análise-e-resultados" class="nav-link" data-scroll-target="#análise-e-resultados">Análise e resultados</a></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/ByMaxAnjos/climasus-plus/issues/new" class="toc-action"><i class="bi bi-github"></i>Criar uma issue</a></li></ul></div></nav>
+    </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 <a class="skip-link" href="#quarto-document-content">Pular para o conteúdo</a>
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-title">Parte V · Estudos de caso</span></h1>
+<h1 class="title"><span class="chapter-title">Glossário do climasus+ Studio</span></h1>
+<p class="subtitle lead">Capítulo 07 · Referência</p>
 </div>
 
 
@@ -284,35 +265,74 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<div class="part-opener part-opener--group">
-<div class="part-copy">
-  <div class="part-number">V</div>
-  <div class="part-kicker">Parte cinco · quatro recortes</div>
-  <h1>Uma lógica, quatro casos</h1>
-  <p class="part-standfirst">Respiratório pediátrico, dengue, cardiovascular em idosos e hospitalizações respiratórias por frio. Cada caso retoma um Modelo do catálogo (ec-01 a ec-04) e mostra a mesma sequência: pergunta, Pipeline, leitura do resultado e ação possível.</p>
-  <ul class="part-list">
-    <li><a href="07-caso-respiratorio-pediatrico.html"><span class="part-ch">ec-01</span> Respiratório pediátrico e temperatura</a></li>
-    <li><a href="08-caso-dengue-clima.html"><span class="part-ch">ec-02</span> Dengue e graus-dia</a></li>
-    <li><a href="09-caso-cardio-idosos-calor.html"><span class="part-ch">ec-03</span> Cardiovascular em idosos e calor</a></li>
-    <li><a href="10-caso-hospitalizacoes-frio.html"><span class="part-ch">ec-04</span> Hospitalizações e frio</a></li>
-  </ul>
+<p>Este glossário reúne o vocabulário usado na interface e nas Funções do climasus+ Studio. Os termos estão agrupados pela organização do aplicativo. Para o texto oficial e completo, consulte o <code>CONTEXT.md</code> do projeto.</p>
+<section id="o-pipeline-e-suas-partes" class="level2">
+<h2 class="anchored" data-anchor-id="o-pipeline-e-suas-partes">O Pipeline e suas partes</h2>
+<p><strong>Função</strong> é uma operação definida no catálogo e exibida na <strong>Biblioteca</strong> — por exemplo, <strong>Cruzar dados de saúde e clima</strong> (<code>sus_climate_aggregate</code>). Existe uma definição por Função; ela é o <em>tipo</em>. Diga “adicione a Função de agregação climática ao Pipeline”; evite “bloco”, “ferramenta” ou “comando”.</p>
+<p><strong>Passo</strong> é uma Função em uso dentro de um Pipeline, com os Parâmetros preenchidos — é a <em>instância</em>. Diga “o terceiro Passo filtra por CID”; evite “o terceiro bloco” ou “card”.</p>
+<p><strong>Nó</strong> é a representação visual de um Passo no grafo. Um Passo aparece como um Nó. Diga “clique no Nó para abrir o Inspetor”; evite “clique no card” ou “na caixa”.</p>
+<p><strong>Pipeline</strong> é a sequência ordenada de Passos que você monta e executa. O termo é mantido em inglês nos três idiomas da interface. Diga “monte o Pipeline com estes cinco Passos”; evite “fluxo”, “grafo”, “canvas” ou “workflow”.</p>
+<p><strong>Projeto</strong> é um Pipeline salvo em disco, no arquivo <code>.climasus.json</code>, com Passos, ordem, Parâmetros, notas, idioma e tema. Diga “salve o Projeto antes de fechar o Studio”; evite “workspace” ou “sessão”.</p>
+</section>
+<section id="execução" class="level2">
+<h2 class="anchored" data-anchor-id="execução">Execução</h2>
+<p><strong>Motor</strong> é o componente que executa o Pipeline e devolve os Resultados. É um detalhe interno: a interface nunca diz qual linguagem ou programa roda por baixo. Diga “o Motor está processando o Pipeline”; evite “o R está rodando” ou “o servidor caiu”.</p>
+<p><strong>Resultado</strong> é a saída de um Passo executado, com um tipo (tabela, gráfico, mapa, texto ou objeto de modelo). É o que aparece no Nó e no painel de Resultados. Diga “o Resultado deste Passo é um gráfico de série temporal”; evite “saída” ou “output”.</p>
+<p><strong>Artefato</strong> é o arquivo concreto gerado por um Resultado — PNG, SVG, CSV, XLSX, Parquet, GeoTIFF, GeoPackage. Diga “baixe o Artefato PNG deste Resultado”; evite “arquivo” ou “asset” como nome do conceito.</p>
+<p><strong>Executar</strong> é a ação de rodar o Pipeline no Motor e produzir Resultados. Diga “clique em Executar tudo” ou “use Executar este passo”; evite “rodar” ou “processar” como verbo principal da UI.</p>
+</section>
+<section id="organização" class="level2">
+<h2 class="anchored" data-anchor-id="organização">Organização</h2>
+<p><strong>Etapa</strong> é uma das três divisões da Biblioteca: Preparação, Integração e Análise &amp; Modelagem. Ela organiza e colore as Funções. Diga “esta Função pertence à Etapa Integração”; evite “fase”, “categoria” ou “stage”.</p>
+<p><strong>Biblioteca</strong> é o catálogo das Funções, agrupadas por Etapa. Diga “procure a Função na Biblioteca”; evite “catálogo”, “paleta” ou “toolbox”.</p>
+<p><strong>Modelo</strong> é um Pipeline pré-montado que o usuário carrega como ponto de partida editável. No código, o conceito corresponde a “template”. O Centro de Pipelines organiza os Modelos em <em>Trilha do pipeline</em>, <em>Clima &amp; ambiente</em>, <em>Tutoriais temáticos</em>, <em>Estudos de caso</em> e <em>Modelagem</em>. Diga “carregue o Modelo <code>mod-dlnm</code>”; evite “template”, “exemplo”, “receita” ou “preset”.</p>
+<p><strong>Tutorial</strong> é uma experiência guiada, com explicações na tela durante a montagem de um Pipeline. O Tutorial conduz; o Modelo dá um ponto de partida. Diga “siga o Tutorial guiado”; evite “guia”, “walkthrough” ou “tour”.</p>
+<p><strong>Centro de Pipelines</strong> é o painel aberto pelo botão <strong>Pipelines</strong> que lista os Modelos disponíveis. Diga “abra o Centro de Pipelines”; evite “galeria”, “exemplos” ou “templates”.</p>
+</section>
+<section id="edição" class="level2">
+<h2 class="anchored" data-anchor-id="edição">Edição</h2>
+<p><strong>Parâmetro</strong> é cada entrada configurável de um Passo ou de uma Função, editada no Inspetor (no código, <code>args</code>). Mensagens ao usuário dizem “parâmetro”, nunca “argumento”. Diga “preencha o Parâmetro <code>climate_var</code>”; evite “argumento” ou “propriedade”.</p>
+<p><strong>Inspetor</strong> é o painel que edita os Parâmetros do Passo ou da Função selecionada. Ele separa <strong>Parâmetros</strong>, <strong>Avançado</strong> e <strong>Opções técnicas</strong>. Diga “abra o Inspetor para ajustar a <code>temporal_strategy</code>”; evite “propriedades”, “config” ou “editor”.</p>
+</section>
+<section id="dados-clima-e-território" class="level2">
+<h2 class="anchored" data-anchor-id="dados-clima-e-território">Dados, clima e território</h2>
+<p><strong>Dados de saúde</strong> são registros de sistemas do DATASUS — SIM (óbitos), SIH (internações), SINAN (notificações), SINASC (nascimentos), SIA (produção ambulatorial) e CNES (estabelecimentos).</p>
+<p><strong>Tempo</strong> é a condição atmosférica observada em um momento específico; <strong>clima</strong> é o padrão dessas condições ao longo de muitos anos. No Pipeline, <strong>exposição climática</strong> é a variável do clima ou do ambiente que será comparada ao desfecho de saúde.</p>
+<p><strong>Normal climatológica</strong> é uma média de referência para um período longo, geralmente 30 anos. <strong>Anomalia climática</strong> é a diferença entre o valor observado e a normal.</p>
+<p><strong>Onda de calor</strong> e <strong>onda de frio</strong> são períodos de temperatura anormalmente alta ou baixa definidos por uma metodologia explícita (percentis, OMS, OMM, INMET e outros critérios disponíveis nas Funções).</p>
+<p><strong>Estação meteorológica</strong> mede variáveis em um ponto do território (por exemplo, INMET). <strong>Dado em grade</strong> representa o território em células regulares, geralmente de satélite, reanálise ou modelos ambientais (ERA5, CHIRPS, BR-DWGD). <strong>Reanálise</strong> combina observações e modelos físicos para reconstruir o estado da atmosfera.</p>
+<p><strong>Queimada</strong> ou <strong>foco de calor</strong> é uma anomalia térmica detectada por satélite, usada como marcador de fogo e fumaça. <strong>Poluição do ar</strong> é a presença de contaminantes como material particulado fino (MP2,5) e ozônio.</p>
+<p><strong>Território</strong> inclui localização, população, renda, saneamento, acesso a serviços e outras características que podem entrar no Pipeline pelo vínculo geográfico e pelo Censo.</p>
+<p><strong>CID-10</strong> é a Classificação Internacional de Doenças usada nos filtros de causas e diagnósticos. <strong>DATASUS</strong> é o conjunto de sistemas públicos brasileiros que registram eventos de saúde.</p>
+</section>
+<section id="análise-e-resultados" class="level2">
+<h2 class="anchored" data-anchor-id="análise-e-resultados">Análise e resultados</h2>
+<p><strong>Desfecho</strong> é o evento que a análise quer contar ou explicar: óbito, internação, caso notificado, nascimento, atendimento. <strong>Morbidade</strong> refere-se ao adoecimento; <strong>mortalidade</strong>, aos óbitos. <strong>Incidência</strong>, <strong>taxa</strong> e <strong>contagem</strong> são formas de apresentar o desfecho.</p>
+<p><strong>Série temporal</strong> é uma sequência de observações ordenadas no tempo. <strong>Sazonalidade</strong> é o padrão que se repete em períodos do ano. <strong>Defasagem</strong> (ou <strong>lag</strong>) é o intervalo entre a exposição e o desfecho.</p>
+<p><strong>Janela móvel</strong> resume a exposição acumulada em um período anterior ao desfecho. <strong>Graus-dia de desenvolvimento (GDD)</strong> somam o excesso de temperatura acima de uma base térmica ao longo de um período.</p>
+<p><strong>Temperatura de mortalidade mínima (MMT)</strong> é o nível de temperatura associado ao menor risco na curva exposição-resposta; pode ser usada como referência (<code>ref_value = "mmt"</code>) no DLNM.</p>
+<p><strong>Offset</strong> é o termo que ajusta o modelo pelo denominador (população ou casos esperados), permitindo modelar taxas em vez de contagens brutas.</p>
+<p><strong>DLNM</strong> (Modelo de Defasagem Não Linear Distribuída) estima como uma exposição afeta um desfecho em diferentes níveis e ao longo de vários dias de defasagem. <strong>Fração atribuível</strong> é a proporção dos casos estimada como associada a uma exposição dentro do modelo e do cenário definidos. <strong>Excesso de casos</strong> é a diferença entre o observado e uma linha de base esperada.</p>
+<p><strong>Intervalo de confiança</strong> expressa a precisão de uma estimativa frequentista; <strong>intervalo de credibilidade</strong>, a de uma estimativa bayesiana. <strong>Intervalo de incerteza</strong> é o termo genérico para os dois.</p>
+<p><strong>Análise de sensibilidade</strong> repete a análise com escolhas alternativas (outro limiar, janela, grupo ou método) para verificar se o resultado se mantém.</p>
+<p><strong>Autocorrelação espacial</strong> ocorre quando municípios próximos tendem a ter valores parecidos. <strong>Cluster espacial</strong> é uma concentração de valores altos ou baixos em uma área.</p>
+<p><strong>Análise agregada</strong> usa dados agrupados por território e período (por exemplo, casos por município e mês), não registros individuais.</p>
+<div class="callout callout-style-default callout-tip callout-titled" title="O nome oficial">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
 </div>
-<div class="part-photo">
-  <img src="images/photos/capa-amazonia.jpg" alt="Crianças tembés brincam puxando os braços de um homem sentado em um tronco, na Aldeia Turé Mariquita, em Tomé-Açu (PA).">
-  <span class="photo-credit">Foto: João Roberto Ripper | Acervo João Roberto Ripper / Fiocruz Imagens</span>
+<div class="callout-title-container flex-fill">
+O nome oficial
 </div>
 </div>
-<div class="pdf-only">
-<p>Respiratório pediátrico, dengue, cardiovascular em idosos e hospitalizações respiratórias por frio. Cada caso retoma um Modelo do catálogo (ec-01 a ec-04) e mostra a mesma sequência: pergunta, Pipeline, leitura do resultado e ação possível.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/photos/capa-amazonia.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Crianças tembés brincam puxando os braços de um homem sentado em um tronco. Aldeia Turé Mariquita, Tomé-Açu (PA), 2009. Foto: João Roberto Ripper | Acervo João Roberto Ripper / Fiocruz Imagens."><img src="images/photos/capa-amazonia.jpg" class="img-fluid figure-img" alt="Crianças tembés brincam puxando os braços de um homem sentado em um tronco. Aldeia Turé Mariquita, Tomé-Açu (PA), 2009. Foto: João Roberto Ripper | Acervo João Roberto Ripper / Fiocruz Imagens."></a></p>
-<figcaption>Crianças tembés brincam puxando os braços de um homem sentado em um tronco. Aldeia Turé Mariquita, Tomé-Açu (PA), 2009. Foto: João Roberto Ripper | Acervo João Roberto Ripper / Fiocruz Imagens.</figcaption>
-</figure>
+<div class="callout-body-container callout-body">
+<p>O nome oficial é <strong>climasus+ Studio</strong> — com <code>+</code>, em minúsculo, e “Studio” como descritor do ambiente visual. O Motor usa o pacote <code>climasus4r</code> como base analítica; isso é um detalhe interno.</p>
 </div>
 </div>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -741,13 +761,13 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="./06-etapa-analise-modelagem.html" class="pagination-link" aria-label="Etapa Análise &amp; Modelagem: do padrão observado à evidência estatística">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Etapa Análise &amp; Modelagem: do padrão observado à evidência estatística</span></span>
+      <a href="./06-modelos-estudo-de-caso.html" class="pagination-link" aria-label="Modelos de estudo de caso">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Modelos de estudo de caso</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./07-caso-respiratorio-pediatrico.html" class="pagination-link" aria-label="Estudo de caso: mortalidade respiratória pediátrica e temperatura">
-        <span class="nav-page-text"><span class="chapter-title">Estudo de caso: mortalidade respiratória pediátrica e temperatura</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./08-parametros.html" class="pagination-link" aria-label="Referência de Parâmetros">
+        <span class="nav-page-text"><span class="chapter-title">Referência de Parâmetros</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
@@ -755,48 +775,16 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>climasus+ Studio · Guia prático · 1ª edição, 2026</p>
+<p>climasus+ Studio · Guia do usuário · 1ª edição, 2026</p>
 </div>   
     <div class="nav-footer-center">
 <p>Apoio: INCT-CONEXAO</p>
-<div class="toc-actions"><ul><li><a href="https://github.com/ByMaxAnjos/climasus-plus/issues/new" class="toc-action"><i class="bi bi-github"></i>Criar uma issue</a></li></ul></div></div>
+<div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/ByMaxAnjos/climasus-plus/issues/new" class="toc-action"><i class="bi bi-github"></i>Criar uma issue</a></li></ul></div></div>
     <div class="nav-footer-right">
 <p>climasus4r · Fiocruz Rondônia · UFJF</p>
 </div>
   </div>
 </footer>
-<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
-(function() {
-  let previousOnload = window.onload;
-  window.onload = () => {
-    if (previousOnload) {
-      previousOnload();
-    }
-    lightboxQuarto.on('slide_before_load', (data) => {
-      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
-      const href = trigger.getAttribute('href');
-      if (href !== null) {
-        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
-        if (imgEl !== null) {
-          const srcAttr = imgEl.getAttribute("src");
-          if (srcAttr && srcAttr.startsWith("data:")) {
-            slideConfig.href = srcAttr;
-          }
-        }
-      } 
-    });
-  
-    lightboxQuarto.on('slide_after_load', (data) => {
-      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
-      if (window.Quarto?.typesetMath) {
-        window.Quarto.typesetMath(slideNode);
-      }
-    });
-  
-  };
-  
-})();
-          </script>
 
 
 

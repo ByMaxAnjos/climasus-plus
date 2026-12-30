@@ -6,9 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Guia prático do climasus+ Studio para gestores públicos, acadêmicos e comunidade: do dado à decisão em clima e saúde, com ênfase na Amazônia.">
+<meta name="description" content="Guia do usuário do climasus+ Studio: interface, Funções, Etapas do Pipeline, Modelos prontos e referência de Parâmetros.">
 
-<title>Parte IV · Pesquisa avançada – climasus+ Studio</title>
+<title>Etapa Análise &amp; Modelagem – climasus+ Studio</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -31,8 +31,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./06-etapa-analise-modelagem.html" rel="next">
-<link href="./05-da-evidencia-a-acao.html" rel="prev">
+<link href="./part-3-modelos.html" rel="next">
+<link href="./03-etapa-integracao.html" rel="prev">
 <link href="./images/brand/favicon.png" rel="icon" type="image/png">
 <script src="site_libs/quarto-html/quarto.js"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
@@ -74,16 +74,16 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
-<meta name="description" content="Guia prático do climasus+ Studio para gestores públicos, acadêmicos e comunidade: do dado à decisão em clima e saúde, com ênfase na Amazônia.">
+<meta name="description" content="Guia do usuário do climasus+ Studio: interface, Funções, Etapas do Pipeline, Modelos prontos e referência de Parâmetros.">
 <meta name="author" content="Max Anjos · ecossistema climaSUS">
-<meta name="keywords" content="climasus, clima, saúde, Amazônia, DATASUS, SUS, Fiocruz, INCT-CONEXAO, análise espacial, epidemiologia">
-<meta property="og:title" content="Parte IV · Pesquisa avançada – climasus+ Studio">
-<meta property="og:description" content="Guia prático do climasus+ Studio para gestores públicos, acadêmicos e comunidade: do dado à decisão em clima e saúde, com ênfase na Amazônia.">
+<meta name="keywords" content="climasus, Studio, saúde, clima, ambiente, território, DATASUS, SUS, Fiocruz, INCT-CONEXAO, Pipeline, Funções">
+<meta property="og:title" content="Etapa Análise &amp; Modelagem – climasus+ Studio">
+<meta property="og:description" content="Guia do usuário do climasus+ Studio: interface, Funções, Etapas do Pipeline, Modelos prontos e referência de Parâmetros.">
 <meta property="og:type" content="book">
 <meta property="og:image" content="images/brand/capa-guia.jpg">
 <meta property="og:image:width" content="1600">
 <meta property="og:image:height" content="2400">
-<meta property="og:image:alt" content="Capa do guia prático do climasus+ Studio, com o título Do dado à decisão em saúde e fotografia de crianças tembés na Amazônia.">
+<meta property="og:image:alt" content="Capa do guia do usuário do climasus+ Studio, com fotografia de crianças tembés na Amazônia.">
 <meta name="theme-color" content="#0B2420">
 
 <link rel="preload" href="theme/fonts/petrona-var.woff2" as="font" type="font/woff2" crossorigin="">
@@ -96,7 +96,7 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="theme/guide.css">
 </head>
 
-<body class="nav-sidebar docked fullcontent">
+<body class="nav-sidebar docked">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -105,7 +105,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./part-4-pesquisador.html"><span class="chapter-title">Parte IV · Pesquisa avançada</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./04-etapa-analise-modelagem.html"><span class="chapter-title">Etapa Análise &amp; Modelagem</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Procurar" onclick="window.quartoOpenSearch();">
@@ -165,92 +165,62 @@ ul.task-list li input[type="checkbox"] {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./part-1-fundamentos.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte I · Fundamentos</span></a>
+  <a href="./part-1-fundamentos.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte I · Conhecendo o Studio</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./01-conhecendo-o-studio.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Conhecendo o climasus+ Studio: como a análise se organiza</span></a>
+  <a href="./01-conhecendo-o-studio.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Conhecendo o climasus+ Studio</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./part-2-pipeline.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte II · Etapas do Pipeline</span></a>
+  <a href="./part-2-pipeline.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte II · As Etapas do Pipeline</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./02-etapa-preparacao.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Etapa Preparação: dados de saúde prontos antes de tudo</span></a>
+  <a href="./02-etapa-preparacao.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Etapa Preparação: dados de saúde prontos</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./03-etapa-integracao.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Etapa Integração: clima, saúde e território na mesma análise</span></a>
+  <a href="./03-etapa-integracao.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Etapa Integração: saúde, clima e território</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./part-3-gestor.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte III · Vigilância e gestão</span></a>
+  <a href="./04-etapa-analise-modelagem.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Etapa Análise &amp; Modelagem</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./04-modelos-vigilancia.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Vigilância e gestão: monte um Pipeline com os Modelos prontos</span></a>
+  <a href="./part-3-modelos.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte III · Modelos prontos</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./05-da-evidencia-a-acao.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Da evidência à ação: usar resultados com responsabilidade</span></a>
+  <a href="./05-modelos-prontos.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Centro de Pipelines: Modelos prontos</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./part-4-pesquisador.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Parte IV · Pesquisa avançada</span></a>
+  <a href="./06-modelos-estudo-de-caso.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Modelos de estudo de caso</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./06-etapa-analise-modelagem.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Etapa Análise &amp; Modelagem: do padrão observado à evidência estatística</span></a>
+  <a href="./07-glossario.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Glossário do climasus+ Studio</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./part-5-casos.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte V · Estudos de caso</span></a>
+  <a href="./08-parametros.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Referência de Parâmetros</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./07-caso-respiratorio-pediatrico.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Estudo de caso: mortalidade respiratória pediátrica e temperatura</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./08-caso-dengue-clima.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Estudo de caso: dengue e graus-dia</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./09-caso-cardio-idosos-calor.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Estudo de caso: mortalidade cardiovascular em idosos e ondas de calor</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./10-caso-hospitalizacoes-frio.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Estudo de caso: hospitalizações respiratórias e frio</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./11-glossario.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Glossário do climasus+ Studio</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./12-parametros-avancados.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Referência rápida de Parâmetros</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./13-referencias.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Referências</span></a>
+  <a href="./09-referencias.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Referências</span></a>
   </div>
 </li>
     </ul>
@@ -260,14 +230,36 @@ ul.task-list li input[type="checkbox"] {
 </div></div></nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Índice</h2>
+   
+  <ul>
+  <li><a href="#as-32-funções-da-análise-modelagem" id="toc-as-32-funções-da-análise-modelagem" class="nav-link active" data-scroll-target="#as-32-funções-da-análise-modelagem">As 32 Funções da Análise &amp; Modelagem</a>
+  <ul class="collapse">
+  <li><a href="#núcleo-temporal-10-funções" id="toc-núcleo-temporal-10-funções" class="nav-link" data-scroll-target="#núcleo-temporal-10-funções">Núcleo temporal — 10 Funções</a></li>
+  <li><a href="#desenhos-quase-experimentais-2-funções" id="toc-desenhos-quase-experimentais-2-funções" class="nav-link" data-scroll-target="#desenhos-quase-experimentais-2-funções">Desenhos quase-experimentais — 2 Funções</a></li>
+  <li><a href="#espacial-8-funções" id="toc-espacial-8-funções" class="nav-link" data-scroll-target="#espacial-8-funções">Espacial — 8 Funções</a></li>
+  <li><a href="#espaço-tempo-bayesiano-4-funções" id="toc-espaço-tempo-bayesiano-4-funções" class="nav-link" data-scroll-target="#espaço-tempo-bayesiano-4-funções">Espaço-tempo bayesiano — 4 Funções</a></li>
+  <li><a href="#aprendizado-de-máquina-2-funções" id="toc-aprendizado-de-máquina-2-funções" class="nav-link" data-scroll-target="#aprendizado-de-máquina-2-funções">Aprendizado de máquina — 2 Funções</a></li>
+  <li><a href="#síntese-e-triagem-6-funções" id="toc-síntese-e-triagem-6-funções" class="nav-link" data-scroll-target="#síntese-e-triagem-6-funções">Síntese e triagem — 6 Funções</a></li>
+  </ul></li>
+  <li><a href="#função-central-modelar-risco-com-dlnm" id="toc-função-central-modelar-risco-com-dlnm" class="nav-link" data-scroll-target="#função-central-modelar-risco-com-dlnm">Função central: Modelar risco com DLNM</a></li>
+  <li><a href="#como-montar-a-modelagem" id="toc-como-montar-a-modelagem" class="nav-link" data-scroll-target="#como-montar-a-modelagem">Como montar a Modelagem</a>
+  <ul class="collapse">
+  <li><a href="#passo-a-passo" id="toc-passo-a-passo" class="nav-link" data-scroll-target="#passo-a-passo">Passo a passo</a></li>
+  </ul></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/ByMaxAnjos/climasus-plus/issues/new" class="toc-action"><i class="bi bi-github"></i>Criar uma issue</a></li></ul></div></nav>
+    </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 <a class="skip-link" href="#quarto-document-content">Pular para o conteúdo</a>
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-title">Parte IV · Pesquisa avançada</span></h1>
+<h1 class="title"><span class="chapter-title">Etapa Análise &amp; Modelagem</span></h1>
+<p class="subtitle lead">Capítulo 04 · Etapas do Pipeline</p>
 </div>
 
 
@@ -284,32 +276,137 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<div class="part-opener">
-<div class="part-copy">
-  <div class="part-number">IV</div>
-  <div class="part-kicker">Parte quatro · pesquisa avançada</div>
-  <h1>Estimar com método</h1>
-  <p class="part-standfirst">Para quem quer estimar: DLNM, desenhos quase-experimentais, modelos espaciais e aprendizado de máquina, com parâmetros, pressupostos e limitações documentados. A referência rápida de Parâmetros fica ao final do guia, junto ao Glossário.</p>
-  <ul class="part-list">
-    <li><a href="06-etapa-analise-modelagem.html"><span class="part-ch">06</span> Análise &amp; Modelagem: do padrão à evidência estatística <span class="part-count">· 32 funções</span></a></li>
-  </ul>
-</div>
-<div class="part-photo">
-  <img src="images/photos/pesquisa-laboratorio.jpg" alt="Mãos enluvadas de pesquisador manipulam uma pipeta sobre uma cuba com gelo, em laboratório de pesquisa.">
-  <span class="photo-credit">Foto: Vinícius Marinho | Acervo Fiocruz Imagens</span>
-</div>
-</div>
-<div class="pdf-only">
-<p>Para quem quer estimar: DLNM, desenhos quase-experimentais, modelos espaciais e aprendizado de máquina, com parâmetros, pressupostos e limitações documentados. A referência rápida de Parâmetros fica ao final do guia, junto ao Glossário.</p>
+<p>A Etapa <strong>Análise &amp; Modelagem</strong> reúne as Funções que ajustam modelos estatísticos e geram gráficos e tabelas a partir da série integrada. Está disponível na aba <strong>Análise &amp; Modelagem</strong> da Biblioteca, com 32 Funções. O resultado desta Etapa depende das escolhas feitas nos Parâmetros de cada Função e da qualidade da série construída nos capítulos anteriores.</p>
+<section id="as-32-funções-da-análise-modelagem" class="level2">
+<h2 class="anchored" data-anchor-id="as-32-funções-da-análise-modelagem">As 32 Funções da Análise &amp; Modelagem</h2>
+<section id="núcleo-temporal-10-funções" class="level3">
+<h3 class="anchored" data-anchor-id="núcleo-temporal-10-funções">Núcleo temporal — 10 Funções</h3>
+<ul>
+<li><strong>Modelar risco com DLNM</strong> (<code>sus_mod_dlnm</code>) — ajusta um Modelo de Defasagem Não Linear Distribuída para uma exposição climática e um desfecho de saúde.</li>
+<li><strong>Calcular fração atribuível</strong> (<code>sus_mod_af</code>) — calcula a fração e o número de casos atribuíveis ao calor e ao frio a partir de um modelo DLNM já ajustado.</li>
+<li><strong>Estimar excesso de óbitos</strong> (<code>sus_mod_excess</code>) — compara a série observada com uma linha de base esperada.</li>
+<li><strong>Combinar DLNM entre cidades</strong> (<code>sus_mod_pool</code>) — combina estimativas de DLNM de várias cidades em uma única curva por meta-análise em dois estágios.</li>
+<li><strong>Explicar diferenças entre cidades</strong> (<code>sus_mod_metaregression</code>) — inclui covariáveis de cidade na meta-análise combinada.</li>
+<li><strong>Comparar sensibilidade entre grupos</strong> (<code>sus_mod_sensitivity</code>) — compara curvas e risco relativo entre subgrupos populacionais ou períodos.</li>
+<li><strong>Visualizar resultados do DLNM</strong> (<code>sus_mod_plot_dlnm</code>) — curva exposição-resposta, curva de defasagem, superfície tridimensional e tabelas.</li>
+<li><strong>Visualizar fração atribuível</strong> (<code>sus_mod_plot_af</code>) — gráficos de barras, forest plots e tabelas-resumo da fração atribuível.</li>
+<li><strong>Visualizar meta-análise de DLNM</strong> (<code>sus_mod_plot_pool</code>) — curvas combinadas, forest plots por cidade e gráficos de trajetórias.</li>
+<li><strong>Visualizar análise de sensibilidade</strong> (<code>sus_mod_plot_sensitivity</code>) — curvas sobrepostas e forest plots por subgrupo.</li>
+</ul>
+</section>
+<section id="desenhos-quase-experimentais-2-funções" class="level3">
+<h3 class="anchored" data-anchor-id="desenhos-quase-experimentais-2-funções">Desenhos quase-experimentais — 2 Funções</h3>
+<ul>
+<li><strong>Analisar com case-crossover</strong> (<code>sus_mod_casecrossover</code>) — compara cada período com ele mesmo em datas de controle (mesmo mês ou semana) para exposições agudas.</li>
+<li><strong>Avaliar impacto com série interrompida</strong> (<code>sus_mod_its</code>) — estima o efeito imediato e duradouro de um evento ou intervenção sobre uma série diária.</li>
+</ul>
+</section>
+<section id="espacial-8-funções" class="level3">
+<h3 class="anchored" data-anchor-id="espacial-8-funções">Espacial — 8 Funções</h3>
+<ul>
+<li><strong>Construir vizinhança entre municípios</strong> (<code>sus_mod_spatial_weights</code>) — monta a matriz de vizinhança a partir dos polígonos dos municípios; é pré-requisito para as análises espaciais.</li>
+<li><strong>Testar autocorrelação espacial (Moran)</strong> (<code>sus_mod_spatial_moran</code>) — Moran global e LISA local.</li>
+<li><strong>Detectar clusters de doença (Kulldorff)</strong> (<code>sus_mod_spatial_scan</code>) — estatística de varredura espacial circular de Kulldorff.</li>
+<li><strong>Modelar regressão espacial</strong> (<code>sus_mod_spatial_reg</code>) — modelos SAR, SEM, SDM ou SAC.</li>
+<li><strong>Mapear risco com Bayes espacial (CAR/BYM)</strong> (<code>sus_mod_spatial_bayes</code>) — modelo Bayesiano espacial com covariáveis climáticas e suavização por vizinhança.</li>
+<li><strong>Visualizar clusters espaciais (Moran)</strong> (<code>sus_mod_plot_spatial_moran</code>) — mapa LISA e gráfico de dispersão de Moran.</li>
+<li><strong>Mapear clusters de Kulldorff</strong> (<code>sus_mod_plot_spatial_scan</code>) — mapa dos municípios por risco relativo ou cluster.</li>
+<li><strong>Mapear risco com Bayes espacial</strong> (<code>sus_mod_plot_spatial_bayes</code>) — mapa de risco relativo, mapa de incerteza e forest plot dos efeitos fixos.</li>
+</ul>
+</section>
+<section id="espaço-tempo-bayesiano-4-funções" class="level3">
+<h3 class="anchored" data-anchor-id="espaço-tempo-bayesiano-4-funções">Espaço-tempo bayesiano — 4 Funções</h3>
+<ul>
+<li><strong>Modelar risco espaço-temporal (Bayes)</strong> (<code>sus_mod_spacetime_bayes</code>) — modelo Bayesiano hierárquico espaço-temporal com INLA.</li>
+<li><strong>Calcular probabilidade de excedência</strong> (<code>sus_mod_spacetime_exceedance</code>) — probabilidade posterior de o risco ultrapassar um limiar em cada município e período.</li>
+<li><strong>Prever risco futuro no espaço-tempo</strong> (<code>sus_mod_spacetime_predict</code>) — predições para novos dados ou períodos futuros a partir do modelo ajustado.</li>
+<li><strong>Mapear risco espaço-temporal</strong> (<code>sus_mod_plot_spacetime</code>) — mapas de risco relativo, tendência temporal, interação espaço-tempo e probabilidade de excedência.</li>
+</ul>
+</section>
+<section id="aprendizado-de-máquina-2-funções" class="level3">
+<h3 class="anchored" data-anchor-id="aprendizado-de-máquina-2-funções">Aprendizado de máquina — 2 Funções</h3>
+<ul>
+<li><strong>Prever desfechos com machine learning</strong> (<code>sus_mod_ml</code>) — treina um modelo XGBoost para prever o desfecho a partir de variáveis climáticas, ambientais e socioeconômicas, com validação cruzada.</li>
+<li><strong>Visualizar modelo de machine learning</strong> (<code>sus_mod_plot_ml</code>) — importância das variáveis, observado versus previsto e curvas de validação.</li>
+</ul>
+</section>
+<section id="síntese-e-triagem-6-funções" class="level3">
+<h3 class="anchored" data-anchor-id="síntese-e-triagem-6-funções">Síntese e triagem — 6 Funções</h3>
+<ul>
+<li><strong>Ranquear carga de doença por cidade</strong> (<code>sus_mod_burden</code>) — reúne estimativas de fração atribuível ou excesso de óbitos em uma tabela ranqueada.</li>
+<li><strong>Montar análise SWOT climática</strong> (<code>sus_mod_swot</code>) — organiza resultados já calculados em forças, fraquezas, oportunidades e ameaças.</li>
+<li><strong>Calcular índice de vulnerabilidade (IPCC)</strong> (<code>sus_mod_vulnerability_index</code>) — índice composto por cidade com exposição, sensibilidade e capacidade adaptativa.</li>
+<li><strong>Visualizar carga de doença por cidade</strong> (<code>sus_mod_plot_burden</code>) — gráficos e tabelas da tabela de carga de doença.</li>
+<li><strong>Visualizar análise SWOT</strong> (<code>sus_mod_plot_swot</code>) — gráfico radar, matriz 2×2 e barras.</li>
+<li><strong>Visualizar índice de vulnerabilidade</strong> (<code>sus_mod_plot_vulnerability</code>) — rankings, decomposição por pilar do IPCC e curvas de Lorenz.</li>
+</ul>
+</section>
+</section>
+<section id="função-central-modelar-risco-com-dlnm" class="level2">
+<h2 class="anchored" data-anchor-id="função-central-modelar-risco-com-dlnm">Função central: Modelar risco com DLNM</h2>
+<p><strong>Modelar risco com DLNM</strong> (<code>sus_mod_dlnm</code>) recebe a tabela integrada e ajusta a relação entre exposição climática e desfecho ao longo de vários dias de defasagem. Os Parâmetros principais são:</p>
+<ul>
+<li><code>outcome_col</code> — coluna com a contagem do desfecho (<code>n_obitos</code>, <code>n_internacoes</code>, <code>n_casos</code>).</li>
+<li><code>climate_col</code> — coluna da exposição; quando a tabela vem de <code>distributed_lag</code>, o modelo usa as colunas de defasagem geradas na Integração.</li>
+<li><code>lag_max</code> — número máximo de dias de defasagem considerado.</li>
+<li><code>argvar</code> e <code>arglag</code> — formato das curvas de exposição-resposta e de defasagem.</li>
+<li><code>covariates</code> e <code>dof_per_year</code> — covariáveis e controle de tendência/sazonalidade.</li>
+<li><code>ref_value</code> — valor de referência. Use <code>"mmt"</code> para centrar na temperatura de mínima mortalidade em uma única execução; o padrão é a mediana.</li>
+<li><code>family</code> — família do modelo; <code>negbin</code> é redirecionado para quasi-Poisson com aviso.</li>
+</ul>
+<p>As Funções seguintes leem o objeto do modelo: <strong>Visualizar resultados do DLNM</strong> (<code>sus_mod_plot_dlnm</code>) gera os gráficos e <strong>Calcular fração atribuível</strong> (<code>sus_mod_af</code>) calcula a fração e o número atribuível.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="images/photos/pesquisa-laboratorio.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Pesquisa científica com o mosquito Aedes aegypti, vetor de arboviroses como a dengue. Foto: Vinícius Marinho | Acervo Fiocruz Imagens."><img src="images/photos/pesquisa-laboratorio.jpg" class="img-fluid figure-img" alt="Pesquisa científica com o mosquito Aedes aegypti, vetor de arboviroses como a dengue. Foto: Vinícius Marinho | Acervo Fiocruz Imagens."></a></p>
-<figcaption>Pesquisa científica com o mosquito Aedes aegypti, vetor de arboviroses como a dengue. Foto: Vinícius Marinho | Acervo Fiocruz Imagens.</figcaption>
+<p><a href="images/screenshots/studio-modelagem-pipeline.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Modelo de Análise &amp; Modelagem no Studio: leitura da tabela preparada, DLNM, visualização do DLNM, fração atribuível e visualização da fração atribuível."><img src="images/screenshots/studio-modelagem-pipeline.png" class="img-fluid figure-img" alt="Captura do Pipeline de Análise e Modelagem no climasus+ Studio com cinco Nós: Ler dados exportados, Modelar risco com DLNM, Visualizar resultados do DLNM, Calcular fração atribuível e Visualizar fração atribuível."></a></p>
+<figcaption>Modelo de Análise &amp; Modelagem no Studio: leitura da tabela preparada, DLNM, visualização do DLNM, fração atribuível e visualização da fração atribuível.</figcaption>
 </figure>
 </div>
+</section>
+<section id="como-montar-a-modelagem" class="level2">
+<h2 class="anchored" data-anchor-id="como-montar-a-modelagem">Como montar a Modelagem</h2>
+<p>O Modelo <strong>Modelagem DLNM a partir de dados preparados</strong>, na categoria <strong>Modelagem</strong> do Centro de Pipelines, traz cinco Passos: ler uma tabela agregada com colunas <code>_lagN</code>, ajustar o DLNM, visualizar a curva, calcular a fração atribuível e visualizar a fração atribuível. Outros três Modelos cobrem desenhos específicos: <strong>Modelo Bayesiano espacial (por município)</strong>, <strong>Case-crossover e série temporal interrompida</strong> e <strong>Machine learning para predição</strong>.</p>
+<section id="passo-a-passo" class="level3">
+<h3 class="anchored" data-anchor-id="passo-a-passo">Passo a passo</h3>
+<ol type="1">
+<li><p><strong>Parta da tabela integrada</strong> — a entrada precisa ter uma linha por data (e município, quando o modelo for de série única) e as colunas de exposição usadas pelo modelo. Use <strong>Ler dados exportados</strong> (<code>sus_data_read</code>) para abrir a tabela salva.</p></li>
+<li><p><strong>Ajuste o modelo</strong> — Função <strong>Modelar risco com DLNM</strong> (<code>sus_mod_dlnm</code>). Preencha <code>outcome_col</code>, indique a exposição e a defasagem e configure as covariáveis quando necessário.</p></li>
+<li><p><strong>Visualize a curva</strong> — Função <strong>Visualizar resultados do DLNM</strong> (<code>sus_mod_plot_dlnm</code>). Escolha o tipo de gráfico e o formato de saída no Inspetor.</p></li>
+<li><p><strong>Calcule o impacto</strong> — Função <strong>Calcular fração atribuível</strong> (<code>sus_mod_af</code>). Defina o limiar ou a faixa de exposição, a estratificação e os Parâmetros de incerteza.</p></li>
+<li><p><strong>Comunique o Resultado</strong> — Função <strong>Visualizar fração atribuível</strong> (<code>sus_mod_plot_af</code>) para gerar o gráfico de barras, o forest plot ou a tabela.</p></li>
+<li><p><strong>Estudos com várias cidades</strong> — ajuste um DLNM por cidade e use <strong>Combinar DLNM entre cidades</strong> (<code>sus_mod_pool</code>), <strong>Explicar diferenças entre cidades</strong> (<code>sus_mod_metaregression</code>) e <strong>Visualizar meta-análise de DLNM</strong> (<code>sus_mod_plot_pool</code>).</p></li>
+</ol>
+<div class="callout callout-style-default callout-important callout-titled" title="Duas conferências antes de executar">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
 </div>
+<div class="callout-title-container flex-fill">
+Duas conferências antes de executar
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Série única.</strong> <strong>Case-crossover</strong> (<code>sus_mod_casecrossover</code>) e <strong>série temporal interrompida</strong> (<code>sus_mod_its</code>) pressupõem uma linha por data. Se a tabela tem vários municípios por data, filtre um município ou agregue por data com <strong>Filtrar por características demográficas</strong> (<code>sus_data_filter_demographics</code>) antes dos modelos.</p>
+<p><strong>Um município por linha.</strong> <strong>Bayes espacial</strong> (<code>sus_mod_spatial_bayes</code>) e os modelos espaciais esperam uma linha por município, com a matriz de vizinhança de <strong>Construir vizinhança entre municípios</strong> (<code>sus_mod_spatial_weights</code>) e, quando o objetivo é risco, uma coluna de offset (<code>expected_deaths</code> ou população).</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-tip callout-titled" title="Parâmetros que merecem atenção">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Parâmetros que merecem atenção
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Na Modelagem, confira <code>outcome_col</code>, <code>climate_col</code>, <code>lag_max</code>, <code>argvar</code>, <code>arglag</code>, <code>covariates</code>, <code>ref_value</code> e <code>family</code> no DLNM; em <strong>Calcular fração atribuível</strong>, confira <code>threshold</code>, <code>range</code> e <code>by</code>. Para previsão com aprendizado de máquina, use <code>id_col</code> para validação agrupada por município e inclua na tabela as defasagens que o modelo deve usar.</p>
+</div>
+</div>
+<p>Para preservar a análise, use <strong>Arquivo → Salvar projeto</strong>; para levar o Resultado, use os botões de exportação do painel de Resultados. O Capítulo 5 lista os Modelos prontos, incluindo os de Modelagem.</p>
 
 
+</section>
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -738,13 +835,13 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="./05-da-evidencia-a-acao.html" class="pagination-link" aria-label="Da evidência à ação: usar resultados com responsabilidade">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Da evidência à ação: usar resultados com responsabilidade</span></span>
+      <a href="./03-etapa-integracao.html" class="pagination-link" aria-label="Etapa Integração: saúde, clima e território">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Etapa Integração: saúde, clima e território</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./06-etapa-analise-modelagem.html" class="pagination-link" aria-label="Etapa Análise &amp; Modelagem: do padrão observado à evidência estatística">
-        <span class="nav-page-text"><span class="chapter-title">Etapa Análise &amp; Modelagem: do padrão observado à evidência estatística</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./part-3-modelos.html" class="pagination-link" aria-label="Parte III · Modelos prontos">
+        <span class="nav-page-text"><span class="chapter-title">Parte III · Modelos prontos</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
@@ -752,11 +849,11 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>climasus+ Studio · Guia prático · 1ª edição, 2026</p>
+<p>climasus+ Studio · Guia do usuário · 1ª edição, 2026</p>
 </div>   
     <div class="nav-footer-center">
 <p>Apoio: INCT-CONEXAO</p>
-<div class="toc-actions"><ul><li><a href="https://github.com/ByMaxAnjos/climasus-plus/issues/new" class="toc-action"><i class="bi bi-github"></i>Criar uma issue</a></li></ul></div></div>
+<div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/ByMaxAnjos/climasus-plus/issues/new" class="toc-action"><i class="bi bi-github"></i>Criar uma issue</a></li></ul></div></div>
     <div class="nav-footer-right">
 <p>climasus4r · Fiocruz Rondônia · UFJF</p>
 </div>

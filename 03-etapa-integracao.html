@@ -6,9 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Guia prático do climasus+ Studio para gestores públicos, acadêmicos e comunidade: do dado à decisão em clima e saúde, com ênfase na Amazônia.">
+<meta name="description" content="Guia do usuário do climasus+ Studio: interface, Funções, Etapas do Pipeline, Modelos prontos e referência de Parâmetros.">
 
-<title>Etapa Integração: clima, saúde e território na mesma análise – climasus+ Studio</title>
+<title>Etapa Integração: saúde, clima e território – climasus+ Studio</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -31,7 +31,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./part-3-gestor.html" rel="next">
+<link href="./04-etapa-analise-modelagem.html" rel="next">
 <link href="./02-etapa-preparacao.html" rel="prev">
 <link href="./images/brand/favicon.png" rel="icon" type="image/png">
 <script src="site_libs/quarto-html/quarto.js"></script>
@@ -74,16 +74,16 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
-<meta name="description" content="Guia prático do climasus+ Studio para gestores públicos, acadêmicos e comunidade: do dado à decisão em clima e saúde, com ênfase na Amazônia.">
+<meta name="description" content="Guia do usuário do climasus+ Studio: interface, Funções, Etapas do Pipeline, Modelos prontos e referência de Parâmetros.">
 <meta name="author" content="Max Anjos · ecossistema climaSUS">
-<meta name="keywords" content="climasus, clima, saúde, Amazônia, DATASUS, SUS, Fiocruz, INCT-CONEXAO, análise espacial, epidemiologia">
-<meta property="og:title" content="Etapa Integração: clima, saúde e território na mesma análise – climasus+ Studio">
-<meta property="og:description" content="Guia prático do climasus+ Studio para gestores públicos, acadêmicos e comunidade: do dado à decisão em clima e saúde, com ênfase na Amazônia.">
+<meta name="keywords" content="climasus, Studio, saúde, clima, ambiente, território, DATASUS, SUS, Fiocruz, INCT-CONEXAO, Pipeline, Funções">
+<meta property="og:title" content="Etapa Integração: saúde, clima e território – climasus+ Studio">
+<meta property="og:description" content="Guia do usuário do climasus+ Studio: interface, Funções, Etapas do Pipeline, Modelos prontos e referência de Parâmetros.">
 <meta property="og:type" content="book">
 <meta property="og:image" content="images/brand/capa-guia.jpg">
 <meta property="og:image:width" content="1600">
 <meta property="og:image:height" content="2400">
-<meta property="og:image:alt" content="Capa do guia prático do climasus+ Studio, com o título Do dado à decisão em saúde e fotografia de crianças tembés na Amazônia.">
+<meta property="og:image:alt" content="Capa do guia do usuário do climasus+ Studio, com fotografia de crianças tembés na Amazônia.">
 <meta name="theme-color" content="#0B2420">
 
 <link rel="preload" href="theme/fonts/petrona-var.woff2" as="font" type="font/woff2" crossorigin="">
@@ -105,7 +105,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./03-etapa-integracao.html"><span class="chapter-title">Etapa Integração: clima, saúde e território na mesma análise</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./03-etapa-integracao.html"><span class="chapter-title">Etapa Integração: saúde, clima e território</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Procurar" onclick="window.quartoOpenSearch();">
@@ -165,92 +165,62 @@ ul.task-list li input[type="checkbox"] {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./part-1-fundamentos.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte I · Fundamentos</span></a>
+  <a href="./part-1-fundamentos.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte I · Conhecendo o Studio</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./01-conhecendo-o-studio.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Conhecendo o climasus+ Studio: como a análise se organiza</span></a>
+  <a href="./01-conhecendo-o-studio.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Conhecendo o climasus+ Studio</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./part-2-pipeline.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte II · Etapas do Pipeline</span></a>
+  <a href="./part-2-pipeline.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte II · As Etapas do Pipeline</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./02-etapa-preparacao.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Etapa Preparação: dados de saúde prontos antes de tudo</span></a>
+  <a href="./02-etapa-preparacao.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Etapa Preparação: dados de saúde prontos</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./03-etapa-integracao.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Etapa Integração: clima, saúde e território na mesma análise</span></a>
+  <a href="./03-etapa-integracao.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Etapa Integração: saúde, clima e território</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./part-3-gestor.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte III · Vigilância e gestão</span></a>
+  <a href="./04-etapa-analise-modelagem.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Etapa Análise &amp; Modelagem</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./04-modelos-vigilancia.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Vigilância e gestão: monte um Pipeline com os Modelos prontos</span></a>
+  <a href="./part-3-modelos.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte III · Modelos prontos</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./05-da-evidencia-a-acao.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Da evidência à ação: usar resultados com responsabilidade</span></a>
+  <a href="./05-modelos-prontos.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Centro de Pipelines: Modelos prontos</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./part-4-pesquisador.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte IV · Pesquisa avançada</span></a>
+  <a href="./06-modelos-estudo-de-caso.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Modelos de estudo de caso</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./06-etapa-analise-modelagem.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Etapa Análise &amp; Modelagem: do padrão observado à evidência estatística</span></a>
+  <a href="./07-glossario.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Glossário do climasus+ Studio</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./part-5-casos.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte V · Estudos de caso</span></a>
+  <a href="./08-parametros.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Referência de Parâmetros</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./07-caso-respiratorio-pediatrico.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Estudo de caso: mortalidade respiratória pediátrica e temperatura</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./08-caso-dengue-clima.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Estudo de caso: dengue e graus-dia</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./09-caso-cardio-idosos-calor.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Estudo de caso: mortalidade cardiovascular em idosos e ondas de calor</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./10-caso-hospitalizacoes-frio.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Estudo de caso: hospitalizações respiratórias e frio</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./11-glossario.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Glossário do climasus+ Studio</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./12-parametros-avancados.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Referência rápida de Parâmetros</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./13-referencias.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Referências</span></a>
+  <a href="./09-referencias.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Referências</span></a>
   </div>
 </li>
     </ul>
@@ -265,14 +235,19 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Índice</h2>
    
   <ul>
-  <li><a href="#por-que-juntar-clima-saúde-e-território" id="toc-por-que-juntar-clima-saúde-e-território" class="nav-link active" data-scroll-target="#por-que-juntar-clima-saúde-e-território">Por que juntar clima, saúde e território</a></li>
-  <li><a href="#as-33-funções-da-integração-em-4-grupos" id="toc-as-33-funções-da-integração-em-4-grupos" class="nav-link" data-scroll-target="#as-33-funções-da-integração-em-4-grupos">As 33 Funções da Integração, em 4 grupos</a></li>
-  <li><a href="#função-chave-da-etapa-cruzar-dados-de-saúde-e-clima" id="toc-função-chave-da-etapa-cruzar-dados-de-saúde-e-clima" class="nav-link" data-scroll-target="#função-chave-da-etapa-cruzar-dados-de-saúde-e-clima">Função-chave da Etapa: Cruzar dados de saúde e clima</a></li>
-  <li><a href="#exercício-guiado-saúde-clima-território-em-um-só-pipeline" id="toc-exercício-guiado-saúde-clima-território-em-um-só-pipeline" class="nav-link" data-scroll-target="#exercício-guiado-saúde-clima-território-em-um-só-pipeline">Exercício guiado: saúde + clima + território em um só Pipeline</a>
+  <li><a href="#as-35-funções-da-integração" id="toc-as-35-funções-da-integração" class="nav-link active" data-scroll-target="#as-35-funções-da-integração">As 35 Funções da Integração</a>
+  <ul class="collapse">
+  <li><a href="#clima-por-estação-15-funções" id="toc-clima-por-estação-15-funções" class="nav-link" data-scroll-target="#clima-por-estação-15-funções">Clima por estação — 15 Funções</a></li>
+  <li><a href="#clima-e-ambiente-em-grade-14-funções" id="toc-clima-e-ambiente-em-grade-14-funções" class="nav-link" data-scroll-target="#clima-e-ambiente-em-grade-14-funções">Clima e ambiente em grade — 14 Funções</a></li>
+  <li><a href="#território-censo-e-vínculo-espacial-5-funções" id="toc-território-censo-e-vínculo-espacial-5-funções" class="nav-link" data-scroll-target="#território-censo-e-vínculo-espacial-5-funções">Território, Censo e vínculo espacial — 5 Funções</a></li>
+  <li><a href="#cruzar-saúde-e-clima-1-função" id="toc-cruzar-saúde-e-clima-1-função" class="nav-link" data-scroll-target="#cruzar-saúde-e-clima-1-função">Cruzar saúde e clima — 1 Função</a></li>
+  </ul></li>
+  <li><a href="#estação-ou-grade-qual-fonte-usar" id="toc-estação-ou-grade-qual-fonte-usar" class="nav-link" data-scroll-target="#estação-ou-grade-qual-fonte-usar">Estação ou grade: qual fonte usar</a></li>
+  <li><a href="#a-função-central-cruzar-dados-de-saúde-e-clima" id="toc-a-função-central-cruzar-dados-de-saúde-e-clima" class="nav-link" data-scroll-target="#a-função-central-cruzar-dados-de-saúde-e-clima">A Função central: Cruzar dados de saúde e clima</a></li>
+  <li><a href="#como-montar-a-integração" id="toc-como-montar-a-integração" class="nav-link" data-scroll-target="#como-montar-a-integração">Como montar a Integração</a>
   <ul class="collapse">
   <li><a href="#passo-a-passo" id="toc-passo-a-passo" class="nav-link" data-scroll-target="#passo-a-passo">Passo a passo</a></li>
   </ul></li>
-  <li><a href="#cuidado-correlação-não-é-o-mesmo-que-causa" id="toc-cuidado-correlação-não-é-o-mesmo-que-causa" class="nav-link" data-scroll-target="#cuidado-correlação-não-é-o-mesmo-que-causa">Cuidado: correlação não é o mesmo que causa</a></li>
   </ul>
 <div class="toc-actions"><ul><li><a href="https://github.com/ByMaxAnjos/climasus-plus/issues/new" class="toc-action"><i class="bi bi-github"></i>Criar uma issue</a></li></ul></div></nav>
     </div>
@@ -282,7 +257,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-title">Etapa Integração: clima, saúde e território na mesma análise</span></h1>
+<h1 class="title"><span class="chapter-title">Etapa Integração: saúde, clima e território</span></h1>
 <p class="subtitle lead">Capítulo 03 · Etapas do Pipeline</p>
 </div>
 
@@ -300,77 +275,118 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Os efeitos das exposições climáticas podem ser imediatos ou apresentar <strong>defasagem</strong> — o calor de hoje pode virar internação em poucos dias, a chuva de uma semana pode virar caso de dengue semanas depois. Até aqui, no Capítulo 2, você aprendeu a deixar uma série de saúde limpa, recortada e agregada. Falta uma peça: essa série de saúde, isoladamente, não permite estudar esse efeito — é preciso ter uma série de clima ao lado, casada no tempo e no espaço com os dados de saúde, e — na maioria dos casos — também uma medida do território em que isso acontece. É esse cruzamento que a Etapa <strong>Integração</strong> faz.</p>
-<p>O exemplo operacional deste capítulo usa dengue no Nordeste; a mesma lógica vale para a Amazônia, onde a grade costuma ser ainda mais necessária pela distribuição irregular das estações.</p>
-<p>Este capítulo mantém a régua operacional do Capítulo 2, mas inclui decisões metodológicas: qual fonte de clima usar, qual defasagem escolher. Essas escolhas reaparecem como Parâmetros concretos de uma Função.</p>
-<section id="por-que-juntar-clima-saúde-e-território" class="level2">
-<h2 class="anchored" data-anchor-id="por-que-juntar-clima-saúde-e-território">Por que juntar clima, saúde e território</h2>
-<p>Relacionar dados de saúde, clima e território permite investigar associações com uma unidade espacial e temporal explícita. A integração, por si só, não identifica causas.</p>
-<p>Características territoriais podem modificar a exposição, a suscetibilidade e o acesso aos serviços. Algumas podem atuar como confundidoras, outras como modificadoras de efeito ou mediadoras, conforme a pergunta e a estrutura causal. Não se deve classificar renda ou saneamento automaticamente como confundidores nem incluir todas as variáveis disponíveis sem justificativa. Em uma série de um único município, características praticamente constantes têm papel diferente daquele observado em comparações entre municípios.</p>
+<p>A Etapa <strong>Integração</strong> reúne as Funções que obtêm dados de clima, ambiente e território e os cruzam com a série de saúde preparada. Está disponível na aba <strong>Integração</strong> da Biblioteca, com 35 Funções. O produto final dessa Etapa é uma tabela única, com saúde, exposição climática e território alinhados no tempo e no espaço.</p>
+<section id="as-35-funções-da-integração" class="level2">
+<h2 class="anchored" data-anchor-id="as-35-funções-da-integração">As 35 Funções da Integração</h2>
+<section id="clima-por-estação-15-funções" class="level3">
+<h3 class="anchored" data-anchor-id="clima-por-estação-15-funções">Clima por estação — 15 Funções</h3>
+<p>Dados observados em estações meteorológicas do INMET e visualizações associadas.</p>
+<ul>
+<li><strong>Importar dados das estações do INMET</strong> (<code>sus_climate_inmet</code>) — baixa e organiza séries meteorológicas das estações automáticas para os anos e estados escolhidos.</li>
+<li><strong>Preencher falhas nos dados do INMET</strong> (<code>sus_climate_fill_inmet</code>) — completa valores ausentes das séries das estações com um modelo treinado por estação. Rode depois de importar o INMET e antes de agregar o clima à saúde. Use <code>run_evaluation = TRUE</code> para conferir a qualidade do preenchimento.</li>
+<li><strong>Visualizar preenchimento de falhas climáticas</strong> (<code>sus_climate_plot_fill</code>) — mostra as falhas preenchidas em comparação com a série original.</li>
+<li><strong>Baixar normais climatológicas do INMET</strong> (<code>sus_climate_normals</code>) — baixa as normais de 30 anos (1961–1990, 1981–2010 ou 1991–2020).</li>
+<li><strong>Consultar variáveis das normais climáticas</strong> (<code>sus_climate_normals_meta</code>) — lista as variáveis e os códigos <code>var_code</code> disponíveis antes de baixar as normais.</li>
+<li><strong>Calcular anomalias climáticas</strong> (<code>sus_climate_anomaly</code>) — compara a série observada do INMET com as normais de 30 anos.</li>
+<li><strong>Calcular índices de conforto térmico</strong> (<code>sus_climate_compute_indicators</code>) — calcula indicadores bioclimáticos e de estresse térmico, incluindo graus-dia de desenvolvimento (<code>gdd_c</code>) quando configurado.</li>
+<li><strong>Detectar ondas de calor</strong> (<code>sus_climate_compute_heatwaves</code>) — identifica ondas de calor por métodos como OMS, OMM, INMET, EHF, UTCI, WBGT e HI.</li>
+<li><strong>Detectar ondas de frio</strong> (<code>sus_climate_compute_coldwaves</code>) — identifica ondas de frio pelos mesmos métodos disponíveis para calor.</li>
+<li><strong>Calcular índice de seca por chuva (SPI)</strong> (<code>sus_climate_compute_spi</code>) — índice padronizado de precipitação em diferentes escalas de tempo.</li>
+<li><strong>Calcular índice de seca (SPEI)</strong> (<code>sus_climate_compute_spei</code>) — índice padronizado que combina precipitação e evapotranspiração.</li>
+<li><strong>Importar dados de chuva (UNIPLU-BR)</strong> (<code>sus_climate_uniplu</code>) — importa o conjunto unificado de dados pluviométricos brasileiros.</li>
+<li><strong>Visualizar dados de clima e saúde</strong> (<code>sus_climate_plot_aggregate</code>) — gráficos da série integrada, inclusive com defasagens.</li>
+<li><strong>Visualizar ondas de calor</strong> (<code>sus_climate_plot_heatwaves</code>) — gráficos dos eventos de onda de calor detectados.</li>
+<li><strong>Visualizar ondas de frio</strong> (<code>sus_climate_plot_coldwaves</code>) — gráficos dos eventos de onda de frio detectados.</li>
+</ul>
 </section>
-<section id="as-33-funções-da-integração-em-4-grupos" class="level2">
-<h2 class="anchored" data-anchor-id="as-33-funções-da-integração-em-4-grupos">As 33 Funções da Integração, em 4 grupos</h2>
-<p>A Biblioteca reúne 33 ações na Etapa Integração, organizadas em quatro famílias:</p>
-<p><strong>(a) Clima por estação</strong> — dados observados em estações meteorológicas do INMET.</p>
+<section id="clima-e-ambiente-em-grade-14-funções" class="level3">
+<h3 class="anchored" data-anchor-id="clima-e-ambiente-em-grade-14-funções">Clima e ambiente em grade — 14 Funções</h3>
+<p>Produtos de satélite, reanálise, modelos ambientais e mapas.</p>
 <ul>
-<li><strong>Importar dados das estações do INMET</strong> (<code>sus_climate_inmet</code>) — importa e processa dados meteorológicos do INMET.</li>
-<li><strong>Preencher falhas nos dados do INMET</strong> (<code>sus_climate_fill_inmet</code>) — completa os valores ausentes das séries das estações (temperatura, umidade, chuva, vento…), estimando cada lacuna com um modelo de aprendizado de máquina treinado por estação. Rode depois de importar o INMET e antes de cruzar o clima com a saúde. Use <code>run_evaluation = TRUE</code> para testar a qualidade do preenchimento antes de confiar nele; o gráfico de conferência é <strong>Visualizar preenchimento de falhas climáticas</strong> (<code>sus_climate_plot_fill</code>).</li>
-<li><strong>Baixar normais climatológicas do INMET</strong> (<code>sus_climate_normals</code>) — baixa normais climatológicas de 30 anos do INMET (três períodos de referência disponíveis; o mais recente é 1991–2020), usadas como linha de base histórica.</li>
-<li><strong>Consultar variáveis das normais climáticas</strong> (<code>sus_climate_normals_meta</code>) — permite explorar o catálogo de variáveis das normais antes de baixá-las.</li>
-<li><strong>Calcular anomalias climáticas</strong> (<code>sus_climate_anomaly</code>) — calcula anomalias climáticas por comparação entre dados observados do INMET contra as normais de 30 anos.</li>
-<li><strong>Detectar ondas de calor</strong> (<code>sus_climate_compute_heatwaves</code>) e <strong>Detectar ondas de frio</strong> (<code>sus_climate_compute_coldwaves</code>) — oferecem sete opções de método no catálogo. Os rótulos das opções não substituem a verificação da fórmula, do limiar e da duração efetivamente implementados.</li>
-<li><strong>Calcular índices de conforto térmico</strong> (<code>sus_climate_compute_indicators</code>) — calcula indicadores bioclimáticos e de estresse térmico.</li>
-<li><strong>Calcular índice de seca por chuva (SPI)</strong> (<code>sus_climate_compute_spi</code>) e <strong>Calcular índice de seca (SPEI)</strong> (<code>sus_climate_compute_spei</code>) — caracterizam seca por precipitação e por balanço entre precipitação e evapotranspiração potencial.</li>
-<li><strong>Importar dados de chuva (UNIPLU-BR)</strong> (<code>sus_climate_uniplu</code>) — importa o conjunto unificado de dados de chuva do Brasil (UNIPLU-BR).</li>
-<li>Visualizações dedicadas: <strong>Visualizar dados de clima e saúde</strong> (<code>sus_climate_plot_aggregate</code>), <strong>Visualizar ondas de calor</strong> (<code>sus_climate_plot_heatwaves</code>), <strong>Visualizar ondas de frio</strong> (<code>sus_climate_plot_coldwaves</code>) e <strong>Visualizar preenchimento de falhas climáticas</strong> (<code>sus_climate_plot_fill</code>).</li>
+<li><strong>Importar clima por satélite (ERA5)</strong> (<code>sus_grid_era5</code>) — dados diários da reanálise ERA5-Land agregados por município.</li>
+<li><strong>Importar chuva por satélite (CHIRPS)</strong> (<code>sus_grid_chirps</code>) — precipitação estimada por satélite e agregada por município.</li>
+<li><strong>Importar clima diário do Brasil (BR-DWGD)</strong> (<code>sus_grid_brdwgd</code>) — temperatura, chuva, umidade, vento, radiação e evapotranspiração por município a partir de estações brasileiras interpoladas, de 1961 a 2025. Pode ser agregado por dia, semana, mês, estação e outras unidades via <code>time_unit</code>. Não misture BR-DWGD e ERA5 na mesma série.</li>
+<li><strong>Importar focos de queimadas</strong> (<code>sus_grid_fires</code>) — contagem de focos de calor por município a partir do INPE ou do FIRMS/NASA.</li>
+<li><strong>Importar poluição do ar (CAMS)</strong> (<code>sus_grid_pollution_cams</code>) — poluentes atmosféricos do serviço CAMS por município.</li>
+<li><strong>Importar poluição do ar de alta resolução (GHAP)</strong> (<code>sus_grid_pollution_ghap</code>) — PM2,5, NO2, O3 e CO em alta resolução (~1 km) agregados por município.</li>
+<li><strong>Importar poluição do ar (MERRA-2)</strong> (<code>sus_grid_pollution_merra2</code>) — poluentes do modelo de reanálise MERRA-2 por município.</li>
+<li><strong>Importar índice de seca (PDSI)</strong> (<code>sus_grid_pdsi</code>) — Índice de Severidade de Seca de Palmer por município.</li>
+<li><strong>Calcular seca-relâmpago (SMVI)</strong> (<code>sus_grid_smvi</code>) — Índice de Volatilidade da Umidade do Solo por município.</li>
+<li><strong>Importar dados de desmatamento (PRODES)</strong> (<code>sus_grid_prodes</code>) — desmatamento por bioma do PRODES/TerraBrasilis por município.</li>
+<li><strong>Classificar clima por Köppen</strong> (<code>sus_grid_koppen</code>) — adiciona a classificação climática de Köppen-Geiger a cada município.</li>
+<li><strong>Importar altura do dossel arbóreo (Meta/WRI)</strong> (<code>sus_grid_meta_tree</code>) — resume o mapa global de altura do dossel (CHMv2, ~1,2 m) por município ou setor censitário, com altura média e cobertura arbórea opcional.</li>
+<li><strong>Juntar dados ambientais por município</strong> (<code>sus_grid_join</code>) — une qualquer tabela ambiental em grade aos dados de saúde pela chave municipal.</li>
+<li><strong>Mapear grade climática/ambiental</strong> (<code>sus_grid_plot</code>) — desenha um raster (GeoTIFF/NetCDF) no estilo dos mapas do Studio.</li>
 </ul>
-<p><strong>(b) Clima e ambiente em grade</strong> — dados de satélite ou reanálise, com cobertura do território de forma contínua, sem depender da existência de uma estação próxima.</p>
-<ul>
-<li><strong>Importar clima por satélite (ERA5)</strong> (<code>sus_grid_era5</code>) — dados climáticos diários de reanálise ERA5-Land.</li>
-<li><strong>Importar chuva por satélite (CHIRPS)</strong> (<code>sus_grid_chirps</code>) — estimativas de precipitação CHIRPS, que combinam informações de satélite e estações.</li>
-<li><strong>Importar focos de queimadas</strong> (<code>sus_grid_fires</code>) — focos de queimada.</li>
-<li>Três fontes de poluição do ar em grade: <strong>Importar poluição do ar (CAMS)</strong> (<code>sus_grid_pollution_cams</code>), <strong>Importar poluição do ar de alta resolução (GHAP)</strong> (<code>sus_grid_pollution_ghap</code>) e <strong>Importar poluição do ar (MERRA-2)</strong> (<code>sus_grid_pollution_merra2</code>).</li>
-<li><strong>Importar índice de seca (PDSI)</strong> (<code>sus_grid_pdsi</code>) — índice de severidade de seca de Palmer.</li>
-<li><strong>Calcular seca-relâmpago (SMVI)</strong> (<code>sus_grid_smvi</code>) — índice de volatilidade de umidade do solo (seca-relâmpago).</li>
-<li><strong>Importar dados de desmatamento (PRODES)</strong> (<code>sus_grid_prodes</code>) — dados de desmatamento do PRODES/TerraBrasilis.</li>
-<li><strong>Classificar clima por Köppen</strong> (<code>sus_grid_koppen</code>) — classificação climática de Köppen-Geiger por município.</li>
-<li><strong>Juntar dados ambientais por município</strong> (<code>sus_grid_join</code>) — junta qualquer dado ambiental em grade aos dados de saúde.</li>
-<li><strong>Mapear uma grade ambiental</strong> (<code>sus_grid_plot</code>) — visualiza um raster (GeoTIFF/NetCDF) como mapa pronto para publicação.</li>
-</ul>
-<p><strong>(c) Território, censo e vínculo espacial</strong> — quem vive onde, em quais condições, e como o dado de saúde se liga ao mapa:</p>
-<ul>
-<li><strong>Adicionar variáveis do Censo</strong> (<code>sus_census_join</code>) — junta variáveis socioeconômicas do Censo aos dados de saúde já vinculados ao território. É o caminho para levar renda, saneamento, alfabetização e composição domiciliar para dentro da análise.</li>
-<li><strong>Explorar variáveis do Censo</strong> (<code>sus_census_select</code>) — abre uma interface interativa para consultar as variáveis do Censo disponíveis e copiar os códigos usados em <strong>Adicionar variáveis do Censo</strong>.</li>
-<li><strong>Calcular indicadores socioeconômicos e de saúde</strong> (<code>sus_socio_compute_indicators</code>) — calcula indicadores socioeconômicos e epidemiológicos padronizados a partir de colunas já presentes nos dados (demografia, vulnerabilidade socioeconômica, entre outros).</li>
-<li><strong>Consultar indicadores disponíveis</strong> (<code>sus_socio_list_indicators</code>) — lista todos os indicadores disponíveis no catálogo, com categoria e método de incerteza de cada um.</li>
-<li><strong>Vincular dados do SUS às unidades geográficas</strong> (<code>sus_spatial_join</code>) — associa cada registro de saúde ao município, à região de saúde ou a outra unidade geográfica. É o Passo que dá endereço ao dado e permite cruzá-lo com clima, Censo e vizinhança.</li>
-</ul>
-<p><strong>(d) A Função que amarra tudo</strong> — o encontro entre saúde e clima:</p>
-<ul>
-<li><strong>Cruzar dados de saúde e clima</strong> (<code>sus_climate_aggregate</code>) — casa a série de saúde com a série de clima (de estação ou de grade), a peça descrita na próxima seção.</li>
-</ul>
-<div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Estação ou grade: quando usar cada uma
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>Uma estação pode ser adequada quando representa as condições da população estudada e possui cobertura e qualidade suficientes. Produtos em grade podem ampliar a cobertura, mas exigem avaliação de resolução, método e desempenho local. ERA5-Land é reanálise; CHIRPS combina satélite e estações. Chuva também pode ser medida por estações e pluviômetros, e poluentes por redes específicas de monitoramento. A ausência de uma estação meteorológica próxima não torna qualquer produto em grade automaticamente adequado.</p>
-</div>
-</div>
 </section>
-<section id="função-chave-da-etapa-cruzar-dados-de-saúde-e-clima" class="level2">
-<h2 class="anchored" data-anchor-id="função-chave-da-etapa-cruzar-dados-de-saúde-e-clima">Função-chave da Etapa: Cruzar dados de saúde e clima</h2>
-<p><strong>Cruzar dados de saúde e clima</strong> (<code>sus_climate_aggregate</code>) é uma das Funções com mais Parâmetros do catálogo porque define <em>como</em> clima e saúde se encontram no tempo. Recebe a série de saúde já preparada (Capítulo 2) e a série de clima (de estação ou de grade), e exige duas decisões centrais:</p>
+<section id="território-censo-e-vínculo-espacial-5-funções" class="level3">
+<h3 class="anchored" data-anchor-id="território-censo-e-vínculo-espacial-5-funções">Território, Censo e vínculo espacial — 5 Funções</h3>
 <ul>
-<li><code>climate_var</code> — qual variável climática usar (<code>"all"</code> para todas, ou uma específica como <code>tair_dry_bulb_c</code> para temperatura do ar).</li>
-<li><code>time_unit</code> — a unidade de agregação temporal do clima antes do cruzamento (<code>day</code>, <code>week</code>, <code>month</code>, <code>quarter</code>, <code>year</code>, <code>season</code>).</li>
+<li><strong>Juntar dados a limites geográficos</strong> (<code>sus_spatial_join</code>) — liga cada registro de saúde aos limites oficiais brasileiros (município, estado, setor censitário) ou geocodifica CEPs, adicionando a geometria espacial.</li>
+<li><strong>Adicionar variáveis do Censo</strong> (<code>sus_census_join</code>) — enriquece os dados já espacializados com indicadores socioeconômicos do Censo Brasileiro.</li>
+<li><strong>Explorar variáveis do Censo</strong> (<code>sus_census_select</code>) — consulta interativa das variáveis e códigos do Censo.</li>
+<li><strong>Calcular indicadores socioeconômicos e de saúde</strong> (<code>sus_socio_compute_indicators</code>) — calcula indicadores padronizados a partir das colunas do Censo já ligadas aos dados de saúde.</li>
+<li><strong>Consultar indicadores disponíveis</strong> (<code>sus_socio_list_indicators</code>) — lista os indicadores disponíveis, com categoria, colunas necessárias e método de incerteza.</li>
 </ul>
-<p>A decisão mais importante, porém, é <code>temporal_strategy</code> — o Parâmetro que formaliza a defasagem entre exposição e desfecho. Ele responde à pergunta “quantos dias entre a exposição climática e o desfecho de saúde eu quero considerar, e de que jeito?”. O catálogo oferece dez estratégias; as mais usadas no guia são:</p>
+</section>
+<section id="cruzar-saúde-e-clima-1-função" class="level3">
+<h3 class="anchored" data-anchor-id="cruzar-saúde-e-clima-1-função">Cruzar saúde e clima — 1 Função</h3>
+<ul>
+<li><strong>Cruzar dados de saúde e clima</strong> (<code>sus_climate_aggregate</code>) — casa a série de saúde com a série climática, aplicando unidade temporal, janelas, defasagens e limiares.</li>
+</ul>
+</section>
+</section>
+<section id="estação-ou-grade-qual-fonte-usar" class="level2">
+<h2 class="anchored" data-anchor-id="estação-ou-grade-qual-fonte-usar">Estação ou grade: qual fonte usar</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Situação</th>
+<th>Fonte indicada</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Há estação do INMET próxima e com boa cobertura</td>
+<td><strong>Importar dados das estações do INMET</strong> (<code>sus_climate_inmet</code>), seguido de <strong>Preencher falhas nos dados do INMET</strong> (<code>sus_climate_fill_inmet</code>).</td>
+</tr>
+<tr class="even">
+<td>Área grande ou municípios sem estação próxima</td>
+<td>Produto em grade: ERA5, CHIRPS, BR-DWGD, entre outros.</td>
+</tr>
+<tr class="odd">
+<td>Série histórica longa por município e rapidez</td>
+<td><strong>Importar clima diário do Brasil (BR-DWGD)</strong> (<code>sus_grid_brdwgd</code>).</td>
+</tr>
+<tr class="even">
+<td>Período mais recente</td>
+<td>ERA5 ou outro produto que cubra o período; não misture fontes na mesma série.</td>
+</tr>
+<tr class="odd">
+<td>Poluição do ar em escala municipal e intra-urbana</td>
+<td>GHAP (~1 km); CAMS e MERRA-2 têm resolução mais grosseira.</td>
+</tr>
+<tr class="even">
+<td>Chuva acumulada para arboviroses</td>
+<td>CHIRPS diário, estação diária ou UNIPLU-BR; não use resolução mensal para defasagens semanais.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="a-função-central-cruzar-dados-de-saúde-e-clima" class="level2">
+<h2 class="anchored" data-anchor-id="a-função-central-cruzar-dados-de-saúde-e-clima">A Função central: Cruzar dados de saúde e clima</h2>
+<p><strong>Cruzar dados de saúde e clima</strong> (<code>sus_climate_aggregate</code>) recebe a série de saúde preparada e a série de clima e define como as duas se encontram no tempo. Os Parâmetros centrais são:</p>
+<ul>
+<li><code>health_data</code> e <code>climate_data</code> — as duas tabelas de entrada; normalmente vêm dos Passos anteriores.</li>
+<li><code>climate_var</code> — variável climática a usar (<code>"all"</code> ou uma coluna específica, como <code>tair_dry_bulb_c</code>).</li>
+<li><code>time_unit</code> — unidade de agregação do clima antes do cruzamento (<code>day</code>, <code>week</code>, <code>month</code>, <code>quarter</code>, <code>year</code>, <code>season</code>).</li>
+<li><code>temporal_strategy</code> — como a exposição entra no tempo.</li>
+<li><code>lag_days</code>, <code>window_days</code>, <code>offset_days</code> e <code>temp_base</code> — controlam a defasagem, a janela, o deslocamento e a base térmica conforme a estratégia.</li>
+</ul>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 33%">
@@ -380,60 +396,64 @@ Estação ou grade: quando usar cada uma
 <thead>
 <tr class="header">
 <th><code>temporal_strategy</code></th>
-<th>Pergunta que responde</th>
-<th>Exemplo de desfecho</th>
+<th>O que faz</th>
+<th>Exemplo de uso</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td><code>exact</code></td>
-<td>O desfecho reage no mesmo dia da exposição?</td>
-<td>Calor de hoje × óbito cardiovascular agudo hoje</td>
+<td>Alinha o desfecho ao clima do mesmo dia.</td>
+<td>Temperatura do dia × óbito cardiovascular do dia.</td>
 </tr>
 <tr class="even">
 <td><code>discrete_lag</code></td>
-<td>O desfecho reage num dia específico depois da exposição?</td>
-<td>Temperatura de N dias atrás × óbito de hoje</td>
+<td>Usa o clima de um número fixo de dias antes.</td>
+<td>Temperatura de N dias atrás × óbito de hoje.</td>
 </tr>
 <tr class="odd">
 <td><code>moving_window</code></td>
-<td>O desfecho reage ao acúmulo de exposição numa janela de dias?</td>
-<td>Chuva acumulada de 7–14 dias × casos de dengue</td>
+<td>Acumula ou resume a exposição em uma janela de dias.</td>
+<td>Chuva acumulada de 7–14 dias × casos de dengue.</td>
 </tr>
 <tr class="even">
 <td><code>distributed_lag</code></td>
-<td>Como organizar os históricos de exposição para uma modelagem posterior?</td>
-<td>Temperatura 0–21 dias × mortalidade respiratória</td>
+<td>Cria colunas <code>_lag0</code>, <code>_lag1</code>… para o modelo posterior.</td>
+<td>Temperatura de 0–21 dias × mortalidade respiratória.</td>
 </tr>
 <tr class="odd">
 <td><code>degree_days</code></td>
-<td>Como resumir o excesso de temperatura acima de uma base ao longo do tempo?</td>
-<td>GDD base 11 °C × dengue</td>
+<td>Calcula graus-dia de desenvolvimento acima de uma base.</td>
+<td>GDD base 11 °C × casos de dengue.</td>
 </tr>
 <tr class="even">
 <td><code>offset_window</code></td>
-<td>O acúmulo relevante começa depois de um atraso (ex.: incubação)?</td>
-<td>Chuva de 2–5 semanas atrás × dengue</td>
+<td>Desloca a janela para começar depois de um atraso.</td>
+<td>Chuva de 2–5 semanas antes do caso × dengue.</td>
 </tr>
 </tbody>
 </table>
-<p>Para investigar associações no mesmo dia, <code>exact</code> pode ser usado no alinhamento. Para considerar efeitos posteriores, construa históricos de exposição compatíveis com a resolução do desfecho. A duração da janela deve ser justificada, sem assumir um limite universal de uma semana para todos os efeitos do calor.</p>
-<p>Para dengue, GDD é uma medida possível, não uma exposição universalmente superior à temperatura. Os valores 11 °C e 35 °C são escolhas do exemplo e precisam de justificativa para a aplicação. Na implementação consultada, o teto limita o incremento térmico; não representa mortalidade do vetor ou supressão da transmissão acima de 35 °C.</p>
-<p>O catálogo calcula <code>gdd_c</code> a partir das temperaturas de entrada. Com dados horários, a soma dos incrementos precisa ser convertida para °C·dia antes de ser descrita como GDD diário. A exposição semanal pode ser construída a partir dos valores diários, mantendo registro da soma ou média utilizada.</p>
-<p><strong>Colunas de histórico diário associadas a um desfecho semanal não são automaticamente incorretas:</strong> um DLNM pode receber uma matriz de históricos com resolução própria. Entretanto, é preciso definir a âncora temporal de cada contagem semanal e demonstrar o que cada coluna representa. Elas não equivalem a defasagens de médias semanais. Os Capítulos 7 e 8 comparam essas construções e suas limitações.</p>
 </section>
-<section id="exercício-guiado-saúde-clima-território-em-um-só-pipeline" class="level2">
-<h2 class="anchored" data-anchor-id="exercício-guiado-saúde-clima-território-em-um-só-pipeline">Exercício guiado: saúde + clima + território em um só Pipeline</h2>
-<p>Vamos continuar o arco de <strong>dengue e clima</strong> (<code>ec-02-dengue-clima</code>) ligado ao tema de chuva, enchente e vetores. A exposição principal do Modelo é <strong>graus-dia (GDD)</strong>, como hipótese de representação do acúmulo térmico relevante ao vetor; chuva acumulada e umidade entram como extensão. O Modelo de catálogo <code>clima-aggregate-exposicao</code> traz o esqueleto desse cruzamento — uma série de saúde diária ou semanal, estações INMET e defasagens de 0 a 21 dias — e pode ser carregado no Centro de Pipelines para conferência. Aqui explicamos como adaptar esse esqueleto ao desfecho e ao território.</p>
-<p><a href="images/integracao-flow.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="images/integracao-flow.svg" class="img-fluid" alt="Três entradas — saúde, clima e território — convergem em um alinhamento temporal e espacial: uma linha do tempo com janela de defasagem e um mapa municipal com estações próximas. O resultado é uma tabela integrada com colunas de defasagem e indicador de vulnerabilidade."></a></p>
-<p>O projeto deste Pipeline está em <a href="pipeline/clima-aggregate-exposicao.climasus.json"><code>pipeline/clima-aggregate-exposicao.climasus.json</code></a>, com o código em <a href="pipeline/R/01-integracao.R"><code>pipeline/R/01-integracao.R</code></a>.</p>
+<section id="como-montar-a-integração" class="level2">
+<h2 class="anchored" data-anchor-id="como-montar-a-integração">Como montar a Integração</h2>
+<p>O Modelo <strong>Exposição aguda saúde × clima (lag distribuído)</strong>, no Centro de Pipelines, traz um esqueleto de seis Passos: ler a série preparada, vincular os limites geográficos, importar INMET, preencher falhas, cruzar saúde e clima com defasagem distribuída e visualizar a série integrada.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="images/screenshots/studio-integracao-pipeline.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Pipeline de Integração no Studio: a série de saúde preparada é combinada com o clima das estações e transformada em colunas de defasagem para a modelagem."><img src="images/screenshots/studio-integracao-pipeline.png" class="img-fluid figure-img" alt="Captura do canvas do climasus+ Studio mostrando um Pipeline de Integração com série de saúde, vínculo municipal, estações INMET, cruzamento saúde-clima com defasagem distribuída e visualização."></a></p>
-<figcaption>Pipeline de Integração no Studio: a série de saúde preparada é combinada com o clima das estações e transformada em colunas de defasagem para a modelagem.</figcaption>
+<p><a href="images/screenshots/studio-integracao-pipeline.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Pipeline de Integração no Studio: leitura da série de saúde, vínculo municipal, importação do INMET, preenchimento de falhas, cruzamento saúde-clima com defasagem distribuída e visualização."><img src="images/screenshots/studio-integracao-pipeline.png" class="img-fluid figure-img" alt="Captura do canvas do climasus+ Studio com o Modelo de integração: Ler dados exportados, Juntar dados a limites geográficos, Importar dados das estações do INMET, Preencher falhas nos dados do INMET, Cruzar dados de saúde e clima e Visualizar dados de clima e saúde."></a></p>
+<figcaption>Pipeline de Integração no Studio: leitura da série de saúde, vínculo municipal, importação do INMET, preenchimento de falhas, cruzamento saúde-clima com defasagem distribuída e visualização.</figcaption>
 </figure>
 </div>
-<div class="callout callout-style-default callout-tip callout-titled">
+<section id="passo-a-passo" class="level3">
+<h3 class="anchored" data-anchor-id="passo-a-passo">Passo a passo</h3>
+<ol type="1">
+<li><p><strong>Parta da série de saúde preparada</strong> — no Capítulo 2, a tabela final já tem datas, município e contagem. Use-a como entrada (<code>health_data</code>).</p></li>
+<li><p><strong>Traga o clima</strong> — adicione <strong>Importar dados das estações do INMET</strong> (<code>sus_climate_inmet</code>) com <code>years</code> e <code>uf</code> do estudo e, em seguida, <strong>Preencher falhas nos dados do INMET</strong> (<code>sus_climate_fill_inmet</code>) com <code>target_var</code> apontando para a variável de interesse. Para área extensa ou sem estação próxima, troque por uma Função de grade.</p></li>
+<li><p><strong>Prepare a exposição</strong> — se a exposição for um índice, adicione <strong>Calcular índices de conforto térmico</strong> (<code>sus_climate_compute_indicators</code>). Para dengue, configure <code>indicators = "gdd"</code>, <code>custom_thresholds = list(gdd_base = 11, gdd_upper = 35)</code> e use <code>gdd_c</code> no cruzamento. Para ondas de calor ou frio, use as Funções de detecção correspondentes.</p></li>
+<li><p><strong>Traga o território (opcional)</strong> — quando a análise usa Censo ou indicadores socioeconômicos, adicione <strong>Adicionar variáveis do Censo</strong> (<code>sus_census_join</code>) e <strong>Calcular indicadores socioeconômicos e de saúde</strong> (<code>sus_socio_compute_indicators</code>).</p></li>
+<li><p><strong>Integre</strong> — Função <strong>Cruzar dados de saúde e clima</strong> (<code>sus_climate_aggregate</code>). Escolha <code>climate_var</code>, <code>time_unit</code> e <code>temporal_strategy</code>. Para desfechos agudos, use <code>distributed_lag</code> com <code>lag_days = 21</code>; para dengue com GDD, <code>distributed_lag</code> de 0–84 dias ou <code>moving_window</code> para chuva acumulada.</p></li>
+<li><p><strong>Visualize</strong> — Função <strong>Visualizar dados de clima e saúde</strong> (<code>sus_climate_plot_aggregate</code>) para conferir a série integrada antes de modelar.</p></li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled" title="Parâmetros que merecem atenção">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -443,48 +463,13 @@ Parâmetros que merecem atenção
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Na Integração, os Parâmetros centrais são os que definem <strong>exposição</strong> e <strong>defasagem</strong>: <code>climate_var</code> escolhe a variável climática, <code>time_unit</code> harmoniza a escala temporal, <code>temporal_strategy</code> define como o clima entra no tempo, e <code>window_days</code>, <code>lag_days</code> ou <code>offset_days</code> controlam quantos dias de exposição entram no cruzamento. Para dengue, <code>temp_base</code> (11 °C) e o teto térmico definem o GDD. São esses Parâmetros que mudam a leitura epidemiológica do Resultado.</p>
+<p>Na Integração, os Parâmetros que mudam o Resultado são <code>climate_var</code>, <code>time_unit</code>, <code>temporal_strategy</code>, <code>lag_days</code>, <code>window_days</code>, <code>offset_days</code> e <code>temp_base</code>. Confira também a resolução temporal: uma janela de 7 dias exige dados nessa resolução; dados mensais não permitem reconstruir variações diárias.</p>
 </div>
 </div>
-<section id="passo-a-passo" class="level3">
-<h3 class="anchored" data-anchor-id="passo-a-passo">Passo a passo</h3>
-<ol type="1">
-<li><p><strong>Ponto de partida</strong> — a série de saúde já preparada no Capítulo 2. Para dengue, use a série <strong>semanal por primeiros sintomas</strong>; para desfechos agudos, a série diária. A resolução do desfecho precisa ser compatível com a resolução da defasagem.</p></li>
-<li><p><strong>Trazer o clima</strong> — use <strong>Importar dados das estações do INMET</strong> (<code>sus_climate_inmet</code>) quando houver boa cobertura de estação, com <code>years</code> cobrindo o período de estudo e <code>uf</code> do estado ou da região de interesse. Para dengue, acrescente <strong>Calcular índices de conforto térmico</strong> (<code>sus_climate_compute_indicators</code>) com <code>indicators = "gdd"</code> e <code>custom_thresholds = list(gdd_base = 11, gdd_upper = 35)</code> para obter <code>gdd_c</code>. Se a área for grande ou tiver baixa cobertura de estação, use <strong>Importar chuva por satélite (CHIRPS)</strong> (<code>sus_grid_chirps</code>) com <code>resolution = "daily"</code> como exposição complementar — nunca mensal para defasagens semanais.</p></li>
-<li><p><strong>Trazer o território</strong> — use <strong>Calcular indicadores socioeconômicos e de saúde</strong> (<code>sus_socio_compute_indicators</code>) para gerar indicadores como saneamento e renda a partir dos dados já ligados ao território dos municípios em estudo. O Modelo de integração não inclui esse passo; ele é uma extensão.</p></li>
-<li><p><strong>Integrar</strong> — Função <strong>Cruzar dados de saúde e clima</strong> (<code>sus_climate_aggregate</code>). Para dengue, os Parâmetros-chave são <code>climate_var = "gdd_c"</code>, <code>temporal_strategy = "distributed_lag"</code> e <code>lag_days = 84</code> (12 semanas). Para um desfecho agudo, use temperatura com <code>distributed_lag</code> de 0–21 dias. Para chuva acumulada, use <code>moving_window</code> com uma janela de 2–6 semanas e, se necessário, <code>offset_window</code> para deslocar a janela antes da data do caso. O Resultado é uma única série temporal com saúde, clima e território lado a lado, na mesma linha do tempo.</p>
-<p>Atenção à resolução: uma janela de 7 dias requer informação nessa resolução. Dados mensais não permitem reconstruir variações diárias sem hipóteses adicionais. Para uma série semanal, documente a data-âncora e se o histórico contém dias ou semanas.</p></li>
-<li><p><strong>Visualizar</strong> — Função <strong>Visualizar dados de clima e saúde</strong> (<code>sus_climate_plot_aggregate</code>), que produz um Resultado gráfico da série integrada, adequada para uma primeira leitura antes de qualquer modelagem.</p></li>
-</ol>
-<p>O Modelo de catálogo <code>ec-02-dengue-clima</code> retoma esse cruzamento e segue até a curva de risco; a fração atribuível não faz parte deste caso, pelas razões discutidas no Capítulo 8. Neste capítulo, o objetivo é mostrar a etapa intermediária: a construção da série integrada que será usada na modelagem.</p>
-</section>
-</section>
-<section id="cuidado-correlação-não-é-o-mesmo-que-causa" class="level2">
-<h2 class="anchored" data-anchor-id="cuidado-correlação-não-é-o-mesmo-que-causa">Cuidado: correlação não é o mesmo que causa</h2>
-<p>O Resultado que sai de <strong>Cruzar dados de saúde e clima</strong> (<code>sus_climate_aggregate</code>) é uma série integrada — não é ainda um modelo, e não prova causa. Ele deixa saúde, clima e território comparáveis lado a lado; transformar essa comparação em evidência estatística exige modelagem, controle de confundimento e medida de incerteza. Essa é a função da Etapa Análise &amp; Modelagem. Para o gestor público, a fronteira é importante: uma série integrada ajuda a levantar hipótese e comunicar um problema, mas não prova, isoladamente, que uma ação sobre o clima reduzirá o desfecho de saúde.</p>
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Verifique se ficou
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-3" class="callout-3-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p><strong>1. Para alinhar a temperatura de um dia aos óbitos desse mesmo dia, qual estratégia usar?</strong></p>
-<p><code>exact</code> faz esse alinhamento. Isso não exclui efeitos posteriores: a investigação de associações com defasagem exige históricos adicionais e uma janela justificada. Um único dia quente não deve ser chamado automaticamente de onda de calor.</p>
-<p><strong>2. Por que integrar indicadores socioeconômicos?</strong></p>
-<p>Eles ajudam a descrever o território e, conforme o desenho, a investigar confundimento ou diferenças de associação entre populações. O papel de cada indicador deve ser justificado; incluí-lo no modelo não garante eliminação dos vieses.</p>
-<p><strong>3. Qual a diferença entre clima “por estação” e clima “em grade”, e me dê um exemplo de quando cada um seria a escolha certa?</strong></p>
-<p>Clima por estação, importado por <strong>Importar dados das estações do INMET</strong> (<code>sus_climate_inmet</code>), vem de pontos de medição do INMET — indicado quando há estação bem localizada perto da população estudada. Clima em grade, como <strong>Importar clima por satélite (ERA5)</strong> (<code>sus_grid_era5</code>) ou <strong>Importar chuva por satélite (CHIRPS)</strong> (<code>sus_grid_chirps</code>), vem de satélite/reanálise e cobre o território de forma contínua — indicado quando a área é grande, tem municípios sem estação próxima, ou é necessário complementar os dados observados. Produtos de satélite e reanálise não têm os mesmos métodos, limitações ou resoluções.</p>
-</div>
-</div>
-</div>
+<p>Com a série integrada pronta, o próximo Passo é a Etapa <strong>Análise &amp; Modelagem</strong>, no Capítulo 4.</p>
 
 
+</section>
 </section>
 
 </main> <!-- /main -->
@@ -914,13 +899,13 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="./02-etapa-preparacao.html" class="pagination-link" aria-label="Etapa Preparação: dados de saúde prontos antes de tudo">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Etapa Preparação: dados de saúde prontos antes de tudo</span></span>
+      <a href="./02-etapa-preparacao.html" class="pagination-link" aria-label="Etapa Preparação: dados de saúde prontos">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Etapa Preparação: dados de saúde prontos</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./part-3-gestor.html" class="pagination-link" aria-label="Parte III · Vigilância e gestão">
-        <span class="nav-page-text"><span class="chapter-title">Parte III · Vigilância e gestão</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./04-etapa-analise-modelagem.html" class="pagination-link" aria-label="Etapa Análise &amp; Modelagem">
+        <span class="nav-page-text"><span class="chapter-title">Etapa Análise &amp; Modelagem</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
@@ -928,7 +913,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>climasus+ Studio · Guia prático · 1ª edição, 2026</p>
+<p>climasus+ Studio · Guia do usuário · 1ª edição, 2026</p>
 </div>   
     <div class="nav-footer-center">
 <p>Apoio: INCT-CONEXAO</p>

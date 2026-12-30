@@ -6,9 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Guia prático do climasus+ Studio para gestores públicos, acadêmicos e comunidade: do dado à decisão em clima e saúde, com ênfase na Amazônia.">
+<meta name="description" content="Guia do usuário do climasus+ Studio: interface, Funções, Etapas do Pipeline, Modelos prontos e referência de Parâmetros.">
 
-<title>Conhecendo o climasus+ Studio: como a análise se organiza – climasus+ Studio</title>
+<title>Conhecendo o climasus+ Studio – climasus+ Studio</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -74,16 +74,16 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
-<meta name="description" content="Guia prático do climasus+ Studio para gestores públicos, acadêmicos e comunidade: do dado à decisão em clima e saúde, com ênfase na Amazônia.">
+<meta name="description" content="Guia do usuário do climasus+ Studio: interface, Funções, Etapas do Pipeline, Modelos prontos e referência de Parâmetros.">
 <meta name="author" content="Max Anjos · ecossistema climaSUS">
-<meta name="keywords" content="climasus, clima, saúde, Amazônia, DATASUS, SUS, Fiocruz, INCT-CONEXAO, análise espacial, epidemiologia">
-<meta property="og:title" content="Conhecendo o climasus+ Studio: como a análise se organiza – climasus+ Studio">
-<meta property="og:description" content="Guia prático do climasus+ Studio para gestores públicos, acadêmicos e comunidade: do dado à decisão em clima e saúde, com ênfase na Amazônia.">
+<meta name="keywords" content="climasus, Studio, saúde, clima, ambiente, território, DATASUS, SUS, Fiocruz, INCT-CONEXAO, Pipeline, Funções">
+<meta property="og:title" content="Conhecendo o climasus+ Studio – climasus+ Studio">
+<meta property="og:description" content="Guia do usuário do climasus+ Studio: interface, Funções, Etapas do Pipeline, Modelos prontos e referência de Parâmetros.">
 <meta property="og:type" content="book">
 <meta property="og:image" content="images/brand/capa-guia.jpg">
 <meta property="og:image:width" content="1600">
 <meta property="og:image:height" content="2400">
-<meta property="og:image:alt" content="Capa do guia prático do climasus+ Studio, com o título Do dado à decisão em saúde e fotografia de crianças tembés na Amazônia.">
+<meta property="og:image:alt" content="Capa do guia do usuário do climasus+ Studio, com fotografia de crianças tembés na Amazônia.">
 <meta name="theme-color" content="#0B2420">
 
 <link rel="preload" href="theme/fonts/petrona-var.woff2" as="font" type="font/woff2" crossorigin="">
@@ -105,7 +105,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./01-conhecendo-o-studio.html"><span class="chapter-title">Conhecendo o climasus+ Studio: como a análise se organiza</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./01-conhecendo-o-studio.html"><span class="chapter-title">Conhecendo o climasus+ Studio</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Procurar" onclick="window.quartoOpenSearch();">
@@ -165,92 +165,62 @@ ul.task-list li input[type="checkbox"] {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./part-1-fundamentos.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte I · Fundamentos</span></a>
+  <a href="./part-1-fundamentos.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte I · Conhecendo o Studio</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./01-conhecendo-o-studio.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Conhecendo o climasus+ Studio: como a análise se organiza</span></a>
+  <a href="./01-conhecendo-o-studio.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Conhecendo o climasus+ Studio</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./part-2-pipeline.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte II · Etapas do Pipeline</span></a>
+  <a href="./part-2-pipeline.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte II · As Etapas do Pipeline</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./02-etapa-preparacao.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Etapa Preparação: dados de saúde prontos antes de tudo</span></a>
+  <a href="./02-etapa-preparacao.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Etapa Preparação: dados de saúde prontos</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./03-etapa-integracao.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Etapa Integração: clima, saúde e território na mesma análise</span></a>
+  <a href="./03-etapa-integracao.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Etapa Integração: saúde, clima e território</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./part-3-gestor.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte III · Vigilância e gestão</span></a>
+  <a href="./04-etapa-analise-modelagem.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Etapa Análise &amp; Modelagem</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./04-modelos-vigilancia.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Vigilância e gestão: monte um Pipeline com os Modelos prontos</span></a>
+  <a href="./part-3-modelos.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte III · Modelos prontos</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./05-da-evidencia-a-acao.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Da evidência à ação: usar resultados com responsabilidade</span></a>
+  <a href="./05-modelos-prontos.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Centro de Pipelines: Modelos prontos</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./part-4-pesquisador.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte IV · Pesquisa avançada</span></a>
+  <a href="./06-modelos-estudo-de-caso.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Modelos de estudo de caso</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./06-etapa-analise-modelagem.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Etapa Análise &amp; Modelagem: do padrão observado à evidência estatística</span></a>
+  <a href="./07-glossario.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Glossário do climasus+ Studio</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./part-5-casos.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Parte V · Estudos de caso</span></a>
+  <a href="./08-parametros.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Referência de Parâmetros</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./07-caso-respiratorio-pediatrico.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Estudo de caso: mortalidade respiratória pediátrica e temperatura</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./08-caso-dengue-clima.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Estudo de caso: dengue e graus-dia</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./09-caso-cardio-idosos-calor.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Estudo de caso: mortalidade cardiovascular em idosos e ondas de calor</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./10-caso-hospitalizacoes-frio.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Estudo de caso: hospitalizações respiratórias e frio</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./11-glossario.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Glossário do climasus+ Studio</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./12-parametros-avancados.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Referência rápida de Parâmetros</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./13-referencias.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Referências</span></a>
+  <a href="./09-referencias.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Referências</span></a>
   </div>
 </li>
     </ul>
@@ -265,13 +235,16 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Índice</h2>
    
   <ul>
-  <li><a href="#o-problema-que-o-studio-resolve" id="toc-o-problema-que-o-studio-resolve" class="nav-link active" data-scroll-target="#o-problema-que-o-studio-resolve">O problema que o Studio resolve</a></li>
-  <li><a href="#o-modelo-mental-função-passo-nó-pipeline" id="toc-o-modelo-mental-função-passo-nó-pipeline" class="nav-link" data-scroll-target="#o-modelo-mental-função-passo-nó-pipeline">O modelo mental: Função → Passo → Nó → Pipeline</a></li>
+  <li><a href="#a-tela-do-studio" id="toc-a-tela-do-studio" class="nav-link active" data-scroll-target="#a-tela-do-studio">A tela do Studio</a></li>
+  <li><a href="#função-passo-nó-e-pipeline" id="toc-função-passo-nó-e-pipeline" class="nav-link" data-scroll-target="#função-passo-nó-e-pipeline">Função, Passo, Nó e Pipeline</a></li>
   <li><a href="#a-biblioteca-e-as-etapas" id="toc-a-biblioteca-e-as-etapas" class="nav-link" data-scroll-target="#a-biblioteca-e-as-etapas">A Biblioteca e as Etapas</a></li>
-  <li><a href="#a-barra-superior-executar-arquivar-e-pedir-ajuda" id="toc-a-barra-superior-executar-arquivar-e-pedir-ajuda" class="nav-link" data-scroll-target="#a-barra-superior-executar-arquivar-e-pedir-ajuda">A barra superior: executar, arquivar e pedir ajuda</a></li>
-  <li><a href="#resultado-e-artefato-o-que-sai-de-um-passo" id="toc-resultado-e-artefato-o-que-sai-de-um-passo" class="nav-link" data-scroll-target="#resultado-e-artefato-o-que-sai-de-um-passo">Resultado e Artefato: o que sai de um Passo</a></li>
-  <li><a href="#modelo-e-tutorial-dois-jeitos-de-começar" id="toc-modelo-e-tutorial-dois-jeitos-de-começar" class="nav-link" data-scroll-target="#modelo-e-tutorial-dois-jeitos-de-começar">Modelo e Tutorial: dois jeitos de começar</a></li>
-  <li><a href="#o-motor-por-baixo-e-por-que-você-não-precisa-saber" id="toc-o-motor-por-baixo-e-por-que-você-não-precisa-saber" class="nav-link" data-scroll-target="#o-motor-por-baixo-e-por-que-você-não-precisa-saber">O Motor por baixo (e por que você não precisa saber)</a></li>
+  <li><a href="#a-barra-superior" id="toc-a-barra-superior" class="nav-link" data-scroll-target="#a-barra-superior">A barra superior</a></li>
+  <li><a href="#como-montar-o-primeiro-pipeline" id="toc-como-montar-o-primeiro-pipeline" class="nav-link" data-scroll-target="#como-montar-o-primeiro-pipeline">Como montar o primeiro Pipeline</a></li>
+  <li><a href="#parâmetros-no-inspetor" id="toc-parâmetros-no-inspetor" class="nav-link" data-scroll-target="#parâmetros-no-inspetor">Parâmetros no Inspetor</a></li>
+  <li><a href="#executar-e-ler-os-resultados" id="toc-executar-e-ler-os-resultados" class="nav-link" data-scroll-target="#executar-e-ler-os-resultados">Executar e ler os Resultados</a></li>
+  <li><a href="#modelo-e-tutorial" id="toc-modelo-e-tutorial" class="nav-link" data-scroll-target="#modelo-e-tutorial">Modelo e Tutorial</a></li>
+  <li><a href="#salvar-abrir-e-compartilhar" id="toc-salvar-abrir-e-compartilhar" class="nav-link" data-scroll-target="#salvar-abrir-e-compartilhar">Salvar, abrir e compartilhar</a></li>
+  <li><a href="#o-motor" id="toc-o-motor" class="nav-link" data-scroll-target="#o-motor">O Motor</a></li>
   </ul>
 <div class="toc-actions"><ul><li><a href="https://github.com/ByMaxAnjos/climasus-plus/issues/new" class="toc-action"><i class="bi bi-github"></i>Criar uma issue</a></li></ul></div></nav>
     </div>
@@ -281,8 +254,8 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-title">Conhecendo o climasus+ Studio: como a análise se organiza</span></h1>
-<p class="subtitle lead">Capítulo 01 · Fundamentos</p>
+<h1 class="title"><span class="chapter-title">Conhecendo o climasus+ Studio</span></h1>
+<p class="subtitle lead">Capítulo 01 · Conhecendo o Studio</p>
 </div>
 
 
@@ -299,117 +272,97 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="o-problema-que-o-studio-resolve" class="level2">
-<h2 class="anchored" data-anchor-id="o-problema-que-o-studio-resolve">O problema que o Studio resolve</h2>
-<p>Para agir sobre clima e saúde, não basta descrever calor, chuva ou fumaça de um lado e atendimentos de saúde do outro. É preciso analisar as duas séries em conjunto, com método documentado e possibilidade de repetição. É nessa passagem — da observação separada para a análise integrada — que muitas equipes encontram dificuldade. Este guia toma a Amazônia como ponto de partida, mas o método vale para todo o Brasil.</p>
-<p>Hoje, analisar essas séries em conjunto quase sempre depende de alguém que saiba programar. Um gestor de saúde tem uma pergunta — “os atendimentos respiratórios sobem depois de queimadas na nossa região?” — e precisa esperar um analista ou pesquisador montar uma análise. Se a pergunta muda — outro município, outro recorte de idade, outro período — parte do trabalho precisa ser refeita. Quando o método fica concentrado em uma pessoa, a equipe também perde capacidade de continuidade.</p>
-<p>O climasus+ Studio foi criado para reduzir essa dependência. O objetivo principal é permitir que uma equipe consiga <strong>montar e executar análises de clima e saúde sem precisar começar pelo código</strong>. Isso importa de formas diferentes para quem vai ler este guia:</p>
+<p>O <strong>climasus+ Studio</strong> é um aplicativo desktop para montar e executar análises de saúde, clima e território sem programar. A interface reúne dados do DATASUS, séries climáticas, produtos ambientais e Funções de modelagem em um Pipeline visual. Este capítulo apresenta a tela, os conceitos básicos e o caminho para criar o primeiro Pipeline.</p>
+<section id="a-tela-do-studio" class="level2">
+<h2 class="anchored" data-anchor-id="a-tela-do-studio">A tela do Studio</h2>
+<p>A janela principal tem cinco áreas fixas:</p>
 <ul>
-<li>Para o <strong>gestor público</strong>, significa autonomia — poder investigar uma pergunta própria sem abrir um chamado para “o time de dados” e esperar semanas.</li>
-<li>Para o <strong>acadêmico</strong>, favorece reprodutibilidade e rastreabilidade — outra pessoa pode abrir o mesmo Pipeline depois e ver quais Passos, com quais Parâmetros, geraram aquele número.</li>
-<li>Para a <strong>comunidade em geral</strong>, significa poder entender — e até questionar — o que se diz sobre o próprio território, porque o caminho até o Resultado fica documentado.</li>
+<li><strong>Barra superior</strong> — status do Motor, botões de execução, Centro de Pipelines, arquivo, idioma e tema.</li>
+<li><strong>Biblioteca</strong> — à esquerda, lista as Funções agrupadas por Etapa e permite buscar pelo nome.</li>
+<li><strong>Pipeline</strong> — no centro, é o grafo onde os Passos aparecem como Nós conectados.</li>
+<li><strong>Inspetor</strong> — à direita, mostra a descrição da Função e edita os Parâmetros do Passo selecionado.</li>
+<li><strong>Código / Resultados</strong> — abaixo do Pipeline, mostra o código equivalente do Pipeline ou o Resultado do Passo selecionado.</li>
 </ul>
-<p>Para cumprir esse objetivo, o Studio organiza o trabalho em quatro conceitos: Função, Passo, Nó e Pipeline. Eles aparecem na interface e serão usados em todo o guia.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="images/screenshots/studio-visao-geral.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Visão geral do climasus+ Studio: barra superior com Executar, Modelos, Arquivo e os logotipos das instituições; Biblioteca à esquerda, Pipeline no centro, Inspetor à direita e painel de Código/Resultados abaixo."><img src="images/screenshots/studio-visao-geral.png" class="img-fluid figure-img" alt="Captura da interface do climasus+ Studio mostrando Biblioteca, Pipeline, Inspetor e painel de Código/Resultados."></a></p>
-<figcaption>Visão geral do climasus+ Studio: barra superior com Executar, Modelos, Arquivo e os logotipos das instituições; Biblioteca à esquerda, Pipeline no centro, Inspetor à direita e painel de Código/Resultados abaixo.</figcaption>
+<p><a href="images/screenshots/studio-visao-geral.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Visão geral do climasus+ Studio: barra superior, Biblioteca à esquerda, Pipeline no centro, Inspetor à direita e painel de Código/Resultados abaixo."><img src="images/screenshots/studio-visao-geral.png" class="img-fluid figure-img" alt="Captura da interface do climasus+ Studio com o Pipeline de exemplo executado, a Biblioteca de Funções à esquerda, o Inspetor à direita e a tabela de Resultados abaixo."></a></p>
+<figcaption>Visão geral do climasus+ Studio: barra superior, Biblioteca à esquerda, Pipeline no centro, Inspetor à direita e painel de Código/Resultados abaixo.</figcaption>
 </figure>
 </div>
 </section>
-<section id="o-modelo-mental-função-passo-nó-pipeline" class="level2">
-<h2 class="anchored" data-anchor-id="o-modelo-mental-função-passo-nó-pipeline">O modelo mental: Função → Passo → Nó → Pipeline</h2>
-<p>Quatro palavras sustentam a estrutura do Studio. Elas aparecem sempre na mesma ordem; entender essa sequência facilita a leitura da interface.</p>
-<p>Uma Função é uma operação disponível no catálogo. Ela descreve o que pode ser feito, mas ainda não está aplicada a nenhum dado específico.</p>
+<section id="função-passo-nó-e-pipeline" class="level2">
+<h2 class="anchored" data-anchor-id="função-passo-nó-e-pipeline">Função, Passo, Nó e Pipeline</h2>
+<p>Quatro palavras organizam todo o trabalho no Studio:</p>
 <dl>
 <dt><strong>Função</strong></dt>
 <dd>
-É uma operação definida do catálogo — por exemplo, “importar dados de saúde do DATASUS” ou “filtrar por grupo de doença”. Existe apenas uma definição de cada Função, disponível na Biblioteca. É o <em>tipo</em> da operação, não o seu uso concreto.
+É uma operação do catálogo, disponível na Biblioteca. Existe uma definição por Função — por exemplo, <em>Importar dados do DATASUS</em> ou <em>Cruzar dados de saúde e clima</em>. Função é o <em>tipo</em> da operação.
 </dd>
-</dl>
-<p>Quando uma Função entra no Pipeline, ela passa a ter escolhas próprias: período, estado, grupo de doença, escala temporal e outros Parâmetros. Nesse momento, a Função vira um Passo.</p>
-<dl>
 <dt><strong>Passo</strong></dt>
 <dd>
-É a Função em uso, com seus Parâmetros preenchidos para o seu caso. Quando você pega uma Função da Biblioteca e decide, por exemplo, qual estado e qual período de dados importar, ela se torna um Passo — uma <em>instância</em> concreta daquela Função dentro do seu trabalho.
+É uma Função colocada no Pipeline com os seus Parâmetros preenchidos. A mesma Função pode gerar vários Passos diferentes. Passo é a <em>instância</em>.
 </dd>
-</dl>
-<p>Cada Passo precisa aparecer em algum lugar na tela para que você possa vê-lo, movê-lo e ligá-lo a outros. No Studio, essa aparência tem nome.</p>
-<dl>
 <dt><strong>Nó</strong></dt>
 <dd>
-É a representação visual de um Passo na tela, dentro do grafo onde você monta sua análise. Cada Passo aparece como um Nó. Quando este guia fala de “olhar para o Nó”, está falando do desenho na tela; quando fala de “o Passo”, está falando do trabalho que aquele desenho representa.
+É a representação visual de um Passo no grafo. Cada Passo aparece como um Nó, com o nome da Função, o resumo dos Parâmetros e o estado da execução.
 </dd>
-</dl>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/screenshots/studio-no-pipeline.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Nó selecionado no Pipeline: a barra acima do cartão traz Executar até aqui, Nota, Duplicar e Remover passo; o cartão mostra a Função em uso, os Parâmetros principais, os controles de exportação e o Resultado resumido quando ele já existe."><img src="images/screenshots/studio-no-pipeline.png" class="img-fluid figure-img" alt="Captura do painel Pipeline com três nós conectados. O nó central está selecionado e o último nó mostra uma prévia de tabela como resultado."></a></p>
-<figcaption>Nó selecionado no Pipeline: a barra acima do cartão traz <strong>Executar até aqui</strong>, Nota, Duplicar e Remover passo; o cartão mostra a Função em uso, os Parâmetros principais, os controles de exportação e o Resultado resumido quando ele já existe.</figcaption>
-</figure>
-</div>
-<p>Uma análise raramente termina em um único Passo. O resultado depende da sequência: importar, limpar, filtrar, agregar, integrar e modelar.</p>
-<dl>
 <dt><strong>Pipeline</strong></dt>
 <dd>
-É a sequência ordenada de Passos que você monta e executa. Alguns Passos preparam o terreno para os seguintes (não dá para filtrar dados antes de importá-los), e é essa cadeia, do início ao fim, que o Studio chama de Pipeline.
+É a sequência ordenada de Passos que você monta e executa. É o Pipeline que o Studio salva como Projeto (<code>.climasus.json</code>).
 </dd>
 </dl>
-<p><a href="images/node-anatomy.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-3"><img src="images/node-anatomy.svg" class="img-fluid" alt="Diagrama em três colunas: à esquerda, a Biblioteca de Funções com a opção Filtrar por CID-10 destacada; ao centro, o cartão do Nó com título, Etapa, Parâmetros, botão Executar Passo e prévia de Resultado; à direita, cinco chamadas numeradas explicam Etapa, Função em uso, Parâmetros, Execução e Resultado. Abaixo, o vocabulário Função, Passo, Nó e Pipeline."></a></p>
-<p>Em resumo: você escolhe uma <strong>Função</strong> na Biblioteca, preenche seus Parâmetros e cria um <strong>Passo</strong>; esse Passo aparece na tela como um <strong>Nó</strong>; a sequência de Nós ligados forma o <strong>Pipeline</strong>.</p>
-<div class="callout callout-style-default callout-important callout-titled" title="Importante">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
+<p>Em resumo: você escolhe uma <strong>Função</strong> na Biblioteca, ela vira um <strong>Passo</strong> ao entrar no Pipeline, aparece como um <strong>Nó</strong> na tela e a sequência de Nós forma o <strong>Pipeline</strong>.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/screenshots/studio-no-pipeline.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Nó selecionado no Pipeline: a barra acima do cartão reúne mover, Nota, Duplicar e Remover passo; o cartão mostra o nome da Função, os Parâmetros principais e o Resultado resumido."><img src="images/screenshots/studio-no-pipeline.png" class="img-fluid figure-img" alt="Captura do painel Pipeline com três nós conectados; o nó central está selecionado e mostra a barra de ações acima do cartão."></a></p>
+<figcaption>Nó selecionado no Pipeline: a barra acima do cartão reúne mover, Nota, Duplicar e Remover passo; o cartão mostra o nome da Função, os Parâmetros principais e o Resultado resumido.</figcaption>
+</figure>
 </div>
-<div class="callout-title-container flex-fill">
-Importante
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>Função e Passo não são equivalentes. Função é a definição disponível na Biblioteca. Passo é o uso dessa Função em um Pipeline, com Parâmetros preenchidos. A mesma Função pode gerar vários Passos diferentes.</p>
-</div>
-</div>
-<div class="callout callout-style-default callout-tip callout-titled" title="Reprodutibilidade desde o primeiro Passo">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Reprodutibilidade desde o primeiro Passo
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>Todo Pipeline pode ser salvo como um projeto <code>.climasus.json</code> (<strong>Arquivo → Salvar projeto</strong>) e reaberto por outra pessoa (<strong>Arquivo → Abrir projeto</strong>). O arquivo guarda Passos, ordem e Parâmetros — não os dados nem os Resultados. A biblioteca de Pipelines deste guia está em <a href="pipeline/README.md"><code>pipeline/</code></a> e é apresentada no <a href="./12-parametros-avancados.html#biblioteca-de-pipelines">Capítulo 12</a>.</p>
-</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/screenshots/studio-biblioteca-etapas.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Biblioteca de Funções organizada nas três Etapas."><img src="images/screenshots/studio-biblioteca-etapas.png" class="img-fluid figure-img" alt="Captura da Biblioteca do climasus+ Studio com as abas Preparação, Integração e Análise &amp; Modelagem, campo de busca e lista de Funções."></a></p>
+<figcaption>Biblioteca de Funções organizada nas três Etapas.</figcaption>
+</figure>
 </div>
 </section>
 <section id="a-biblioteca-e-as-etapas" class="level2">
 <h2 class="anchored" data-anchor-id="a-biblioteca-e-as-etapas">A Biblioteca e as Etapas</h2>
-<p>O catálogo do Studio tem <strong>80 ações</strong>. Para facilitar a escolha, elas são agrupadas em três <strong>Etapas</strong>, que correspondem às fases do trabalho analítico:</p>
-<ul>
-<li><strong>Preparação</strong> (15 Funções) — organiza os dados de saúde brutos: importar, corrigir, filtrar, agregar.</li>
-<li><strong>Integração</strong> (33 Funções) — cruza esses dados de saúde já preparados com clima, ambiente e território.</li>
-<li><strong>Análise &amp; Modelagem</strong> (32 Funções) — transforma tudo isso em evidência estatística: qual associação é estimada, com que incerteza e sob quais pressupostos?</li>
-</ul>
-<p>Essa divisão segue a ordem de trabalho. Primeiro os dados de saúde precisam ser preparados; depois podem ser integrados a clima, ambiente e território; só então faz sentido aplicar modelos estatísticos. Cada Etapa tem uma cor na Biblioteca, o que ajuda a reconhecer a função de cada Nó em um Pipeline montado.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/screenshots/studio-biblioteca-etapas.png" class="lightbox" data-gallery="quarto-lightbox-gallery-4" title="Biblioteca de ações organizada por etapas."><img src="images/screenshots/studio-biblioteca-etapas.png" class="img-fluid figure-img" alt="Captura da Biblioteca do climasus+ Studio mostrando as etapas, a busca e a lista de ações."></a></p>
-<figcaption>Biblioteca de ações organizada por etapas.</figcaption>
-</figure>
-</div>
-<p>Os Capítulos 2 e 3 apresentam as Funções de Preparação e de Integração. Por enquanto, guarde a regra geral: a Biblioteca organiza as Funções por Etapa, e essa organização orienta a ordem do Pipeline.</p>
-<p>Quando uma Função entra no Pipeline, o lugar principal de ajuste passa a ser o Inspetor. Ele mostra a descrição da Função selecionada, separa Parâmetros obrigatórios e avançados, e indica quais entradas vêm automaticamente do Passo anterior. Essa separação reduz a chance de editar o que não precisa ser editado.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="images/screenshots/studio-inspetor-parametros.png" class="lightbox" data-gallery="quarto-lightbox-gallery-5" title="Inspetor de Parâmetros: área usada para revisar a Função selecionada, preencher entradas obrigatórias e abrir opções avançadas quando necessário."><img src="images/screenshots/studio-inspetor-parametros.png" class="img-fluid figure-img" alt="Captura do Inspetor do climasus+ Studio mostrando a Função Filtrar por CID-10 ou grupo de doença, seus Parâmetros e uma seção de opções avançadas."></a></p>
-<figcaption>Inspetor de Parâmetros: área usada para revisar a Função selecionada, preencher entradas obrigatórias e abrir opções avançadas quando necessário.</figcaption>
-</figure>
-</div>
+<p>A Biblioteca reúne <strong>87 Funções</strong>, divididas em três Etapas:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 40%">
+<col style="width: 30%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Etapa</th>
+<th style="text-align: right;">Funções</th>
+<th>O que agrupa</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Preparação</strong></td>
+<td style="text-align: right;">20</td>
+<td>Importar, corrigir, padronizar, filtrar, agregar e visualizar dados de saúde.</td>
+</tr>
+<tr class="even">
+<td><strong>Integração</strong></td>
+<td style="text-align: right;">35</td>
+<td>Clima por estação ou grade, ambiente, Censo, território e cruzamento entre saúde e clima.</td>
+</tr>
+<tr class="odd">
+<td><strong>Análise &amp; Modelagem</strong></td>
+<td style="text-align: right;">32</td>
+<td>DLNM, desenhos quase-experimentais, modelos espaciais, espaço-tempo, aprendizado de máquina e síntese.</td>
+</tr>
+</tbody>
+</table>
+<p>Cada aba da Biblioteca mostra a contagem de Funções daquela Etapa. O campo <strong>Buscar função…</strong> filtra pelo nome amigável, pelo identificador técnico (<code>sus_*</code>) ou pela descrição. Para adicionar uma Função ao Pipeline, clique no botão <strong>＋</strong> ao lado dela, dê um duplo clique ou arraste a Função até o grafo.</p>
 </section>
-<section id="a-barra-superior-executar-arquivar-e-pedir-ajuda" class="level2">
-<h2 class="anchored" data-anchor-id="a-barra-superior-executar-arquivar-e-pedir-ajuda">A barra superior: executar, arquivar e pedir ajuda</h2>
-<p>Todos os controles gerais do Studio ficam na barra superior. O <strong>logotipo do climaSUS</strong> e o nome <strong>+ Studio</strong> ficam à esquerda; os logotipos das instituições responsáveis (INCT-CONEXAO, Fiocruz Rondônia e UFJF) ficam no canto direito, em janelas largas.</p>
+<section id="a-barra-superior" class="level2">
+<h2 class="anchored" data-anchor-id="a-barra-superior">A barra superior</h2>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 50%">
@@ -423,130 +376,158 @@ Reprodutibilidade desde o primeiro Passo
 </thead>
 <tbody>
 <tr class="odd">
-<td><strong>Executar tudo</strong></td>
-<td>Roda o Pipeline inteiro, do primeiro ao último Passo. Ao passar o mouse sobre o botão, todos os Nós que vão rodar ficam destacados.</td>
+<td><strong>Motor</strong></td>
+<td>Indicador de status: <code>Pronto</code>, <code>Executando</code> ou <code>Offline</code>.</td>
 </tr>
 <tr class="even">
+<td><strong>▶ Executar tudo</strong></td>
+<td>Executa o Pipeline inteiro. Passos que já têm Resultado e não mudaram não rodam de novo. Ao passar o mouse, os Nós que vão executar ficam destacados.</td>
+</tr>
+<tr class="odd">
 <td><strong>Parar</strong></td>
-<td>Interrompe uma execução em andamento.</td>
-</tr>
-<tr class="odd">
-<td><strong>Modelos</strong></td>
-<td>Abre a lista de Pipelines prontos. O Tutorial <strong>Mortalidade Respiratória — SP 2014-2019</strong> aparece com o selo <strong>Guiado</strong>: funciona sem internet e explica cada Passo na tela.</td>
+<td>Interrompe a execução em andamento.</td>
 </tr>
 <tr class="even">
-<td><strong>Pipelines</strong></td>
-<td>Abre o Centro de Pipelines, que lista os Modelos disponíveis por categoria.</td>
+<td><strong>Modelos</strong></td>
+<td>Abre o Tutorial guiado. Quando há mais de um, mostra um menu para escolher.</td>
 </tr>
 <tr class="odd">
+<td><strong>Pipelines</strong></td>
+<td>Abre o <strong>Centro de Pipelines</strong>, com todos os Modelos prontos.</td>
+</tr>
+<tr class="even">
 <td><strong>Limpar</strong></td>
 <td>Remove todos os Passos do Pipeline atual.</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><strong>Desfazer / Refazer</strong></td>
 <td>Volta ou repete a última alteração no Pipeline.</td>
 </tr>
-<tr class="odd">
-<td><strong>Arquivo</strong></td>
-<td>Reúne <strong>Salvar projeto</strong>, <strong>Abrir projeto</strong>, <strong>Importar dados</strong> (um arquivo seu, em vez de dados do DATASUS) e <strong>Importar pasta de dados</strong> (todos os arquivos de uma pasta, por exemplo vários <code>.dbf</code> baixados do DATASUS, juntados em uma tabela; o tipo dos arquivos é detectado automaticamente).</td>
-</tr>
 <tr class="even">
+<td><strong>Arquivo</strong></td>
+<td>Reúne <strong>Salvar projeto</strong>, <strong>Abrir projeto</strong>, <strong>Importar dados</strong> e <strong>Importar pasta de dados</strong>.</td>
+</tr>
+<tr class="odd">
 <td><strong>PT / EN / ES</strong></td>
 <td>Troca o idioma da interface.</td>
 </tr>
-<tr class="odd">
-<td><strong>☀ / ☾</strong></td>
-<td>Alterna entre o tema claro e o escuro.</td>
-</tr>
 <tr class="even">
+<td><strong>☀ / ☾</strong></td>
+<td>Alterna entre tema claro e escuro.</td>
+</tr>
+<tr class="odd">
 <td><strong>ⓘ</strong></td>
 <td>Abre a janela <strong>Sobre</strong>, com a equipe e as instituições do projeto.</td>
 </tr>
 </tbody>
 </table>
-<p>Cada Nó tem ainda o seu próprio botão <strong>Executar até aqui</strong>, que aparece ao selecionar o cartão. Ele roda <strong>aquele Passo</strong> e apenas os Passos anteriores que ainda não têm Resultado; os Passos seguintes não rodam. Se os anteriores já foram executados, só o Passo escolhido roda de novo. Use <strong>Executar tudo</strong> na barra superior para rodar o Pipeline inteiro e <strong>Executar até aqui</strong> para testar um Passo isolado, sem esperar o resto do Pipeline. Na dúvida, passe o mouse sobre o botão antes de clicar: os Nós que vão rodar ficam destacados e os demais ficam apagados.</p>
+<p>Cada Nó também tem o botão <strong>Executar este passo</strong>, exibido no cartão quando aquele Passo ainda não foi executado. Ele roda apenas aquele Passo; um Passo anterior só roda junto se o Passo atual precisar do Resultado dele e ele ainda não estiver disponível.</p>
 </section>
-<section id="resultado-e-artefato-o-que-sai-de-um-passo" class="level2">
-<h2 class="anchored" data-anchor-id="resultado-e-artefato-o-que-sai-de-um-passo">Resultado e Artefato: o que sai de um Passo</h2>
-<p>Quando você executa um Passo, algo aparece na tela — pode ser uma tabela, um gráfico, um mapa ou um texto. Essa aparição visível tem nome próprio no Studio.</p>
-<dl>
-<dt><strong>Resultado</strong></dt>
-<dd>
-É o que aparece no Nó e no painel de resultados depois que um Passo é executado. Todo Resultado tem um tipo — tabela, gráfico, mapa ou texto — e é ele que você primeiro consulta para saber “o que esse Passo produziu”.
-</dd>
-</dl>
-<p>Um Resultado visto na tela ainda precisa de um arquivo para ser usado fora do Studio. Para levar um gráfico para uma apresentação ou uma tabela para uma planilha, você usa o Artefato correspondente.</p>
-<dl>
-<dt><strong>Artefato</strong></dt>
-<dd>
-É o arquivo gerado a partir de um Resultado — por exemplo, uma imagem PNG, um desenho vetorial SVG, uma página HTML interativa ou uma tabela em CSV/XLSX para baixar. Um único Resultado do tipo gráfico, por exemplo, pode gerar mais de um Artefato ao mesmo tempo (a imagem estática e a versão interativa).
-</dd>
-</dl>
-<p>A diferença é direta: Resultado é o que você interpreta dentro do Studio; Artefato é o arquivo que você leva para fora dele.</p>
+<section id="como-montar-o-primeiro-pipeline" class="level2">
+<h2 class="anchored" data-anchor-id="como-montar-o-primeiro-pipeline">Como montar o primeiro Pipeline</h2>
+<ol type="1">
+<li><strong>Comece pela preparação padrão</strong> — com o Pipeline vazio, o painel central oferece <strong>＋ Adicionar estas 7 etapas</strong>, que monta a sequência padrão do DATASUS: importar, corrigir acentuação, padronizar, filtrar CID-10, criar variáveis, filtrar demografia e agregar. Para dados do SINAN, use o atalho <strong>Dados do SINAN? Use sem o filtro CID</strong>.</li>
+<li><strong>Ou monte do zero</strong> — procure uma Função na Biblioteca, clique em <strong>＋</strong> ou arraste-a para o grafo. Use <strong>＋ Adicionar passo</strong> na parte inferior do Pipeline para inserir uma Função no fim; para inserir entre dois Nós, use o botão <strong>＋</strong> na conexão.</li>
+<li><strong>Selecione o Nó</strong> — o Inspetor à direita mostra a descrição da Função e os Parâmetros daquele Passo.</li>
+<li><strong>Preencha os Parâmetros obrigatórios</strong> — os campos marcados com <code>*</code> precisam ser preenchidos. Eles também aparecem no próprio cartão do Nó enquanto estão vazios ou quando o Nó está selecionado.</li>
+<li><strong>Completou os dados de entrada</strong> — o primeiro Parâmetro de dados de um Passo encadeado vem do Passo anterior por padrão. Para usar o Resultado de outro Passo ou um arquivo próprio, escolha a origem no seletor ou use os botões de pasta/arquivo.</li>
+<li><strong>Revise a ordem</strong> — use as setas no cartão ou arraste o Nó para reordenar. A conexão entre Nós indica o encadeamento dos dados.</li>
+<li><strong>Execute</strong> — use <strong>▶ Executar tudo</strong> para rodar o Pipeline completo ou <strong>Executar este passo</strong> para testar um Passo isolado.</li>
+</ol>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="images/screenshots/studio-resultado.png" class="lightbox" data-gallery="quarto-lightbox-gallery-6" title="Painel de Resultados: prévia tabular produzida por um Passo executado, com dimensões do objeto, tempo de execução e botões de exportação."><img src="images/screenshots/studio-resultado.png" class="img-fluid figure-img" alt="Captura do painel Resultados do climasus+ Studio mostrando uma tabela agregada, dimensões do resultado, tempo de execução e botões CSV, XLSX, Parquet e Console."></a></p>
-<figcaption>Painel de Resultados: prévia tabular produzida por um Passo executado, com dimensões do objeto, tempo de execução e botões de exportação.</figcaption>
+<p><a href="images/screenshots/studio-inspetor-parametros.png" class="lightbox" data-gallery="quarto-lightbox-gallery-4" title="Inspetor de Parâmetros: descrição da Função, Parâmetros obrigatórios, seção Avançado e Opções técnicas."><img src="images/screenshots/studio-inspetor-parametros.png" class="img-fluid figure-img" alt="Captura do Inspetor do climasus+ Studio mostrando a Função Filtrar por CID-10 ou grupo de doença, seus Parâmetros obrigatórios e as seções Avançado e Opções técnicas."></a></p>
+<figcaption>Inspetor de Parâmetros: descrição da Função, Parâmetros obrigatórios, seção Avançado e Opções técnicas.</figcaption>
 </figure>
 </div>
 </section>
-<section id="modelo-e-tutorial-dois-jeitos-de-começar" class="level2">
-<h2 class="anchored" data-anchor-id="modelo-e-tutorial-dois-jeitos-de-começar">Modelo e Tutorial: dois jeitos de começar</h2>
-<p>Ninguém precisa montar um Pipeline sempre do zero. O Studio oferece dois caminhos bem diferentes para começar mais rápido, e é importante não confundi-los.</p>
+<section id="parâmetros-no-inspetor" class="level2">
+<h2 class="anchored" data-anchor-id="parâmetros-no-inspetor">Parâmetros no Inspetor</h2>
+<p>O Inspetor separa os Parâmetros em três blocos:</p>
+<ul>
+<li><strong>Parâmetros</strong> — os campos principais da Função. O asterisco <code>*</code> indica obrigatório. Quando um campo depende de outro, a própria interface mostra a condição (por exemplo, “obrigatório quando o grupo de doenças estiver vazio”).</li>
+<li><strong>Avançado</strong> — opções menos comuns. Ajuste apenas quando precisar mudar o comportamento padrão.</li>
+<li><strong>Opções técnicas</strong> — parâmetros usados em casos específicos, como idioma de saída ou detalhes de execução. Ficam recolhidos por padrão.</li>
+</ul>
+<p>Cada Parâmetro tem um botão <strong>?</strong> com a explicação da Função. Em Funções encadeadas, o primeiro campo de dados oferece <strong>↳ Automático (passo anterior)</strong>; ao escolher outro Passo, o campo passa a mostrar <strong>↳ Resultado do passo: N. Nome</strong>. Campos de caminho de arquivo e pasta têm botões ao lado para abrir o seletor do sistema.</p>
+<p>Alguns Parâmetros aceitam vários valores no mesmo campo: separe por vírgula ou informe os limites de uma faixa, conforme a indicação abaixo do campo. A interface valida o preenchimento antes de executar e aponta o Passo e o Parâmetro que precisam de correção.</p>
+</section>
+<section id="executar-e-ler-os-resultados" class="level2">
+<h2 class="anchored" data-anchor-id="executar-e-ler-os-resultados">Executar e ler os Resultados</h2>
+<p>Quando o Pipeline executa, cada Nó mostra o estado: <strong>Na fila</strong>, <strong>Executando</strong>, <strong>✓</strong> para concluído, <strong>✕</strong> para erro e <strong>Desatualizado</strong> quando o Resultado foi gerado antes de uma alteração no Pipeline.</p>
+<p>O painel inferior tem duas abas:</p>
+<ul>
+<li><strong>Código</strong> — mostra o código equivalente ao Pipeline montado. Os botões <strong>Copiar</strong> e <strong>Exportar código</strong> permitem usar esse código fora do Studio.</li>
+<li><strong>Resultados</strong> — mostra o Resultado do Passo selecionado ou do último Passo executado. O cabeçalho traz o nome da Função, as dimensões da tabela e o tempo de execução; os botões à direita variam conforme o tipo de Resultado.</li>
+</ul>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/screenshots/studio-resultado.png" class="lightbox" data-gallery="quarto-lightbox-gallery-5" title="Painel de Resultados: prévia tabular, dimensões, tempo de execução, aviso do Passo e botões de exportação."><img src="images/screenshots/studio-resultado.png" class="img-fluid figure-img" alt="Captura do painel Resultados do climasus+ Studio mostrando uma tabela agregada por município, com botões CSV, XLSX, Parquet e Console."></a></p>
+<figcaption>Painel de Resultados: prévia tabular, dimensões, tempo de execução, aviso do Passo e botões de exportação.</figcaption>
+</figure>
+</div>
+<p><strong>Resultado</strong> é o que aparece na tela: tabela, gráfico, mapa, texto ou objeto de modelo. <strong>Artefato</strong> é o arquivo concreto gerado a partir desse Resultado: CSV, XLSX e Parquet para tabelas; PNG e SVG para gráficos; PNG, GeoTIFF e GeoPackage para mapas, quando disponíveis. Um Resultado do tipo gráfico pode ter vários formatos ao mesmo tempo.</p>
+<p>O aviso amarelo no topo da tabela ou do gráfico resume alertas do Passo — por exemplo, registros com município inválido ignorados na agregação. O botão <strong>Console</strong> abre a saída completa da execução.</p>
+</section>
+<section id="modelo-e-tutorial" class="level2">
+<h2 class="anchored" data-anchor-id="modelo-e-tutorial">Modelo e Tutorial</h2>
+<p>O Studio oferece dois caminhos para começar mais rápido:</p>
 <dl>
 <dt><strong>Modelo</strong></dt>
 <dd>
-Um Pipeline já montado, carregado como ponto de partida editável. Ele vem com Passos e Parâmetros preenchidos para um uso comum — por exemplo, o Modelo “Etapas 2-4: limpar, filtrar e agregar” entrega uma sequência de Preparação que você pode ajustar para outro estado, período ou grupo de doença.
+É um Pipeline já montado, com Passos e Parâmetros preenchidos, carregado como ponto de partida editável. Os Modelos ficam no <strong>Centro de Pipelines</strong>, acessado pelo botão <strong>Pipelines</strong> da barra superior. Eles estão agrupados em <em>Trilha do pipeline</em>, <em>Clima &amp; ambiente</em>, <em>Tutoriais temáticos</em>, <em>Estudos de caso</em> e <em>Modelagem</em>.
 </dd>
 <dt><strong>Tutorial</strong></dt>
 <dd>
-Uma experiência guiada, com explicações na tela durante a montagem de um Pipeline. O Tutorial orienta cada escolha; o Modelo entrega um Pipeline inicial para edição livre.
+É uma experiência guiada, com explicações na tela durante a montagem. O botão <strong>Modelos</strong> da barra superior inicia o Tutorial guiado, que usa dados incluídos no aplicativo e funciona sem internet.
 </dd>
 </dl>
-<p>Se você já sabe o que quer analisar e quer economizar tempo de montagem, carregue um Modelo. Se está aprendendo a lógica do Studio, siga um Tutorial. No menu <strong>Modelos</strong>, o Tutorial guiado <strong>Mortalidade Respiratória — SP 2014–2019</strong> traz o selo <strong>Guiado</strong>: é o melhor ponto de partida para quem abre o Studio pela primeira vez, porque usa dados que já vêm com o aplicativo e funciona sem internet.</p>
-<p>Os Modelos ficam no <strong>Centro de Pipelines</strong>; o Tutorial guiado é iniciado pelo menu <strong>Modelos</strong>. Um Modelo da Etapa Preparação, por exemplo, pode baixar dados do DATASUS para um estado e um período e deixar o Pipeline pronto para as próximas Funções de limpeza. Quando chegar a hora de montar uma análise, o ponto inicial pode estar ali.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/screenshots/studio-centro-pipelines.png" class="lightbox" data-gallery="quarto-lightbox-gallery-6" title="Centro de Pipelines: abas por categoria, busca, cartões com número de Passos e botão Carregar no Pipeline."><img src="images/screenshots/studio-centro-pipelines.png" class="img-fluid figure-img" alt="Captura do Centro de Pipelines do climasus+ Studio com as abas Recomendados, Trilha do pipeline, Clima &amp; ambiente, Tutoriais temáticos, Estudos de caso e Modelagem."></a></p>
+<figcaption>Centro de Pipelines: abas por categoria, busca, cartões com número de Passos e botão Carregar no Pipeline.</figcaption>
+</figure>
+</div>
+<p>Para carregar um Modelo, abra <strong>Pipelines</strong>, busque pelo nome ou navegue pelas abas e clique em <strong>Carregar no Pipeline</strong>. Os Passos entram no grafo já ligados na ordem correta. O Capítulo 5 apresenta todos os Modelos disponíveis.</p>
 </section>
-<section id="o-motor-por-baixo-e-por-que-você-não-precisa-saber" class="level2">
-<h2 class="anchored" data-anchor-id="o-motor-por-baixo-e-por-que-você-não-precisa-saber">O Motor por baixo (e por que você não precisa saber)</h2>
-<p>Toda essa montagem visual — arrastar Funções, preencher Parâmetros, ver Resultados — precisa ser efetivamente executada por alguma coisa. No Studio, esse componente chama-se <strong>Motor</strong>.</p>
-<div class="callout callout-style-default callout-note callout-titled" title="Nota">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Nota
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>“O público-alvo são profissionais de saúde/pesquisa que não sabem — nem precisam saber — programar. […] Decidimos tratar [o executor] como detalhe interno: a UI chama o executor de ‘Motor’, e mensagens de erro/estado nunca citam a linguagem de programação por trás dele.”</p>
-<p>— adaptado de ADR 0001, a decisão de arquitetura que mantém o executor do Studio invisível para quem usa a ferramenta.</p>
-</div>
-</div>
-<p>O Motor executa os Passos configurados no Pipeline. Para o uso cotidiano, basta conhecer as entradas, os Parâmetros e os Resultados. Quem precisar auditar ou executar a análise em outro ambiente pode consultar o código exportado e a documentação técnica. A interface simplifica a operação, mas a interpretação continua exigindo critérios metodológicos.</p>
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Verifique se ficou
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-4" class="callout-4-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p><strong>1. É preciso programar para executar um Pipeline no Studio?</strong></p>
-<p>Não. A montagem e a execução podem ser feitas pela interface. Para revisar métodos, reproduzir a análise em outro ambiente ou investigar problemas, o código exportado e a documentação técnica oferecem informações adicionais.</p>
-<p><strong>2. O que vira um Nó no grafo?</strong></p>
-<p>Um <strong>Passo</strong> — não uma Função ainda disponível apenas na Biblioteca, e não um Artefato gerado por um Resultado. Uma Função só ganha um Nó visual depois que entra no Pipeline com Parâmetros preenchidos.</p>
-<p><strong>3. Qual a relação entre Função e Passo?</strong></p>
-<p>Função é o tipo — a definição disponível na Biblioteca. Passo é a instância — o uso concreto daquela Função, com Parâmetros preenchidos para o seu caso.</p>
-<p><strong>4. Qual a diferença entre carregar um Modelo e seguir um Tutorial?</strong></p>
-<p>Um Modelo dá um ponto de partida editável: um Pipeline já montado que você pode ajustar. Um Tutorial orienta a montagem e explica cada escolha. Modelo serve para adaptar uma análise conhecida; Tutorial serve para aprender o processo.</p>
-</div>
-</div>
-</div>
+<section id="salvar-abrir-e-compartilhar" class="level2">
+<h2 class="anchored" data-anchor-id="salvar-abrir-e-compartilhar">Salvar, abrir e compartilhar</h2>
+<p>O menu <strong>Arquivo</strong> concentra o trabalho com projetos:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Comando</th>
+<th>O que faz</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Salvar projeto</strong></td>
+<td>Grava o Pipeline atual em um arquivo <code>.climasus.json</code>: Funções, ordem, Parâmetros, notas, idioma e tema. Não guarda dados nem Resultados.</td>
+</tr>
+<tr class="even">
+<td><strong>Abrir projeto</strong></td>
+<td>Restaura um Projeto salvo no Studio.</td>
+</tr>
+<tr class="odd">
+<td><strong>Importar dados</strong></td>
+<td>Abre um arquivo de dados próprio para usar em <strong>Ler dados exportados</strong>.</td>
+</tr>
+<tr class="even">
+<td><strong>Importar pasta de dados</strong></td>
+<td>Junta os arquivos de uma pasta (por exemplo, vários <code>.dbf</code> do DATASUS) em uma tabela; o tipo é detectado automaticamente.</td>
+</tr>
+</tbody>
+</table>
+<p>Para levar um Resultado para fora do Studio, use os botões de exportação do painel de Resultados. Para preservar o caminho que gerou o Resultado, salve o Projeto e, se necessário, exporte o código. Um Projeto reaberto não contém dados nem Resultados: ele é o mapa do Pipeline.</p>
+</section>
+<section id="o-motor" class="level2">
+<h2 class="anchored" data-anchor-id="o-motor">O Motor</h2>
+<p>O <strong>Motor</strong> é o componente que executa cada Passo e devolve o Resultado para a interface. Ele roda localmente, junto com o aplicativo, e não exige que você programe. O indicador <strong>Motor</strong> na barra superior mostra se ele está pronto para executar. Se o Motor estiver indisponível, a interface continua permitindo montar o Pipeline e exportar o código equivalente.</p>
 
 
 </section>
@@ -978,13 +959,13 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="./part-1-fundamentos.html" class="pagination-link" aria-label="Parte I · Fundamentos">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Parte I · Fundamentos</span></span>
+      <a href="./part-1-fundamentos.html" class="pagination-link" aria-label="Parte I · Conhecendo o Studio">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Parte I · Conhecendo o Studio</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./part-2-pipeline.html" class="pagination-link" aria-label="Parte II · Etapas do Pipeline">
-        <span class="nav-page-text"><span class="chapter-title">Parte II · Etapas do Pipeline</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./part-2-pipeline.html" class="pagination-link" aria-label="Parte II · As Etapas do Pipeline">
+        <span class="nav-page-text"><span class="chapter-title">Parte II · As Etapas do Pipeline</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
@@ -992,7 +973,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>climasus+ Studio · Guia prático · 1ª edição, 2026</p>
+<p>climasus+ Studio · Guia do usuário · 1ª edição, 2026</p>
 </div>   
     <div class="nav-footer-center">
 <p>Apoio: INCT-CONEXAO</p>
